@@ -1,0 +1,31 @@
+{
+  "stageGroups": 14,
+  "segments": 4970,
+  "lineBatches": 62,
+  "maxEndpointError": 4.310150584674578e-7,
+  "stageSegmentCounts": {
+    "01-terrain": 0,
+    "02-foundation": 12,
+    "03-lower-structure": 16,
+    "04-columns": 56,
+    "05-lower-walls": 72,
+    "06-slabs": 62,
+    "07-upper-structure": 12,
+    "08-upper-walls": 172,
+    "09-roof": 117,
+    "10-frames": 668,
+    "11-glass": 160,
+    "12-cladding": 3086,
+    "13-finishes": 537,
+    "14-landscape": 0
+  },
+  "validated": [
+    "Approved geometry/materials/lighting unchanged",
+    "Pre-08 Hero archived, non-Hero institutional files, rules and interactions preserved",
+    "No duplicate endpoints",
+    "Individual line progress",
+    "Assembly transform follows lines",
+    "Instanced component hide and restore",
+    "Resource disposal"
+  ]
+}

@@ -1,0 +1,22 @@
+---
+import { specialties } from '@/data/site';
+import MediaPlaceholder from '@/components/ui/MediaPlaceholder.astro';
+---
+<section id="especialidades" class="specialties section-pad">
+  <div class="section-label"><span>03 / Especialidades</span><span class="rule"></span><span>Da intenção à realização</span></div>
+  <div class="section-heading"><h2>Três frentes.<br /><em>Uma visão.</em></h2><p>Um pensamento que conecta<br />o todo e cada detalhe.</p></div>
+  <div class="specialty-stage">
+    <div class="specialty-scenes">
+      {specialties.map(item => <article class="specialty-scene" aria-labelledby={`specialty-${item.media.id}`}>
+        <h3 class="specialty-scene-title" id={`specialty-${item.media.id}`}>{item.title}</h3>
+        <figure class="specialty-scene-media"><MediaPlaceholder asset={item.media} /></figure>
+        <p class="specialty-scene-copy">{item.text}</p>
+      </article>)}
+    </div>
+    <div class="specialty-progress" aria-hidden="true">
+      <span class="specialty-progress-track"><span class="specialty-progress-fill"></span></span>
+      <ol>{specialties.map(item => <li><span>{item.number}</span>{item.title}</li>)}</ol>
+    </div>
+    <p class="specialties-image-note">Imagens conceituais das áreas de atuação.</p>
+  </div>
+</section>

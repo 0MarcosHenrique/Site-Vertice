@@ -1,0 +1,19 @@
+---
+const links = [['Estúdio', '#estudio'], ['Projetos', '#projetos'], ['Especialidades', '#especialidades'], ['Contato', '#contato']];
+---
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header">
+  <a class="wordmark header-brand" href="#inicio" aria-label="VÉRTICE — início">
+    <img src="/images/brand/vertice-emblema.png" width="1254" height="1254" alt="" decoding="async" />
+  </a>
+  <nav class="desktop-nav" aria-label="Principal">
+    {links.map(([label, href]) => <a href={href}>{label}</a>)}
+    <span class="nav-indicator" aria-hidden="true"></span>
+  </nav>
+  <button class="menu-toggle" hidden aria-controls="mobile-menu" aria-expanded="false">Menu <span aria-hidden="true">＋</span></button>
+</header>
+<dialog id="mobile-menu" class="mobile-menu" aria-label="Navegação">
+  <div class="menu-top"><span class="header-brand"><img src="/images/brand/vertice-emblema.png" width="1254" height="1254" alt="VÉRTICE" decoding="async" /></span><button data-close-menu aria-label="Fechar menu">Fechar ×</button></div>
+  <nav aria-label="Navegação mobile">{links.map(([label, href], i) => <a href={href}><small>0{i + 1}</small>{label}<span aria-hidden="true">↗</span></a>)}</nav>
+  <p>Arquitetura. Construção. Interiores.</p>
+</dialog>

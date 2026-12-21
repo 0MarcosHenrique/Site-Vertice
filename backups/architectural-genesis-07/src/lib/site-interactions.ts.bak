@@ -1,0 +1,99 @@
+import gsap from 'gsap';
+import { motion } from '@/lib/motion/config';
+
+let introPlayed = false;
+function initialize() {
+const listeners = new AbortController();
+const { signal } = listeners;
+const dialog = document.querySelector<HTMLDialogElement>('#mobile-menu');
+const toggle = document.querySelector<HTMLButtonElement>('.menu-toggle');
+const close = () => dialog?.close();
+if (dialog && toggle) {
+  toggle.hidden = false;
+  document.documentElement.classList.add('has-menu');
+  toggle.addEventListener('click', () => {
+    dialog.showModal(); toggle.setAttribute('aria-expanded', 'true');
+    document.body.style.overflow = 'hidden';
+  }, { signal });
+  dialog.querySelector('[data-close-menu]')?.addEventListener('click', close, { signal });
+  dialog.addEventListener('keydown', event => {
+    if (event.key !== 'Tab') return;
+    const items = Array.from(dialog.querySelectorAll<HTMLElement>('button, a[href]'));
+    const first = items[0], last = items.at(-1);
+    if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last?.focus(); }
+    else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first?.focus(); }
+  }, { signal });
+  dialog.addEventListener('close', () => {
+    toggle.setAttribute('aria-expanded', 'false'); document.body.style.overflow = ''; toggle.focus();
+  }, { signal });
+  dialog.querySelectorAll<HTMLAnchorElement>('a').forEach(link => link.addEventListener('click', () => {
+    close();
+    const target = document.querySelector<HTMLElement>(link.hash);
+    requestAnimationFrame(() => { target?.setAttribute('tabindex', '-1'); target?.focus({ preventScroll: true }); });
+  }, { signal }));
+  const desktop = matchMedia('(min-width: 701px)');
+  desktop.addEventListener('change', () => { if (desktop.matches) close(); }, { signal });
+}
+
+const grid = document.querySelector<HTMLElement>('.project-grid');
+const filters = document.querySelector<HTMLElement>('.project-filters');
+if (grid && filters) {
+  filters.hidden = false;
+  filters.querySelectorAll<HTMLButtonElement>('button').forEach(button => button.addEventListener('click', () => {
+    const value = button.dataset.filter;
+    filters.querySelectorAll('button').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+    let count = 0;
+    grid.querySelectorAll<HTMLElement>('[data-project]').forEach(project => {
+      project.hidden = value !== 'all' && project.dataset.project !== value;
+      if (!project.hidden) count++;
+    });
+    grid.dataset.filtered = String(value !== 'all');
+    const status = document.querySelector('[data-filter-status]');
+    if (status) status.textContent = `${count} ${count === 1 ? 'categoria exibida' : 'categorias exibidas'}.`;
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      gsap.fromTo(grid, { y: 10, autoAlpha: 0.75 }, { y: 0, autoAlpha: 1, duration: motion.standard, ease: motion.ease, overwrite: true, clearProps: 'transform,opacity,visibility' });
+    }
+  }, { signal }));
+}
+
+const hero = document.querySelector<HTMLElement>('.hero-image');
+const wire = document.querySelector<HTMLImageElement>('.hero-wire');
+const photo = document.querySelector<HTMLImageElement>('.hero-photo');
+const skip = document.querySelector<HTMLButtonElement>('.skip-intro');
+const mm = gsap.matchMedia();
+const startIntro = () => mm.add('(prefers-reduced-motion: no-preference)', () => {
+  if (!hero || !wire || !photo || !skip || introPlayed) return;
+  introPlayed = true;
+  // Enhancement only: never cover the LCP image while waiting for resources.
+  if (!wire.complete || !photo.complete || performance.now() > motion.introMaxLoadMs) return;
+  const finished = () => {
+    if (document.activeElement === skip) document.querySelector<HTMLAnchorElement>('.hero-aside a')?.focus({ preventScroll: true });
+    skip.hidden = true;
+  };
+  const timeline = gsap.timeline({ defaults: { ease: motion.ease }, onComplete: finished });
+  skip.hidden = false;
+  timeline.set(wire, { autoAlpha: 1, clipPath: 'inset(0% 0% 100% 0%)' })
+    .set('.hero-origin', { autoAlpha: 1 })
+    .from('.hero-origin span:first-child', { scaleY: 0, duration: .45 })
+    .from('.hero-origin span:last-child', { scaleX: 0, duration: .45 }, '<.1')
+    .to(wire, { clipPath: 'inset(0% 0% 0% 0%)', duration: .55 }, .25)
+    .to('.hero-origin', { autoAlpha: 0, duration: .25 }, .7)
+    .to(wire, { clipPath: 'inset(0% 0% 0% 100%)', duration: 1 }, 1)
+    .set(wire, { autoAlpha: 0 });
+  const finish = () => { timeline.progress(1); finished(); };
+  skip.addEventListener('click', finish, { signal });
+  const visibility = () => { if (document.hidden) finish(); };
+  document.addEventListener('visibilitychange', visibility, { signal });
+  const observer = new IntersectionObserver(entries => { if (!entries[0].isIntersecting) finish(); });
+  observer.observe(hero);
+  return () => { observer.disconnect(); timeline.revert(); finished(); skip.removeEventListener('click', finish); document.removeEventListener('visibilitychange', visibility); };
+});
+if (document.readyState === 'complete') startIntro();
+else window.addEventListener('load', startIntro, { once: true, signal });
+return () => {
+  mm.revert(); gsap.killTweensOf(grid); listeners.abort(); document.body.style.overflow = '';
+};
+}
+let cleanup = initialize();
+window.addEventListener('pagehide', () => cleanup());
+window.addEventListener('pageshow', event => { if (event.persisted) cleanup = initialize(); });

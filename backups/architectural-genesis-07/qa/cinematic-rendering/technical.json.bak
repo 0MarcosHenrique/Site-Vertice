@@ -1,0 +1,20 @@
+{
+  "checks": [
+    "deterministic presets",
+    "reverse time",
+    "renderer restoration",
+    "environment restoration",
+    "next mode fog preserved",
+    "temporary geometry and material disposal",
+    "original geometry, transforms, material values and callbacks preserved",
+    "HDR checksum and dimensions"
+  ],
+  "disposedGeometries": 12,
+  "disposedMaterials": 4,
+  "cpuUpdateMs": 0.7320223333333331,
+  "hdrBytes": 1489825,
+  "resolution": [
+    1024,
+    512
+  ]
+}

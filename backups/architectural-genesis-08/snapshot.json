@@ -1,0 +1,606 @@
+[
+  {
+    "path": ".gitignore",
+    "sha256": "39DA06F80C15B648C349C2E755344F6B498B8BE2F21AF77D91711FE0FAE78CEC"
+  },
+  {
+    "path": ".nvmrc",
+    "sha256": "2722B61F414F07F08BE7F1F1316012813818F26F1C40D6A24A748686CEC7D2FF"
+  },
+  {
+    "path": "astro.config.mjs",
+    "sha256": "338E44C55C4935B29877E645DA08DE4EC892A2D140B8EB7256D9357A565DDD61"
+  },
+  {
+    "path": "package-lock.json",
+    "sha256": "B382D847D274328D32A442DC80302BAE5C69BFEED317564CB180A965F0AD8416"
+  },
+  {
+    "path": "package.json",
+    "sha256": "18825772CCB6578DEC11DDCDEDC0BDBE27580A99EADF4A30DEA37AA1A600CFF1"
+  },
+  {
+    "path": "README.md",
+    "sha256": "4570FA8222E6A03B9ED7CBE124B891E17286326B0425218ED541E42DB8F4AB02"
+  },
+  {
+    "path": "SETUP-REPORT.md",
+    "sha256": "D72DDD82AA2659B838453DF5EB725DA4880EBAC26EC977DB4C39E6A3BB96F9B3"
+  },
+  {
+    "path": "tsconfig.json",
+    "sha256": "2CA48B396729CE1F86F20C6071C61DADC04ECCC0063B0A18FED2B2B3925BFC69"
+  },
+  {
+    "path": "docs\\3D_AUDIT.md",
+    "sha256": "8B3DC35E7F21D26CD1DA22017513B830BE44D12DA94DFF23D10BC287206FEA2E"
+  },
+  {
+    "path": "docs\\ARCHITECTURAL_GENESIS_01.md",
+    "sha256": "667D820ADE0D65A3AB602FB0FE775CB6FFCBE9A41592A65AD7BE7023B13EDBD1"
+  },
+  {
+    "path": "docs\\ARCHITECTURAL_GENESIS_02.md",
+    "sha256": "D69B0F3EA248D03187FCAB00394BF26610A5EB401E02F50471BD8EB4D5CFFDB8"
+  },
+  {
+    "path": "docs\\ARCHITECTURAL_GENESIS_03.md",
+    "sha256": "4812455FB47DD7DCBCD6D49D68B8D57B384E5661827FC2379FDD2EC590737BBB"
+  },
+  {
+    "path": "docs\\ARCHITECTURAL_GENESIS_04A.md",
+    "sha256": "9EDCFD28F685B96D8C290EFE85E2D0321257968DED334B254DC3246799B75839"
+  },
+  {
+    "path": "docs\\ARCHITECTURAL_GENESIS_04B.md",
+    "sha256": "D16277FD419F29AC0A689CA5320CCD7FDBC50DE68B8F6F4F83241E684205F781"
+  },
+  {
+    "path": "docs\\ARCHITECTURAL_GENESIS_05.md",
+    "sha256": "E9A259118B69D90EFC72F97DE520CA938EB2FDE70425BF072979F6D2337F9F7E"
+  },
+  {
+    "path": "docs\\ARCHITECTURAL_GENESIS_06.md",
+    "sha256": "6A40BF70B2E79976E259F36E771EACA08E2774FA1EAB271720C507319069CA52"
+  },
+  {
+    "path": "docs\\ARCHITECTURAL_GENESIS_07.md",
+    "sha256": "0BF2DAF83A96C72E1E6A88E3300C8DB4740114D14A733DF90C3E62447ADF0969"
+  },
+  {
+    "path": "docs\\asset-inventory.json",
+    "sha256": "75D4B127A8B99E61DE3920DAC7B14331D85F7AA298D66F9960CAB42CF3A96BEF"
+  },
+  {
+    "path": "docs\\ASSETS_REQUIRED.md",
+    "sha256": "6DA4224FF728E503E919F14168147060B62711347253E9E61DD066C863C283F6"
+  },
+  {
+    "path": "docs\\CHANGELOG.md",
+    "sha256": "C5702196CD1509970EA5B39C8CA2CE1FD861DAB624FDC70F80BF5A1FFAF1E819"
+  },
+  {
+    "path": "docs\\DESIGN_SYSTEM.md",
+    "sha256": "521D9FD6AD27F1AAB27E1048A25C0C375176FF9EF339A408087D76784686F44E"
+  },
+  {
+    "path": "docs\\MOTION_SYSTEM.md",
+    "sha256": "D3D98ADF751D3C65005BA2F1A6910B1CC99E44B9949A419073E9D40595C0E150"
+  },
+  {
+    "path": "docs\\PROJECT_STATUS.md",
+    "sha256": "72E7016A520FF62B3A38E0FC75C15FB8D30EA32A5747BD515CFD7634B551EE4A"
+  },
+  {
+    "path": "docs\\QA_REPORT.md",
+    "sha256": "1DE4BF6CB07EE411DC1B63E5E5DE5E7507AAD28CDCEDD7F7C782887630698EFC"
+  },
+  {
+    "path": "docs\\REFERENCES.md",
+    "sha256": "B667A3EAEC024A07BA35574D5458D95630A432CC157D2613D54680962D0A5E3B"
+  },
+  {
+    "path": "docs\\RESIDENCE_CONSTRUCTION_PREP.md",
+    "sha256": "836873083C355306F6746ADCC3638EFEBA9B2A6D6FBEA051A02FE74BE5233781"
+  },
+  {
+    "path": "docs\\RESIDENCE_MATERIALS.md",
+    "sha256": "922A7243161D2455EB80948CDF4DD766BC14E67C4AED28A0B39D9506404333AE"
+  },
+  {
+    "path": "docs\\RESIDENCE_REFINEMENT.md",
+    "sha256": "F47788015BB4F7CA2E6D12E10039A0D21E2D6CE662D7E827C2EA305EE0DBC36F"
+  },
+  {
+    "path": "public\\favicon.svg",
+    "sha256": "7711973701D9BA00866C7DE491F921D5CA940D6B54CA200F023BEB0097552FF4"
+  },
+  {
+    "path": "public\\environments\\evening_museum_courtyard_1k.hdr",
+    "sha256": "B93BF3411CF3BDC459E2E6D942E14D64061F1D3F1FFA39A76DAB3893F1DE4AD1"
+  },
+  {
+    "path": "public\\environments\\README.md",
+    "sha256": "54EDD5D5EB2CC523300D2CF179CDDB69A37C09844449B0F0AE4584F35D16406D"
+  },
+  {
+    "path": "public\\fonts\\.gitkeep",
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "public\\images\\.gitkeep",
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "public\\images\\hero\\residence-1280.webp",
+    "sha256": "DFD6B30A56A57D2FCB48CE11689C59407D1F95B36135A6530F7EFDE614CE0A5D"
+  },
+  {
+    "path": "public\\images\\hero\\residence-1672.webp",
+    "sha256": "7E6A455408F1CEECAF31A0A99615E7641722653738475AFFE49CFE8E3BB5860B"
+  },
+  {
+    "path": "public\\images\\hero\\residence-768.webp",
+    "sha256": "210048A618DC698330033FF8672D73E443235B17DB940787C50655B5415CE8EE"
+  },
+  {
+    "path": "public\\images\\hero\\wireframe-1280.webp",
+    "sha256": "3165558F91800EDD1E72DE2F7F7C2E5964EF17CD0650F50A92E6891D94863B68"
+  },
+  {
+    "path": "public\\images\\hero\\wireframe-1672.webp",
+    "sha256": "8AF47683BAA6786F8B32B8D83D918DBED1617E1359E6F42B9308543DFF682CC3"
+  },
+  {
+    "path": "public\\images\\hero\\wireframe-768.webp",
+    "sha256": "90DE8F40553434FF85DA7C242BC6DA704503B448CA73C3513567A6B1382C2D83"
+  },
+  {
+    "path": "public\\models\\.gitkeep",
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "public\\textures\\.gitkeep",
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "public\\textures\\residence\\concrete-color.webp",
+    "sha256": "FE9908DB2B2FFDF0938AA1EA4917DFE702FF17EA09A5ED4CB7986C7F2F831DAD"
+  },
+  {
+    "path": "public\\textures\\residence\\concrete-surface.webp",
+    "sha256": "C4AD0D6CF6AB07D3A3C178EB939BE8ED96CF63BAFFE99A619ABFA9CCB09CC44D"
+  },
+  {
+    "path": "public\\textures\\residence\\manifest.json",
+    "sha256": "12CA7365893E392706FCF1486829E57D914E12CCF76C0383F291F3B8647F1438"
+  },
+  {
+    "path": "public\\textures\\residence\\stone-color.webp",
+    "sha256": "0C139714D3203ADF60997D33AE251633D408FCD29827D79E082AC53E720D6785"
+  },
+  {
+    "path": "public\\textures\\residence\\stone-surface.webp",
+    "sha256": "0B05F0F8A35BEBC41115C6ED802273A6CBBCF9DF27A010ADDF0DAD6971829E5D"
+  },
+  {
+    "path": "public\\textures\\residence\\wood-color.webp",
+    "sha256": "EACD18E3A7DE31FB4D75A190890A15928591FD8715DA8DBB6824B15D10DE9099"
+  },
+  {
+    "path": "public\\textures\\residence\\wood-surface.webp",
+    "sha256": "3CE89860D4A41A2D52A882A967FCC1BFD299ECB3E80B974266E48326D35EB223"
+  },
+  {
+    "path": "public\\videos\\.gitkeep",
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "scripts\\check-art.mjs",
+    "sha256": "83B67E1894181F1E579A07596C45B2F6EB094E90F1D052D7E1FE0EA699823666"
+  },
+  {
+    "path": "scripts\\check-camera.mjs",
+    "sha256": "BF63585AD9A2DEC6C6B84877573782E18395799981056E3D48F8D6E804EE5541"
+  },
+  {
+    "path": "scripts\\check-cinematic.mjs",
+    "sha256": "5BB5A1FEEDADCEDC2D1212EF828422E7C5A97EFE917AED5FB99FEE4AD8DE9131"
+  },
+  {
+    "path": "scripts\\check-construction.mjs",
+    "sha256": "EAC11B39692E8BDB3F1112769307794DC3B8A02CD4776C26F3045D75DB8D0503"
+  },
+  {
+    "path": "scripts\\check-environment.mjs",
+    "sha256": "04CA139D3BE80FF3AEF156229DB9C37564730E4C47805B055C8EF3F14CECA515"
+  },
+  {
+    "path": "scripts\\check-formation.mjs",
+    "sha256": "8C76E3BA0C22864B32675C3AF6E03B9D31C57576C9F2D5FDAA08035ADD236A42"
+  },
+  {
+    "path": "scripts\\check-genesis.mjs",
+    "sha256": "BCD3AE8F1A1C3CFFBB54B2F81D2FB040C216F515E40681C723C178C45E2FA490"
+  },
+  {
+    "path": "scripts\\check-materialization.mjs",
+    "sha256": "66D50F764680CD1859F02C87BB59080C5B986E542420614A0584C79B73879762"
+  },
+  {
+    "path": "scripts\\check-materials.mjs",
+    "sha256": "90F602AE77AF3A2C0F7575A26B4FD12A9992A4FA8E1121DCC67F7F06DD40E7A3"
+  },
+  {
+    "path": "scripts\\check-performance-quality.mjs",
+    "sha256": "A8E70D50D2EF2BF06922ADCE838316F07538C4C903A88D920465E10C33AC4D6F"
+  },
+  {
+    "path": "scripts\\check-performance.mjs",
+    "sha256": "3CE5204A3424C8D1FF9D53973B965B1F2A0308EA521C3FD9E48EA2C1E141E9C9"
+  },
+  {
+    "path": "scripts\\check-residence.mjs",
+    "sha256": "69E2B0C8742B0B4A58740CB9E3A09E0F428A22B660FB9D2B4D99F37E59D47B3A"
+  },
+  {
+    "path": "scripts\\compare-performance.mjs",
+    "sha256": "4675F7C6CE3D4DC0BF28311A9E9BDAF38A91223510886CE3E42CBAB4EE9E801E"
+  },
+  {
+    "path": "scripts\\contact-art.mjs",
+    "sha256": "3A8D997CAADFD9FB9D5A0EAC672A987421D74EC27F4AB655EDC85F60B7A09914"
+  },
+  {
+    "path": "scripts\\contact-camera.mjs",
+    "sha256": "4D5B07D6BBF45E4D601B6E3639616196069672522DB3ABB9E4CC870B2CFCDAB8"
+  },
+  {
+    "path": "scripts\\contact-cinematic.mjs",
+    "sha256": "077356C02147F5B9B3A7FB88CAE3A8693850A2C5373C4A656B5A176C25BCFCE6"
+  },
+  {
+    "path": "scripts\\contact-environment.mjs",
+    "sha256": "AD07F2F7DD46F069C3F33D87ECA14760C398685E81F378ADBCB7C15FDDEAA815"
+  },
+  {
+    "path": "scripts\\prepare-assets.mjs",
+    "sha256": "5E0835FE0A705AFB3E7AC91AD6346773AB1C31622CB2FB4C450467D9852AD152"
+  },
+  {
+    "path": "scripts\\prepare-residence-materials.mjs",
+    "sha256": "8E11F472F8E0FCD55ACC7D06979F9630732F8D5453D3E0105275CDA812097C2C"
+  },
+  {
+    "path": "scripts\\qa-art.mjs",
+    "sha256": "675249584D0AD10F7FB021F533CD9D7A21EBA99D54E06BBB319EC6AA2AEB9453"
+  },
+  {
+    "path": "scripts\\qa-camera.mjs",
+    "sha256": "8BD9E32F6EF542039BF8A14BB571F6331C86868A0383B2461DC0B2664ACC386C"
+  },
+  {
+    "path": "scripts\\qa-cinematic.mjs",
+    "sha256": "7AD8D0DD683DFBF8815FABEF962482BF553C654AEFC38E511D3BBBC218BF3186"
+  },
+  {
+    "path": "scripts\\qa-construction.mjs",
+    "sha256": "569996ACCC2100AC99DF82A2E0A544C12B9BABC8E3455BEF5B3386A0F2EEC428"
+  },
+  {
+    "path": "scripts\\qa-environment.mjs",
+    "sha256": "07DA1771485E7F2537F1CEC80B071FF09865ED8C1D22850759823617A72ECA48"
+  },
+  {
+    "path": "scripts\\qa-formation.mjs",
+    "sha256": "570A22117D664FAE4BFDC00B4389E6070F147B157CDE8251C5083837A3DC166E"
+  },
+  {
+    "path": "scripts\\qa-genesis.mjs",
+    "sha256": "E7F5757239D4F0F36C3896CC0F76285C57D6EC4C931F8C623776FC76A915DB12"
+  },
+  {
+    "path": "scripts\\qa-materialization.mjs",
+    "sha256": "14A5968AA209FDC8D2BBF3FDAF424162CC3B33B714FF789F41CB610E83668733"
+  },
+  {
+    "path": "scripts\\qa-materials.mjs",
+    "sha256": "F5E04802589454B904DDA8EE06A924F7BB6F53683FFE1ACF80C68916D16E5E17"
+  },
+  {
+    "path": "scripts\\qa-performance-lifecycle.mjs",
+    "sha256": "0D51C023A9FD1BB6F0166923F0CCBA5E18794268F83B979A6DBAC926CE157C05"
+  },
+  {
+    "path": "scripts\\qa-performance.mjs",
+    "sha256": "F747DD3678F3A9054EA0C405320EA272B2B1FCB1C7FFDD7884DED87E785A18FF"
+  },
+  {
+    "path": "scripts\\qa-residence.mjs",
+    "sha256": "D2ACAFBF7B5430C51338D45B0710E7F41C7826834EED82AC28889C9606ED83C8"
+  },
+  {
+    "path": "scripts\\qa-states.mjs",
+    "sha256": "788D844BBA898979F5AA9B7906C4BCBE051A991D2839D1E0EA0A71A49EDD4BB1"
+  },
+  {
+    "path": "scripts\\qa.mjs",
+    "sha256": "AA5311191BF4FEFBF79E7F890A95CA3D1BE26BFDF9006AB80268604975F7C70B"
+  },
+  {
+    "path": "scripts\\report-performance.mjs",
+    "sha256": "B29346FB8B605F3512DA123DCA511E6CBC4F8F40C8E0C8E4B927AED00C565260"
+  },
+  {
+    "path": "src\\env.d.ts",
+    "sha256": "9C9283A414423D9223E5EA86941B142443B8AF7A007F77612DC2C098DE2D2500"
+  },
+  {
+    "path": "src\\assets\\images\\.gitkeep",
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "src\\components\\motion\\.gitkeep",
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "src\\components\\sections\\.gitkeep",
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "src\\components\\sections\\Contact.astro",
+    "sha256": "5BCCC62AC90803F4ED1A6A8FF5E4AB340F53CA7F34D44C8A21139362549FFE25"
+  },
+  {
+    "path": "src\\components\\sections\\Header.astro",
+    "sha256": "A77A0CE7433444FF7D797344625E8CFD754F77AE711FAE3B85FBABD83159B84E"
+  },
+  {
+    "path": "src\\components\\sections\\Hero.astro",
+    "sha256": "2033ADEE4E46C462FFF3134EFBB7D3951740DC37BB739D853A058A5901CCB1FE"
+  },
+  {
+    "path": "src\\components\\sections\\Process.astro",
+    "sha256": "1B08700F99EF3E9C9D11EE8A0B24B568951A74A2800C0310C96B7404FB671DF7"
+  },
+  {
+    "path": "src\\components\\sections\\Projects.astro",
+    "sha256": "6AF263AE47EAE5233D8F6329F863BE420DCABC160A2E8784056D77B8820B1D41"
+  },
+  {
+    "path": "src\\components\\sections\\Specialties.astro",
+    "sha256": "837AEAEE4BC1B9D5A51D1A3A5D278AEF3B9FFFC838398F24A656CA3F4D23410D"
+  },
+  {
+    "path": "src\\components\\sections\\Studio.astro",
+    "sha256": "5D3846E6FEED42B3A30AF847B4F7825E45D3DDFB9A34D53624276F4FEBA50623"
+  },
+  {
+    "path": "src\\components\\three\\.gitkeep",
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "src\\components\\three\\performance.module.scss",
+    "sha256": "74E868A213BB8B1ED968E30C1A774ACD59AC4D6D2C3CFFA4A5A616F4E03B0A58"
+  },
+  {
+    "path": "src\\components\\three\\residence.module.scss",
+    "sha256": "06D2C7AB5648159F0D8F949AFB18E82D4075016FA2FE32A05517E86C44348895"
+  },
+  {
+    "path": "src\\components\\three\\ResidenceArchitecturalEnvironment.tsx",
+    "sha256": "E7ADE53F20E6BC70937391161DF4CC1633DF0481B40C9FA728378051CCB29F8C"
+  },
+  {
+    "path": "src\\components\\three\\ResidenceArtDirection.tsx",
+    "sha256": "6C04C70A6FCE42E47E451F3CAA33DD1B71727A4F201444A3183127A888E1C765"
+  },
+  {
+    "path": "src\\components\\three\\ResidenceCameraChoreography.tsx",
+    "sha256": "EB039EB4A454794CC9B1D45B9DDE94493FE60145949CFDAA22501A9F1DD95C65"
+  },
+  {
+    "path": "src\\components\\three\\ResidenceCanvas.tsx",
+    "sha256": "956CD0AD3CDBEFBA9B3304D3C21D56A670FD1F41F9C8A8440B33B6FFC8759C52"
+  },
+  {
+    "path": "src\\components\\three\\ResidenceCinematic.tsx",
+    "sha256": "0AD3F886EDC205A261569827734E84D616A72EF859C3212458D9FB60B9DA204D"
+  },
+  {
+    "path": "src\\components\\three\\ResidenceDiagnostics.tsx",
+    "sha256": "DED25675B4F3CEA6BCDB449808C9FA10725F90DDD9AF63BE25615B1B299F4D5B"
+  },
+  {
+    "path": "src\\components\\three\\ResidenceEnvironment.tsx",
+    "sha256": "AC7D484692B578B87BDBB46C7BA45E3B2E5A84EADF9A289BC6F5E2F3E29C633E"
+  },
+  {
+    "path": "src\\components\\three\\ResidenceGenesis.tsx",
+    "sha256": "3BEDB3474E8954AF979FD2E6F9D6D33A6164FBBC68FE96CE29244006238AF020"
+  },
+  {
+    "path": "src\\components\\three\\ResidenceModel.tsx",
+    "sha256": "AFA5E52EA0B13F880A2EA1F317522457B2560F318AFECC16CD2F84409C5E4A71"
+  },
+  {
+    "path": "src\\components\\three\\ResidencePerformance.tsx",
+    "sha256": "7B8C9C9D07FFF18E11D8D131CC21616ACB91169D2C8083B6B6A50652F8C7B13B"
+  },
+  {
+    "path": "src\\components\\three\\ResidenceSetting.tsx",
+    "sha256": "89F04C91F27949380E10544C13B5A69C723D33B276BFB139B01B2F63C3BE9C4F"
+  },
+  {
+    "path": "src\\components\\three\\ResidenceViewer.tsx",
+    "sha256": "099C282FD3B30ED9CA1BD9117579C9D1A65CCE9FF81AE3468C26419B7BDE3276"
+  },
+  {
+    "path": "src\\components\\three\\useResidenceVisibility.ts",
+    "sha256": "3FFA9E4E58304FF722243036F1A525197C336AB347F68EBDDA973DE67309D4C9"
+  },
+  {
+    "path": "src\\components\\ui\\.gitkeep",
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "src\\components\\ui\\MediaPlaceholder.astro",
+    "sha256": "2D6254059B158555224787F231FF3DC91D04D82085D25CA29BBD8A478FB18948"
+  },
+  {
+    "path": "src\\data\\.gitkeep",
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "src\\data\\site.ts",
+    "sha256": "5AA1934FCC9999A3E57D7B6F6860D2DFBC534BFF62E4A55C442FC15BF2C003F9"
+  },
+  {
+    "path": "src\\hooks\\.gitkeep",
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "src\\layouts\\BaseLayout.astro",
+    "sha256": "EFD55E95271126FBF5EB69E3A116B56ED9A3A6DCD7B6ACA12511AE4F6BB6BA44"
+  },
+  {
+    "path": "src\\lib\\site-interactions.ts",
+    "sha256": "7468C737A91872F255400CF3D539670F08BB63DDF4690DBF2F5264561C31AE12"
+  },
+  {
+    "path": "src\\lib\\motion\\.gitkeep",
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "src\\lib\\motion\\config.ts",
+    "sha256": "5A39B3FAD87548FA4B696B95FB49CF2C19D9CBFACDFFAAB2318CF2B0CDFADAE7"
+  },
+  {
+    "path": "src\\lib\\three\\.gitkeep",
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "src\\lib\\three\\residence-architecture.ts",
+    "sha256": "20BC7E2D86535491EB34C8D3D9C125EE5AE8DB0F7FCCF7235305C79AC0E3D243"
+  },
+  {
+    "path": "src\\lib\\three\\residence-art-presets.ts",
+    "sha256": "179E981F6B27F0B12ACF7BD69CFDBEBD621715E5AAEA5DAC8330AC3ACEA8F42A"
+  },
+  {
+    "path": "src\\lib\\three\\residence-art-shaders.ts",
+    "sha256": "3A6BFACCE391D0D1E6E0D0F61D0B6D3E615F20A75CF556DBC8E98542C61952F2"
+  },
+  {
+    "path": "src\\lib\\three\\residence-art.ts",
+    "sha256": "2B51037E6B5A1BABB480B28E7894288D40C39F3550D8A083A7A0E3FA4F45944A"
+  },
+  {
+    "path": "src\\lib\\three\\residence-camera.ts",
+    "sha256": "57A72156EF6BA036EAE7BFA06790578FB321224E3AD69BD39CEA630298C59E78"
+  },
+  {
+    "path": "src\\lib\\three\\residence-choreography.ts",
+    "sha256": "60E50FB08F88B04140D6909DCE3B66390C227C94E58EE4053145E2605D37008D"
+  },
+  {
+    "path": "src\\lib\\three\\residence-cinematic.ts",
+    "sha256": "83534AE6BD238D8ABD2DC873405A362B0E5EC8AA0E9F455C35E56909A4258BA4"
+  },
+  {
+    "path": "src\\lib\\three\\residence-environment.ts",
+    "sha256": "2DDA070335858391837A6639EA38EA1A67C960EA71936AB1779E0DD6FCF5E6C2"
+  },
+  {
+    "path": "src\\lib\\three\\residence-formation.ts",
+    "sha256": "8EF204FEF4B3D371F73A7125214D95F51939CDBF676A25C1FACA1C62C3ADB74E"
+  },
+  {
+    "path": "src\\lib\\three\\residence-genesis.ts",
+    "sha256": "0D96B8E68D899C3809A9BFBB8FDE1358A697B5832498DE67A985C8F710E7AA88"
+  },
+  {
+    "path": "src\\lib\\three\\residence-geometry.ts",
+    "sha256": "974A8BCCBD3F888899BD1C257BB4E86F15A3F51436B4B59F4632FE6CDA89D9BC"
+  },
+  {
+    "path": "src\\lib\\three\\residence-landscape.ts",
+    "sha256": "7C3E385BBC8EB64E2F86D3B4195C9F719B68CAC40862AD4708E72AE703DDA13E"
+  },
+  {
+    "path": "src\\lib\\three\\residence-lines.ts",
+    "sha256": "CFF933225CCEC4AFB6AD1140622591CBF116E916B57ABEB14144CB6B62ECED2D"
+  },
+  {
+    "path": "src\\lib\\three\\residence-materialization.ts",
+    "sha256": "3879DDAB8A0C6D7407B32A0B4C3FC94D2061E90A9B8908B1B8CDAA6DEE96C424"
+  },
+  {
+    "path": "src\\lib\\three\\residence-materials.ts",
+    "sha256": "0F335708A81685B5923BFFF17119879BC14F859A8B4E1056BD080BB8765631E5"
+  },
+  {
+    "path": "src\\lib\\three\\residence-presentation.ts",
+    "sha256": "7F87BA9C4BB26BC6621DF422443383B9F023C506C41379055430ED3CF28ECA6A"
+  },
+  {
+    "path": "src\\lib\\three\\residence-primitives.ts",
+    "sha256": "73716E0B05AF70D495C1EB3FC3E092E8A4F7406963CF9D90EA66888D6408B8B6"
+  },
+  {
+    "path": "src\\lib\\three\\residence-quality.ts",
+    "sha256": "E49F66B5769222E8FA61814317D7CE4AC9DBBCAF8E57E931116E61A536D80499"
+  },
+  {
+    "path": "src\\lib\\three\\residence-selective-lines.ts",
+    "sha256": "FE5D0764AB05B394818A1D571EE96E42FEA8270D56110CBED02B0D13E47DB20A"
+  },
+  {
+    "path": "src\\lib\\three\\residence-stages.ts",
+    "sha256": "8B379FBA4E3D1B76EA6FD5CF6D830187907C9D3798ADA7620EFEA4568C85B937"
+  },
+  {
+    "path": "src\\lib\\three\\residence-views.ts",
+    "sha256": "D9537AC60D21565D31A1323F459A9122FA13AEFB7AD89E747AA1072F96E2DBA5"
+  },
+  {
+    "path": "src\\lib\\three\\residence.ts",
+    "sha256": "093ACE85818A79FD60A93FFCCA319A9505673817F999C0E6B75D81BC75CFE51B"
+  },
+  {
+    "path": "src\\pages\\estudo-residencia.astro",
+    "sha256": "CA2DD84E2FF912422CD52480404CC54F58A5701FECC0C011552E538D2257C1C5"
+  },
+  {
+    "path": "src\\pages\\index.astro",
+    "sha256": "D204A6C21664099D87210DA0C9263B5576FAD1A2D9DC85A99BF31F856BAC3235"
+  },
+  {
+    "path": "src\\shaders\\.gitkeep",
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  },
+  {
+    "path": "src\\styles\\global.scss",
+    "sha256": "A155767866E8B3BFBDC8E416272534E93B37F00CE367F7F9AC2D14EFA8FF3D9A"
+  },
+  {
+    "path": "src\\styles\\mixins.scss",
+    "sha256": "E03BB8AC719F57B51662CF9A58A3096C7283707695FBE438BB7915E1CE1D682A"
+  },
+  {
+    "path": "src\\styles\\setup.module.scss",
+    "sha256": "FFDBF723B338E103831D79BB0F23F3E35E48A56E4DE47B48B43DA218F544EE89"
+  },
+  {
+    "path": "src\\styles\\site.scss",
+    "sha256": "45577BB813DC2DCC10825C1762FE7FCB47A2F6CEC9F4275322A3930CE1869504"
+  },
+  {
+    "path": "src\\styles\\tokens.scss",
+    "sha256": "CFABC5512CC4A26F6D76B95127076D5AB03D53AF446BA685A35D765942E4B984"
+  },
+  {
+    "path": "src\\types\\.gitkeep",
+    "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+  }
+]

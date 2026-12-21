@@ -1,0 +1,226 @@
+{
+  "root": "C:/Users/Marcos Henrique/OneDrive/Documentos/PROJETOS-GITHUB/vertice-arquitetura/Site-Vertice/public",
+  "assets": [
+    {
+      "path": "textures/residence/wood-surface.webp",
+      "extension": "webp",
+      "type": "image",
+      "bytes": 131288,
+      "dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "references": [
+        {
+          "source": "textures/residence/manifest.json",
+          "line": 29,
+          "raw": "wood-surface.webp"
+        }
+      ],
+      "usageHints": [
+        "app-icon"
+      ]
+    },
+    {
+      "path": "textures/residence/concrete-surface.webp",
+      "extension": "webp",
+      "type": "image",
+      "bytes": 97022,
+      "dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "references": [
+        {
+          "source": "textures/residence/manifest.json",
+          "line": 13,
+          "raw": "concrete-surface.webp"
+        }
+      ],
+      "usageHints": [
+        "app-icon"
+      ]
+    },
+    {
+      "path": "textures/residence/stone-surface.webp",
+      "extension": "webp",
+      "type": "image",
+      "bytes": 52602,
+      "dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "references": [
+        {
+          "source": "textures/residence/manifest.json",
+          "line": 45,
+          "raw": "stone-surface.webp"
+        }
+      ],
+      "usageHints": [
+        "app-icon"
+      ]
+    },
+    {
+      "path": "textures/residence/concrete-color.webp",
+      "extension": "webp",
+      "type": "image",
+      "bytes": 46806,
+      "dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "references": [
+        {
+          "source": "textures/residence/manifest.json",
+          "line": 5,
+          "raw": "concrete-color.webp"
+        }
+      ],
+      "usageHints": [
+        "app-icon"
+      ]
+    },
+    {
+      "path": "textures/residence/wood-color.webp",
+      "extension": "webp",
+      "type": "image",
+      "bytes": 11850,
+      "dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "references": [
+        {
+          "source": "textures/residence/manifest.json",
+          "line": 21,
+          "raw": "wood-color.webp"
+        }
+      ],
+      "usageHints": [
+        "app-icon"
+      ]
+    },
+    {
+      "path": "textures/residence/stone-color.webp",
+      "extension": "webp",
+      "type": "image",
+      "bytes": 11816,
+      "dimensions": {
+        "width": 1024,
+        "height": 1024
+      },
+      "references": [
+        {
+          "source": "textures/residence/manifest.json",
+          "line": 37,
+          "raw": "stone-color.webp"
+        }
+      ],
+      "usageHints": [
+        "app-icon"
+      ]
+    },
+    {
+      "path": "images/hero/wireframe-1672.webp",
+      "extension": "webp",
+      "type": "image",
+      "bytes": 277204,
+      "dimensions": {
+        "width": 1672,
+        "height": 941
+      },
+      "references": [],
+      "usageHints": []
+    },
+    {
+      "path": "images/hero/residence-1672.webp",
+      "extension": "webp",
+      "type": "image",
+      "bytes": 264316,
+      "dimensions": {
+        "width": 1672,
+        "height": 941
+      },
+      "references": [],
+      "usageHints": []
+    },
+    {
+      "path": "images/hero/wireframe-1280.webp",
+      "extension": "webp",
+      "type": "image",
+      "bytes": 172520,
+      "dimensions": {
+        "width": 1280,
+        "height": 720
+      },
+      "references": [],
+      "usageHints": []
+    },
+    {
+      "path": "images/hero/residence-1280.webp",
+      "extension": "webp",
+      "type": "image",
+      "bytes": 171352,
+      "dimensions": {
+        "width": 1280,
+        "height": 720
+      },
+      "references": [],
+      "usageHints": []
+    },
+    {
+      "path": "images/hero/residence-768.webp",
+      "extension": "webp",
+      "type": "image",
+      "bytes": 68208,
+      "dimensions": {
+        "width": 768,
+        "height": 432
+      },
+      "references": [],
+      "usageHints": []
+    },
+    {
+      "path": "images/hero/wireframe-768.webp",
+      "extension": "webp",
+      "type": "image",
+      "bytes": 66322,
+      "dimensions": {
+        "width": 768,
+        "height": 432
+      },
+      "references": [],
+      "usageHints": []
+    },
+    {
+      "path": "favicon.svg",
+      "extension": "svg",
+      "type": "svg",
+      "bytes": 234,
+      "dimensions": {
+        "width": 64,
+        "height": 64
+      },
+      "references": [],
+      "usageHints": []
+    }
+  ],
+  "remoteReferences": [],
+  "summary": {
+    "totalAssets": 13,
+    "referencedAssets": 6,
+    "remoteReferences": 0,
+    "totalBytes": 1371540,
+    "byType": {
+      "image": {
+        "count": 12,
+        "bytes": 1371306
+      },
+      "svg": {
+        "count": 1,
+        "bytes": 234
+      }
+    }
+  }
+}

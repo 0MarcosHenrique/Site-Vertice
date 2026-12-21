@@ -1,0 +1,37 @@
+{
+  "environment": "Chrome headless / Windows",
+  "url": "http://127.0.0.1:4322",
+  "checks": [
+    "3D renderer is not requested before opening the scene",
+    "Five distinct camera views, with active-button state",
+    "Solid/wireframe, keyboard activation, drag orbit, wheel zoom and exact camera reset",
+    "No extra GPU draw calls during 500 ms at rest",
+    "Reduced motion without automatic animation; actual WEBGL_lose_context fallback",
+    "Three complete open/close cycles after context loss",
+    "Disabled WebGL: accessible image fallback"
+  ],
+  "viewports": [
+    {
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "width": 430,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "overflow": false
+    }
+  ],
+  "errors": [],
+  "failedResponses": []
+}

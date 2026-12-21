@@ -1,0 +1,10 @@
+{
+  "passed": [
+    "width 1440: entry, final, reverse, link, keyboard, resize, overflow",
+    "width 768: entry, final, reverse, link, keyboard, resize, overflow",
+    "width 390: entry, final, reverse, link, keyboard, resize, overflow",
+    "reduced content visible",
+    "no-js content visible"
+  ],
+  "errors": []
+}

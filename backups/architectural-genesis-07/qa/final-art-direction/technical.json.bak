@@ -1,0 +1,26 @@
+{
+  "changes": [
+    "src/components/three/ResidenceCanvas.tsx",
+    "src/components/three/ResidenceModel.tsx",
+    "src/components/three/ResidenceViewer.tsx"
+  ],
+  "segments": 4970,
+  "meshes": 138,
+  "totals": {
+    "full": 5732,
+    "low": 2308,
+    "treeless": 3873,
+    "bare": 0
+  },
+  "cpuMs": 0.0026041300000000035,
+  "staticBytes": 2528,
+  "geometries": 3,
+  "materials": 4,
+  "instances": [
+    10,
+    5,
+    7
+  ],
+  "released": 10,
+  "assetBytesAdded": 0
+}

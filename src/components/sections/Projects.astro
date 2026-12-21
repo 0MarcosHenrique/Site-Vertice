@@ -1,0 +1,28 @@
+---
+import { projects } from '@/data/site';
+import MediaPlaceholder from '@/components/ui/MediaPlaceholder.astro';
+---
+<section id="projetos" class="projects section-light section-pad">
+  <div class="section-label"><span>02 / Projetos</span><span class="rule"></span><span>Um olhar sobre o espaço</span></div>
+  <div class="section-heading"><h2>Formas de <em>habitar.</em></h2><p>Três perspectivas de uma mesma intenção.<br />Portfólio em curadoria.</p></div>
+  <div class="project-grid">
+    {projects.map(project => <article class={`project project-${project.id}`} data-project={project.id}>
+      <a class="project-panel" href="#contato" aria-label={`Conversar sobre ${project.name.toLowerCase()}`}>
+        <div class="project-visual">
+          {project.media.status === 'ready' ?
+            <img src={project.media.path}
+              srcset={`${project.media.path.replace('.webp', '-640.webp')} 640w, ${project.media.path} 1120w`}
+              sizes="(max-width: 700px) calc(100vw - 40px), (max-width: 1000px) 33vw, 32vw"
+              width={project.media.width} height={project.media.height}
+              alt={project.media.alt} loading="lazy" decoding="async" /> :
+            <MediaPlaceholder asset={project.media} />}
+        </div>
+        <div class="project-caption">
+          <div><h3>{project.name}</h3><p>{project.subtitle}</p></div>
+          <span class="project-arrow" aria-hidden="true">→</span>
+        </div>
+      </a>
+    </article>)}
+  </div>
+  <p class="portfolio-note">Imagens conceituais das áreas de atuação. Portfólio em curadoria. Projetos realizados serão apresentados após curadoria e autorização.</p>
+</section>

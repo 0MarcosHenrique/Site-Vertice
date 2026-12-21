@@ -1,0 +1,48 @@
+{
+  "environment": "Chrome headless / Windows / local production preview",
+  "widths": [
+    {
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "width": 430,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "overflow": false
+    },
+    {
+      "width": 2560,
+      "overflow": false
+    }
+  ],
+  "checks": [
+    "Mobile dialog: open, Escape, focus return, anchor close and target focus",
+    "All project category filters",
+    "Native specialty accordions, ten pending media assets, contact disabled",
+    "Reduced motion static hero and valid anchor targets",
+    "No JavaScript: content, navigation, gallery and specialties usable",
+    "3D solid/wireframe, resize, camera reset, simulated context-loss event fallback",
+    "Three mount/unmount cycles; no canvas remains"
+  ],
+  "errors": [],
+  "failedResponses": []
+}

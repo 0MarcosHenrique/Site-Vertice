@@ -1,0 +1,4224 @@
+{
+  "before": {
+    "cold": {
+      "openToButton": 4898.3,
+      "firstIndexedDraw": 800.6,
+      "programs": 39,
+      "shaders": 78,
+      "networkCount": 80,
+      "transferSize": 27489587,
+      "encoded": 27465587,
+      "decoded": 27465587,
+      "hdr": {
+        "name": "http://127.0.0.1:4321/environments/evening_museum_courtyard_1k.hdr",
+        "transferSize": 1490125,
+        "encodedBodySize": 1489825,
+        "decodedBodySize": 1489825,
+        "duration": 5.5
+      },
+      "tasks": [
+        [
+          482.5999999999767,
+          300
+        ],
+        [
+          957.8000000000466,
+          91
+        ],
+        [
+          1142.1999999999534,
+          396
+        ],
+        [
+          1538.4000000000233,
+          3838
+        ],
+        [
+          5385.599999999977,
+          58
+        ]
+      ]
+    },
+    "warm": {
+      "openToButton": 805.5,
+      "firstIndexedDraw": 444.5,
+      "programs": 39,
+      "shaders": 78,
+      "networkCount": 80,
+      "transferSize": 14400,
+      "encoded": 26040284,
+      "decoded": 26040284,
+      "hdr": {
+        "name": "http://127.0.0.1:4321/environments/evening_museum_courtyard_1k.hdr",
+        "transferSize": 300,
+        "encodedBodySize": 1489825,
+        "decodedBodySize": 1489825,
+        "duration": 2
+      },
+      "tasks": [
+        [
+          653.4000000000233,
+          127
+        ],
+        [
+          781.4000000000233,
+          307
+        ],
+        [
+          1091.7999999999302,
+          57
+        ]
+      ]
+    },
+    "inventory": {
+      "materials": 173,
+      "depth": 140,
+      "buffers": 1273040,
+      "usage": {
+        "http://127.0.0.1:4321/textures/residence/concrete-color.webp": 54,
+        "http://127.0.0.1:4321/textures/residence/concrete-surface.webp": 108,
+        "http://127.0.0.1:4321/textures/residence/wood-color.webp": 15,
+        "http://127.0.0.1:4321/textures/residence/wood-surface.webp": 30,
+        "http://127.0.0.1:4321/textures/residence/stone-color.webp": 3,
+        "http://127.0.0.1:4321/textures/residence/stone-surface.webp": 6
+      }
+    },
+    "results": [
+      {
+        "art": "noir",
+        "quality": "ultra",
+        "play": [
+          {
+            "fps": 91.1183,
+            "duration": 12994.1,
+            "intervalMs": {
+              "mean": 10.9747,
+              "median": 10,
+              "p95": 10.7,
+              "p99": 11.7,
+              "max": 431.1
+            },
+            "submissionMs": {
+              "mean": 4.1157,
+              "median": 3,
+              "p95": 4,
+              "p99": 7,
+              "max": 423.6
+            },
+            "calls": {
+              "mean": 454.3983,
+              "median": 442,
+              "p95": 476,
+              "p99": 476,
+              "max": 476
+            },
+            "triangles": {
+              "mean": 31509.4211,
+              "median": 14336,
+              "p95": 73016,
+              "p99": 73016,
+              "max": 73016
+            },
+            "lines": {
+              "mean": 4970,
+              "median": 4970,
+              "p95": 4970,
+              "p99": 4970,
+              "max": 4970
+            },
+            "programs": [
+              33,
+              49
+            ],
+            "longTasks": 4,
+            "heavy": [
+              [
+                2.436,
+                431.1
+              ],
+              [
+                7.856,
+                350.9
+              ],
+              [
+                8.2,
+                195.1
+              ],
+              [
+                9.602,
+                196.6
+              ]
+            ],
+            "heap": {
+              "mean": 70079193.2819,
+              "median": 69722305,
+              "p95": 82239211,
+              "p99": 83864407,
+              "max": 83897288
+            },
+            "final": {
+              "t": 19872.800000000047,
+              "end": 19875.400000000023,
+              "time": 13,
+              "frame": 1275,
+              "calls": 476,
+              "triangles": 73016,
+              "points": 0,
+              "lines": 4970,
+              "geometries": 216,
+              "textures": 12,
+              "programs": 49,
+              "dpr": 1,
+              "heap": 68614383
+            }
+          },
+          {
+            "fps": 99.9962,
+            "duration": 13000.5,
+            "intervalMs": {
+              "mean": 10.0004,
+              "median": 10,
+              "p95": 10.4,
+              "p99": 10.9,
+              "max": 11.9
+            },
+            "submissionMs": {
+              "mean": 3.06,
+              "median": 3,
+              "p95": 3.7,
+              "p99": 4.5,
+              "max": 6.9
+            },
+            "calls": {
+              "mean": 454.7779,
+              "median": 442,
+              "p95": 476,
+              "p99": 476,
+              "max": 476
+            },
+            "triangles": {
+              "mean": 30928.4981,
+              "median": 14336,
+              "p95": 73016,
+              "p99": 73016,
+              "max": 73016
+            },
+            "lines": {
+              "mean": 4970,
+              "median": 4970,
+              "p95": 4970,
+              "p99": 4970,
+              "max": 4970
+            },
+            "programs": [
+              49,
+              49
+            ],
+            "longTasks": 0,
+            "heavy": [],
+            "heap": {
+              "mean": 72421725.1929,
+              "median": 72805773,
+              "p95": 84638058,
+              "p99": 85106931,
+              "max": 85469466
+            },
+            "final": {
+              "t": 33423.40000000002,
+              "end": 33426.5,
+              "time": 13,
+              "frame": 2577,
+              "calls": 476,
+              "triangles": 73016,
+              "points": 0,
+              "lines": 4970,
+              "geometries": 216,
+              "textures": 12,
+              "programs": 49,
+              "dpr": 1,
+              "heap": 71440788
+            }
+          },
+          {
+            "fps": 99.9631,
+            "duration": 12994.8,
+            "intervalMs": {
+              "mean": 10.0037,
+              "median": 10,
+              "p95": 10.4,
+              "p99": 11,
+              "max": 14.5
+            },
+            "submissionMs": {
+              "mean": 3.1524,
+              "median": 3,
+              "p95": 4,
+              "p99": 5.4,
+              "max": 6.9
+            },
+            "calls": {
+              "mean": 454.7669,
+              "median": 442,
+              "p95": 476,
+              "p99": 476,
+              "max": 476
+            },
+            "triangles": {
+              "mean": 30939.0277,
+              "median": 14336,
+              "p95": 73016,
+              "p99": 73016,
+              "max": 73016
+            },
+            "lines": {
+              "mean": 4970,
+              "median": 4970,
+              "p95": 4970,
+              "p99": 4970,
+              "max": 4970
+            },
+            "programs": [
+              49,
+              49
+            ],
+            "longTasks": 0,
+            "heavy": [],
+            "heap": {
+              "mean": 73882111.3769,
+              "median": 73876368,
+              "p95": 85628305,
+              "p99": 87053121,
+              "max": 87193001
+            },
+            "final": {
+              "t": 46993.19999999995,
+              "end": 46998.30000000005,
+              "time": 13,
+              "frame": 3878,
+              "calls": 476,
+              "triangles": 73016,
+              "points": 0,
+              "lines": 4970,
+              "geometries": 216,
+              "textures": 12,
+              "programs": 49,
+              "dpr": 1,
+              "heap": 74598382
+            }
+          }
+        ],
+        "idle": 0,
+        "seeks": [
+          {
+            "time": 0,
+            "calls": [
+              440
+            ],
+            "triangles": [
+              14332
+            ],
+            "bytes": 278320,
+            "uploads": 124,
+            "passes": {
+              "shadow": 119,
+              "transmission": 120,
+              "main": 201
+            }
+          },
+          {
+            "time": 1.3,
+            "calls": [
+              440,
+              440
+            ],
+            "triangles": [
+              14332,
+              14332
+            ],
+            "bytes": 278320,
+            "uploads": 124,
+            "passes": {
+              "shadow": 238,
+              "transmission": 240,
+              "main": 402
+            }
+          },
+          {
+            "time": 3.25,
+            "calls": [
+              442
+            ],
+            "triangles": [
+              14336
+            ],
+            "bytes": 278320,
+            "uploads": 124,
+            "passes": {
+              "shadow": 119,
+              "transmission": 121,
+              "main": 202
+            }
+          },
+          {
+            "time": 6.5,
+            "calls": [
+              442
+            ],
+            "triangles": [
+              14336
+            ],
+            "bytes": 278320,
+            "uploads": 124,
+            "passes": {
+              "shadow": 119,
+              "transmission": 121,
+              "main": 202
+            }
+          },
+          {
+            "time": 7.8,
+            "calls": [
+              464
+            ],
+            "triangles": [
+              14600
+            ],
+            "bytes": 278320,
+            "uploads": 124,
+            "passes": {
+              "shadow": 119,
+              "transmission": 132,
+              "main": 213
+            }
+          },
+          {
+            "time": 8.3,
+            "calls": [
+              467
+            ],
+            "triangles": [
+              17000
+            ],
+            "bytes": 278320,
+            "uploads": 124,
+            "passes": {
+              "shadow": 120,
+              "transmission": 133,
+              "main": 214
+            }
+          },
+          {
+            "time": 9.75,
+            "calls": [
+              476
+            ],
+            "triangles": [
+              73016
+            ],
+            "bytes": 159040,
+            "uploads": 62,
+            "passes": {
+              "shadow": 121,
+              "transmission": 137,
+              "main": 218
+            }
+          },
+          {
+            "time": 11.7,
+            "calls": [
+              476
+            ],
+            "triangles": [
+              73016
+            ],
+            "bytes": 159040,
+            "uploads": 62,
+            "passes": {
+              "shadow": 121,
+              "transmission": 137,
+              "main": 218
+            }
+          },
+          {
+            "time": 13,
+            "calls": [
+              476
+            ],
+            "triangles": [
+              73016
+            ],
+            "bytes": 159040,
+            "uploads": 62,
+            "passes": {
+              "shadow": 121,
+              "transmission": 137,
+              "main": 218
+            }
+          }
+        ]
+      },
+      {
+        "art": "realism",
+        "quality": "ultra",
+        "play": [
+          {
+            "fps": 99.2924,
+            "duration": 13002,
+            "intervalMs": {
+              "mean": 10.0713,
+              "median": 10,
+              "p95": 10.6,
+              "p99": 12.3,
+              "max": 45.2
+            },
+            "submissionMs": {
+              "mean": 3.4634,
+              "median": 3.3,
+              "p95": 4.4,
+              "p99": 6.3,
+              "max": 39.1
+            },
+            "calls": {
+              "mean": 455.8653,
+              "median": 442,
+              "p95": 480,
+              "p99": 480,
+              "max": 480
+            },
+            "triangles": {
+              "mean": 42351.2012,
+              "median": 14336,
+              "p95": 113776,
+              "p99": 113776,
+              "max": 113776
+            },
+            "lines": {
+              "mean": 4970,
+              "median": 4970,
+              "p95": 4970,
+              "p99": 4970,
+              "max": 4970
+            },
+            "programs": [
+              33,
+              49
+            ],
+            "longTasks": 0,
+            "heavy": [],
+            "heap": {
+              "mean": 101744689.5395,
+              "median": 101760607,
+              "p95": 113657221,
+              "p99": 115118826,
+              "max": 115791414
+            },
+            "final": {
+              "t": 15575.300000000047,
+              "end": 15578.70000000007,
+              "time": 13,
+              "frame": 1382,
+              "calls": 480,
+              "triangles": 113776,
+              "points": 0,
+              "lines": 4970,
+              "geometries": 216,
+              "textures": 12,
+              "programs": 49,
+              "dpr": 1,
+              "heap": 97745632
+            }
+          },
+          {
+            "fps": 99.9554,
+            "duration": 12995.8,
+            "intervalMs": {
+              "mean": 10.0045,
+              "median": 10,
+              "p95": 10.4,
+              "p99": 10.9,
+              "max": 15
+            },
+            "submissionMs": {
+              "mean": 3.252,
+              "median": 3.2,
+              "p95": 3.9,
+              "p99": 5.5,
+              "max": 8
+            },
+            "calls": {
+              "mean": 455.8792,
+              "median": 442,
+              "p95": 480,
+              "p99": 480,
+              "max": 480
+            },
+            "triangles": {
+              "mean": 42257.9508,
+              "median": 14336,
+              "p95": 113776,
+              "p99": 113776,
+              "max": 113776
+            },
+            "lines": {
+              "mean": 4970,
+              "median": 4970,
+              "p95": 4970,
+              "p99": 4970,
+              "max": 4970
+            },
+            "programs": [
+              49,
+              49
+            ],
+            "longTasks": 0,
+            "heavy": [],
+            "heap": {
+              "mean": 104156676.5008,
+              "median": 104194074,
+              "p95": 115885695,
+              "p99": 116832696,
+              "max": 117344298
+            },
+            "final": {
+              "t": 29155,
+              "end": 29158.5,
+              "time": 13,
+              "frame": 2683,
+              "calls": 480,
+              "triangles": 113776,
+              "points": 0,
+              "lines": 4970,
+              "geometries": 216,
+              "textures": 12,
+              "programs": 49,
+              "dpr": 1,
+              "heap": 97149178
+            }
+          },
+          {
+            "fps": 99.7784,
+            "duration": 12998.8,
+            "intervalMs": {
+              "mean": 10.0222,
+              "median": 10,
+              "p95": 10.6,
+              "p99": 11.9,
+              "max": 15
+            },
+            "submissionMs": {
+              "mean": 3.6002,
+              "median": 3.4,
+              "p95": 5.4,
+              "p99": 6.6,
+              "max": 9.2
+            },
+            "calls": {
+              "mean": 455.8991,
+              "median": 442,
+              "p95": 480,
+              "p99": 480,
+              "max": 480
+            },
+            "triangles": {
+              "mean": 42300.7889,
+              "median": 14336,
+              "p95": 113776,
+              "p99": 113776,
+              "max": 113776
+            },
+            "lines": {
+              "mean": 4970,
+              "median": 4970,
+              "p95": 4970,
+              "p99": 4970,
+              "max": 4970
+            },
+            "programs": [
+              49,
+              49
+            ],
+            "longTasks": 0,
+            "heavy": [],
+            "heap": {
+              "mean": 105070401.3891,
+              "median": 105162421,
+              "p95": 116864178,
+              "p99": 118212646,
+              "max": 118351299
+            },
+            "final": {
+              "t": 42720.40000000002,
+              "end": 42723.59999999998,
+              "time": 13,
+              "frame": 3982,
+              "calls": 480,
+              "triangles": 113776,
+              "points": 0,
+              "lines": 4970,
+              "geometries": 216,
+              "textures": 12,
+              "programs": 49,
+              "dpr": 1,
+              "heap": 95771717
+            }
+          }
+        ],
+        "idle": 0,
+        "seeks": [
+          {
+            "time": 0,
+            "calls": [
+              440
+            ],
+            "triangles": [
+              14332
+            ],
+            "bytes": 278320,
+            "uploads": 124,
+            "passes": {
+              "shadow": 119,
+              "transmission": 120,
+              "main": 201
+            }
+          },
+          {
+            "time": 1.3,
+            "calls": [
+              440,
+              440
+            ],
+            "triangles": [
+              14332,
+              14332
+            ],
+            "bytes": 278320,
+            "uploads": 124,
+            "passes": {
+              "shadow": 238,
+              "transmission": 240,
+              "main": 402
+            }
+          },
+          {
+            "time": 3.25,
+            "calls": [
+              442
+            ],
+            "triangles": [
+              14336
+            ],
+            "bytes": 278320,
+            "uploads": 124,
+            "passes": {
+              "shadow": 119,
+              "transmission": 121,
+              "main": 202
+            }
+          },
+          {
+            "time": 6.5,
+            "calls": [
+              442
+            ],
+            "triangles": [
+              14336
+            ],
+            "bytes": 278320,
+            "uploads": 124,
+            "passes": {
+              "shadow": 119,
+              "transmission": 121,
+              "main": 202
+            }
+          },
+          {
+            "time": 7.8,
+            "calls": [
+              464
+            ],
+            "triangles": [
+              14600
+            ],
+            "bytes": 278320,
+            "uploads": 124,
+            "passes": {
+              "shadow": 119,
+              "transmission": 132,
+              "main": 213
+            }
+          },
+          {
+            "time": 8.3,
+            "calls": [
+              467
+            ],
+            "triangles": [
+              17000
+            ],
+            "bytes": 278320,
+            "uploads": 124,
+            "passes": {
+              "shadow": 120,
+              "transmission": 133,
+              "main": 214
+            }
+          },
+          {
+            "time": 9.75,
+            "calls": [
+              480
+            ],
+            "triangles": [
+              113776
+            ],
+            "bytes": 159040,
+            "uploads": 62,
+            "passes": {
+              "shadow": 121,
+              "transmission": 139,
+              "main": 220
+            }
+          },
+          {
+            "time": 11.7,
+            "calls": [
+              480
+            ],
+            "triangles": [
+              113776
+            ],
+            "bytes": 159040,
+            "uploads": 62,
+            "passes": {
+              "shadow": 121,
+              "transmission": 139,
+              "main": 220
+            }
+          },
+          {
+            "time": 13,
+            "calls": [
+              480
+            ],
+            "triangles": [
+              113776
+            ],
+            "bytes": 159040,
+            "uploads": 62,
+            "passes": {
+              "shadow": 121,
+              "transmission": 139,
+              "main": 220
+            }
+          }
+        ]
+      },
+      {
+        "art": "studio",
+        "quality": "ultra",
+        "play": [
+          {
+            "fps": 99.5147,
+            "duration": 13003.1,
+            "intervalMs": {
+              "mean": 10.0488,
+              "median": 10,
+              "p95": 10.4,
+              "p99": 11.3,
+              "max": 40
+            },
+            "submissionMs": {
+              "mean": 3.0918,
+              "median": 2.9,
+              "p95": 3.8,
+              "p99": 5.3,
+              "max": 38.2
+            },
+            "calls": {
+              "mean": 451.6757,
+              "median": 442,
+              "p95": 466,
+              "p99": 466,
+              "max": 466
+            },
+            "triangles": {
+              "mean": 14527.9042,
+              "median": 14336,
+              "p95": 14840,
+              "p99": 14840,
+              "max": 14840
+            },
+            "lines": {
+              "mean": 4970,
+              "median": 4970,
+              "p95": 4970,
+              "p99": 4970,
+              "max": 4970
+            },
+            "programs": [
+              33,
+              43
+            ],
+            "longTasks": 0,
+            "heavy": [],
+            "heap": {
+              "mean": 141284908.0649,
+              "median": 141125694,
+              "p95": 153242677,
+              "p99": 154791605,
+              "max": 155201085
+            },
+            "final": {
+              "t": 15470.899999999907,
+              "end": 15473.899999999907,
+              "time": 13,
+              "frame": 1385,
+              "calls": 466,
+              "triangles": 14840,
+              "points": 0,
+              "lines": 4970,
+              "geometries": 213,
+              "textures": 12,
+              "programs": 43,
+              "dpr": 1,
+              "heap": 149172181
+            }
+          },
+          {
+            "fps": 99.9215,
+            "duration": 13000.2,
+            "intervalMs": {
+              "mean": 10.0079,
+              "median": 10,
+              "p95": 10.4,
+              "p99": 11,
+              "max": 14.5
+            },
+            "submissionMs": {
+              "mean": 2.9648,
+              "median": 2.9,
+              "p95": 3.7,
+              "p99": 4.2,
+              "max": 6.2
+            },
+            "calls": {
+              "mean": 451.6692,
+              "median": 442,
+              "p95": 466,
+              "p99": 466,
+              "max": 466
+            },
+            "triangles": {
+              "mean": 14527.3846,
+              "median": 14336,
+              "p95": 14840,
+              "p99": 14840,
+              "max": 14840
+            },
+            "lines": {
+              "mean": 4970,
+              "median": 4970,
+              "p95": 4970,
+              "p99": 4970,
+              "max": 4970
+            },
+            "programs": [
+              43,
+              43
+            ],
+            "longTasks": 0,
+            "heavy": [],
+            "heap": {
+              "mean": 142606238.3177,
+              "median": 142897397,
+              "p95": 154501172,
+              "p99": 155433262,
+              "max": 157200497
+            },
+            "final": {
+              "t": 29037.29999999993,
+              "end": 29042.199999999953,
+              "time": 13,
+              "frame": 2686,
+              "calls": 466,
+              "triangles": 14840,
+              "points": 0,
+              "lines": 4970,
+              "geometries": 213,
+              "textures": 12,
+              "programs": 43,
+              "dpr": 1,
+              "heap": 147904477
+            }
+          },
+          {
+            "fps": 100.0138,
+            "duration": 12998.2,
+            "intervalMs": {
+              "mean": 9.9986,
+              "median": 10,
+              "p95": 10.3,
+              "p99": 10.8,
+              "max": 11.4
+            },
+            "submissionMs": {
+              "mean": 2.9691,
+              "median": 2.9,
+              "p95": 3.6,
+              "p99": 5.6,
+              "max": 8.1
+            },
+            "calls": {
+              "mean": 451.6802,
+              "median": 442,
+              "p95": 466,
+              "p99": 466,
+              "max": 466
+            },
+            "triangles": {
+              "mean": 14527.6249,
+              "median": 14336,
+              "p95": 14840,
+              "p99": 14840,
+              "max": 14840
+            },
+            "lines": {
+              "mean": 4970,
+              "median": 4970,
+              "p95": 4970,
+              "p99": 4970,
+              "max": 4970
+            },
+            "programs": [
+              43,
+              43
+            ],
+            "longTasks": 0,
+            "heavy": [],
+            "heap": {
+              "mean": 144304206.5019,
+              "median": 144406134,
+              "p95": 156303688,
+              "p99": 156987885,
+              "max": 157319239
+            },
+            "final": {
+              "t": 42591.29999999993,
+              "end": 42594.19999999995,
+              "time": 13,
+              "frame": 3988,
+              "calls": 466,
+              "triangles": 14840,
+              "points": 0,
+              "lines": 4970,
+              "geometries": 213,
+              "textures": 12,
+              "programs": 43,
+              "dpr": 1,
+              "heap": 148194221
+            }
+          }
+        ],
+        "idle": 0,
+        "seeks": [
+          {
+            "time": 0,
+            "calls": [
+              440
+            ],
+            "triangles": [
+              14332
+            ],
+            "bytes": 278320,
+            "uploads": 124,
+            "passes": {
+              "shadow": 119,
+              "transmission": 120,
+              "main": 201
+            }
+          },
+          {
+            "time": 1.3,
+            "calls": [
+              440,
+              440
+            ],
+            "triangles": [
+              14332,
+              14332
+            ],
+            "bytes": 278320,
+            "uploads": 124,
+            "passes": {
+              "shadow": 238,
+              "transmission": 240,
+              "main": 402
+            }
+          },
+          {
+            "time": 3.25,
+            "calls": [
+              442
+            ],
+            "triangles": [
+              14336
+            ],
+            "bytes": 278320,
+            "uploads": 124,
+            "passes": {
+              "shadow": 119,
+              "transmission": 121,
+              "main": 202
+            }
+          },
+          {
+            "time": 6.5,
+            "calls": [
+              442
+            ],
+            "triangles": [
+              14336
+            ],
+            "bytes": 278320,
+            "uploads": 124,
+            "passes": {
+              "shadow": 119,
+              "transmission": 121,
+              "main": 202
+            }
+          },
+          {
+            "time": 7.8,
+            "calls": [
+              464
+            ],
+            "triangles": [
+              14600
+            ],
+            "bytes": 278320,
+            "uploads": 124,
+            "passes": {
+              "shadow": 119,
+              "transmission": 132,
+              "main": 213
+            }
+          },
+          {
+            "time": 8.3,
+            "calls": [
+              464
+            ],
+            "triangles": [
+              14600
+            ],
+            "bytes": 278320,
+            "uploads": 124,
+            "passes": {
+              "shadow": 119,
+              "transmission": 132,
+              "main": 213
+            }
+          },
+          {
+            "time": 9.75,
+            "calls": [
+              466
+            ],
+            "triangles": [
+              14840
+            ],
+            "bytes": 159040,
+            "uploads": 62,
+            "passes": {
+              "shadow": 119,
+              "transmission": 133,
+              "main": 214
+            }
+          },
+          {
+            "time": 11.7,
+            "calls": [
+              466
+            ],
+            "triangles": [
+              14840
+            ],
+            "bytes": 159040,
+            "uploads": 62,
+            "passes": {
+              "shadow": 119,
+              "transmission": 133,
+              "main": 214
+            }
+          },
+          {
+            "time": 13,
+            "calls": [
+              466
+            ],
+            "triangles": [
+              14840
+            ],
+            "bytes": 159040,
+            "uploads": 62,
+            "passes": {
+              "shadow": 119,
+              "transmission": 133,
+              "main": 214
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "optimized": {
+    "cold": {
+      "openToButton": 4131.4,
+      "firstIndexedDraw": 499.6,
+      "programs": 57,
+      "shaders": 114,
+      "networkCount": 87,
+      "transferSize": 27700449,
+      "encoded": 27674349,
+      "decoded": 27674349,
+      "hdr": {
+        "name": "http://127.0.0.1:4321/environments/evening_museum_courtyard_1k.hdr",
+        "transferSize": 1490125,
+        "encodedBodySize": 1489825,
+        "decodedBodySize": 1489825,
+        "duration": 4.600000000093132
+      },
+      "tasks": [
+        [
+          891.6000000000931,
+          65
+        ],
+        [
+          1089.8000000000466,
+          356
+        ],
+        [
+          1539.1000000000931,
+          59
+        ],
+        [
+          2095.9000000001397,
+          2745
+        ]
+      ]
+    },
+    "warm": {
+      "openToButton": 948.9,
+      "firstIndexedDraw": 440.7,
+      "programs": 57,
+      "shaders": 114,
+      "networkCount": 87,
+      "transferSize": 16500,
+      "encoded": 27322965,
+      "decoded": 27322965,
+      "hdr": {
+        "name": "http://127.0.0.1:4321/environments/evening_museum_courtyard_1k.hdr",
+        "transferSize": 300,
+        "encodedBodySize": 1489825,
+        "decodedBodySize": 1489825,
+        "duration": 2
+      },
+      "tasks": [
+        [
+          596.6999999999534,
+          125
+        ],
+        [
+          741.9000000001397,
+          59
+        ],
+        [
+          890.6000000000931,
+          273
+        ]
+      ]
+    },
+    "inventory": {
+      "materials": 151,
+      "depth": 121,
+      "buffers": 932552,
+      "usage": {
+        "http://127.0.0.1:4321/textures/residence/concrete-color.webp": 54,
+        "http://127.0.0.1:4321/textures/residence/concrete-surface.webp": 108,
+        "http://127.0.0.1:4321/textures/residence/wood-color.webp": 15,
+        "http://127.0.0.1:4321/textures/residence/wood-surface.webp": 30,
+        "http://127.0.0.1:4321/textures/residence/stone-color.webp": 3,
+        "http://127.0.0.1:4321/textures/residence/stone-surface.webp": 6
+      }
+    },
+    "results": [
+      {
+        "art": "noir",
+        "quality": "ultra",
+        "play": [
+          {
+            "fps": 100.0354,
+            "duration": 12995.4,
+            "intervalMs": {
+              "mean": 9.9965,
+              "median": 10,
+              "p95": 10.4,
+              "p99": 11.2,
+              "max": 12.1
+            },
+            "submissionMs": {
+              "mean": 1.9586,
+              "median": 2.4,
+              "p95": 3.3,
+              "p99": 3.9,
+              "max": 6
+            },
+            "calls": {
+              "mean": 235.4435,
+              "median": 293,
+              "p95": 427,
+              "p99": 430,
+              "max": 433
+            },
+            "triangles": {
+              "mean": 22872.661,
+              "median": 6056,
+              "p95": 73016,
+              "p99": 73016,
+              "max": 73016
+            },
+            "lines": {
+              "mean": 881.2145,
+              "median": 146,
+              "p95": 4255,
+              "p99": 4451,
+              "max": 4451
+            },
+            "programs": [
+              51,
+              51
+            ],
+            "longTasks": 0,
+            "heavy": [],
+            "heap": {
+              "mean": 68509958.5926,
+              "median": 68535096,
+              "p95": 80843392,
+              "p99": 82453475,
+              "max": 82673859
+            },
+            "final": {
+              "t": 19231.800000000047,
+              "end": 19234.800000000047,
+              "time": 13,
+              "frame": 1393,
+              "calls": 293,
+              "triangles": 58284,
+              "points": 0,
+              "lines": 0,
+              "geometries": 220,
+              "textures": 12,
+              "programs": 51,
+              "dpr": 1,
+              "heap": 60513074
+            }
+          },
+          {
+            "fps": 99.9992,
+            "duration": 12990.1,
+            "intervalMs": {
+              "mean": 10.0001,
+              "median": 10,
+              "p95": 10.3,
+              "p99": 10.9,
+              "max": 14.9
+            },
+            "submissionMs": {
+              "mean": 1.9275,
+              "median": 2.4,
+              "p95": 3.5,
+              "p99": 4.1,
+              "max": 6.3
+            },
+            "calls": {
+              "mean": 235.3077,
+              "median": 293,
+              "p95": 427,
+              "p99": 430,
+              "max": 433
+            },
+            "triangles": {
+              "mean": 22834.1169,
+              "median": 6056,
+              "p95": 73016,
+              "p99": 73016,
+              "max": 73016
+            },
+            "lines": {
+              "mean": 881.8738,
+              "median": 146,
+              "p95": 4255,
+              "p99": 4451,
+              "max": 4451
+            },
+            "programs": [
+              51,
+              51
+            ],
+            "longTasks": 0,
+            "heavy": [],
+            "heap": {
+              "mean": 71229157.4577,
+              "median": 71852307,
+              "p95": 82664125,
+              "p99": 83966876,
+              "max": 84342583
+            },
+            "final": {
+              "t": 32796.80000000005,
+              "end": 32799.10000000009,
+              "time": 13,
+              "frame": 2694,
+              "calls": 293,
+              "triangles": 58284,
+              "points": 0,
+              "lines": 0,
+              "geometries": 220,
+              "textures": 12,
+              "programs": 51,
+              "dpr": 1,
+              "heap": 70636214
+            }
+          },
+          {
+            "fps": 100.0123,
+            "duration": 12998.4,
+            "intervalMs": {
+              "mean": 9.9988,
+              "median": 10,
+              "p95": 10.3,
+              "p99": 10.8,
+              "max": 13.7
+            },
+            "submissionMs": {
+              "mean": 1.8896,
+              "median": 2.4,
+              "p95": 3.3,
+              "p99": 3.8,
+              "max": 5.5
+            },
+            "calls": {
+              "mean": 235.445,
+              "median": 293,
+              "p95": 427,
+              "p99": 430,
+              "max": 433
+            },
+            "triangles": {
+              "mean": 22872.6887,
+              "median": 6056,
+              "p95": 73016,
+              "p99": 73016,
+              "max": 73016
+            },
+            "lines": {
+              "mean": 881.1845,
+              "median": 146,
+              "p95": 4255,
+              "p99": 4451,
+              "max": 4451
+            },
+            "programs": [
+              51,
+              51
+            ],
+            "longTasks": 0,
+            "heavy": [],
+            "heap": {
+              "mean": 69276295.9078,
+              "median": 68794598,
+              "p95": 82660503,
+              "p99": 84626138,
+              "max": 84815253
+            },
+            "final": {
+              "t": 46362.40000000014,
+              "end": 46364.700000000186,
+              "time": 13,
+              "frame": 3996,
+              "calls": 293,
+              "triangles": 58284,
+              "points": 0,
+              "lines": 0,
+              "geometries": 220,
+              "textures": 12,
+              "programs": 51,
+              "dpr": 1,
+              "heap": 71073976
+            }
+          }
+        ],
+        "idle": 0,
+        "seeks": [
+          {
+            "time": 0,
+            "calls": [
+              1
+            ],
+            "triangles": [
+              2
+            ],
+            "bytes": 0,
+            "uploads": 0,
+            "passes": {
+              "shadow": 0,
+              "transmission": 0,
+              "main": 1
+            }
+          },
+          {
+            "time": 1.3,
+            "calls": [
+              5,
+              5
+            ],
+            "triangles": [
+              26,
+              26
+            ],
+            "bytes": 1504,
+            "uploads": 4,
+            "passes": {
+              "shadow": 2,
+              "transmission": 0,
+              "main": 8
+            }
+          },
+          {
+            "time": 3.25,
+            "calls": [
+              40
+            ],
+            "triangles": [
+              340
+            ],
+            "bytes": 9520,
+            "uploads": 18,
+            "passes": {
+              "shadow": 14,
+              "transmission": 0,
+              "main": 26
+            }
+          },
+          {
+            "time": 6.5,
+            "calls": [
+              323
+            ],
+            "triangles": [
+              6056
+            ],
+            "bytes": 183320,
+            "uploads": 57,
+            "passes": {
+              "shadow": 88,
+              "transmission": 90,
+              "main": 145
+            }
+          },
+          {
+            "time": 7.8,
+            "calls": [
+              427
+            ],
+            "triangles": [
+              14600
+            ],
+            "bytes": 112288,
+            "uploads": 29,
+            "passes": {
+              "shadow": 119,
+              "transmission": 132,
+              "main": 176
+            }
+          },
+          {
+            "time": 8.3,
+            "calls": [
+              427
+            ],
+            "triangles": [
+              17000
+            ],
+            "bytes": 83420,
+            "uploads": 11,
+            "passes": {
+              "shadow": 120,
+              "transmission": 133,
+              "main": 174
+            }
+          },
+          {
+            "time": 9.75,
+            "calls": [
+              414
+            ],
+            "triangles": [
+              73016
+            ],
+            "bytes": 0,
+            "uploads": 0,
+            "passes": {
+              "shadow": 121,
+              "transmission": 137,
+              "main": 156
+            }
+          },
+          {
+            "time": 11.7,
+            "calls": [
+              414
+            ],
+            "triangles": [
+              73016
+            ],
+            "bytes": 0,
+            "uploads": 0,
+            "passes": {
+              "shadow": 121,
+              "transmission": 137,
+              "main": 156
+            }
+          },
+          {
+            "time": 13,
+            "calls": [
+              414
+            ],
+            "triangles": [
+              73016
+            ],
+            "bytes": 0,
+            "uploads": 0,
+            "passes": {
+              "shadow": 121,
+              "transmission": 137,
+              "main": 156
+            }
+          }
+        ]
+      },
+      {
+        "art": "realism",
+        "quality": "ultra",
+        "play": [
+          {
+            "fps": 100.0138,
+            "duration": 12998.2,
+            "intervalMs": {
+              "mean": 9.9986,
+              "median": 10,
+              "p95": 10.3,
+              "p99": 10.9,
+              "max": 13.8
+            },
+            "submissionMs": {
+              "mean": 1.8989,
+              "median": 2.3,
+              "p95": 3.3,
+              "p99": 3.7,
+              "max": 6.7
+            },
+            "calls": {
+              "mean": 236.555,
+              "median": 297,
+              "p95": 427,
+              "p99": 430,
+              "max": 433
+            },
+            "triangles": {
+              "mean": 34182.7271,
+              "median": 6056,
+              "p95": 113776,
+              "p99": 113776,
+              "max": 113776
+            },
+            "lines": {
+              "mean": 881.196,
+              "median": 146,
+              "p95": 4255,
+              "p99": 4451,
+              "max": 4451
+            },
+            "programs": [
+              51,
+              51
+            ],
+            "longTasks": 0,
+            "heavy": [],
+            "heap": {
+              "mean": 91221776.0077,
+              "median": 94399657,
+              "p95": 109229121,
+              "p99": 111499798,
+              "max": 112247856
+            },
+            "final": {
+              "t": 15566.899999999907,
+              "end": 15569.5,
+              "time": 13,
+              "frame": 1393,
+              "calls": 297,
+              "triangles": 99044,
+              "points": 0,
+              "lines": 0,
+              "geometries": 220,
+              "textures": 12,
+              "programs": 51,
+              "dpr": 1,
+              "heap": 82564799
+            }
+          },
+          {
+            "fps": 99.8984,
+            "duration": 12993.2,
+            "intervalMs": {
+              "mean": 10.0102,
+              "median": 10,
+              "p95": 10.3,
+              "p99": 11.5,
+              "max": 14.2
+            },
+            "submissionMs": {
+              "mean": 1.9429,
+              "median": 2.3,
+              "p95": 3.5,
+              "p99": 5,
+              "max": 6.7
+            },
+            "calls": {
+              "mean": 236.2664,
+              "median": 297,
+              "p95": 427,
+              "p99": 430,
+              "max": 432
+            },
+            "triangles": {
+              "mean": 34062.0293,
+              "median": 6056,
+              "p95": 113776,
+              "p99": 113776,
+              "max": 113776
+            },
+            "lines": {
+              "mean": 879.9731,
+              "median": 146,
+              "p95": 4307,
+              "p99": 4451,
+              "max": 4451
+            },
+            "programs": [
+              51,
+              51
+            ],
+            "longTasks": 0,
+            "heavy": [],
+            "heap": {
+              "mean": 71607949.4711,
+              "median": 71434343,
+              "p95": 83099704,
+              "p99": 84240608,
+              "max": 84856177
+            },
+            "final": {
+              "t": 29122.199999999953,
+              "end": 29125.100000000093,
+              "time": 13,
+              "frame": 2693,
+              "calls": 297,
+              "triangles": 99044,
+              "points": 0,
+              "lines": 0,
+              "geometries": 220,
+              "textures": 12,
+              "programs": 51,
+              "dpr": 1,
+              "heap": 64274155
+            }
+          },
+          {
+            "fps": 100.0169,
+            "duration": 12997.8,
+            "intervalMs": {
+              "mean": 9.9983,
+              "median": 10,
+              "p95": 10.2,
+              "p99": 11.1,
+              "max": 15.7
+            },
+            "submissionMs": {
+              "mean": 1.8865,
+              "median": 2.3,
+              "p95": 3.2,
+              "p99": 3.6,
+              "max": 6.9
+            },
+            "calls": {
+              "mean": 236.5626,
+              "median": 297,
+              "p95": 427,
+              "p99": 430,
+              "max": 433
+            },
+            "triangles": {
+              "mean": 34182.8194,
+              "median": 6056,
+              "p95": 113776,
+              "p99": 113776,
+              "max": 113776
+            },
+            "lines": {
+              "mean": 881.1261,
+              "median": 146,
+              "p95": 4255,
+              "p99": 4451,
+              "max": 4451
+            },
+            "programs": [
+              51,
+              51
+            ],
+            "longTasks": 0,
+            "heavy": [],
+            "heap": {
+              "mean": 71308765.0085,
+              "median": 71569180,
+              "p95": 83202798,
+              "p99": 84832584,
+              "max": 85210749
+            },
+            "final": {
+              "t": 42693,
+              "end": 42695.39999999991,
+              "time": 13,
+              "frame": 3995,
+              "calls": 297,
+              "triangles": 99044,
+              "points": 0,
+              "lines": 0,
+              "geometries": 220,
+              "textures": 12,
+              "programs": 51,
+              "dpr": 1,
+              "heap": 69321218
+            }
+          }
+        ],
+        "idle": 0,
+        "seeks": [
+          {
+            "time": 0,
+            "calls": [
+              1
+            ],
+            "triangles": [
+              2
+            ],
+            "bytes": 0,
+            "uploads": 0,
+            "passes": {
+              "shadow": 0,
+              "transmission": 0,
+              "main": 1
+            }
+          },
+          {
+            "time": 1.3,
+            "calls": [
+              5,
+              5
+            ],
+            "triangles": [
+              26,
+              26
+            ],
+            "bytes": 1504,
+            "uploads": 4,
+            "passes": {
+              "shadow": 2,
+              "transmission": 0,
+              "main": 8
+            }
+          },
+          {
+            "time": 3.25,
+            "calls": [
+              40
+            ],
+            "triangles": [
+              340
+            ],
+            "bytes": 9520,
+            "uploads": 18,
+            "passes": {
+              "shadow": 14,
+              "transmission": 0,
+              "main": 26
+            }
+          },
+          {
+            "time": 6.5,
+            "calls": [
+              323
+            ],
+            "triangles": [
+              6056
+            ],
+            "bytes": 183320,
+            "uploads": 57,
+            "passes": {
+              "shadow": 88,
+              "transmission": 90,
+              "main": 145
+            }
+          },
+          {
+            "time": 7.8,
+            "calls": [
+              427
+            ],
+            "triangles": [
+              14600
+            ],
+            "bytes": 112288,
+            "uploads": 29,
+            "passes": {
+              "shadow": 119,
+              "transmission": 132,
+              "main": 176
+            }
+          },
+          {
+            "time": 8.3,
+            "calls": [
+              427
+            ],
+            "triangles": [
+              17000
+            ],
+            "bytes": 83420,
+            "uploads": 11,
+            "passes": {
+              "shadow": 120,
+              "transmission": 133,
+              "main": 174
+            }
+          },
+          {
+            "time": 9.75,
+            "calls": [
+              418
+            ],
+            "triangles": [
+              113776
+            ],
+            "bytes": 0,
+            "uploads": 0,
+            "passes": {
+              "shadow": 121,
+              "transmission": 139,
+              "main": 158
+            }
+          },
+          {
+            "time": 11.7,
+            "calls": [
+              418
+            ],
+            "triangles": [
+              113776
+            ],
+            "bytes": 0,
+            "uploads": 0,
+            "passes": {
+              "shadow": 121,
+              "transmission": 139,
+              "main": 158
+            }
+          },
+          {
+            "time": 13,
+            "calls": [
+              418
+            ],
+            "triangles": [
+              113776
+            ],
+            "bytes": 0,
+            "uploads": 0,
+            "passes": {
+              "shadow": 121,
+              "transmission": 139,
+              "main": 158
+            }
+          }
+        ]
+      },
+      {
+        "art": "studio",
+        "quality": "ultra",
+        "play": [
+          {
+            "fps": 99.9215,
+            "duration": 12990.2,
+            "intervalMs": {
+              "mean": 10.0079,
+              "median": 10,
+              "p95": 10.4,
+              "p99": 11.5,
+              "max": 14.7
+            },
+            "submissionMs": {
+              "mean": 2.1056,
+              "median": 2.3,
+              "p95": 4.3,
+              "p99": 6.2,
+              "max": 8.2
+            },
+            "calls": {
+              "mean": 232.2371,
+              "median": 285,
+              "p95": 426,
+              "p99": 430,
+              "max": 433
+            },
+            "triangles": {
+              "mean": 7231.2179,
+              "median": 6056,
+              "p95": 14840,
+              "p99": 14840,
+              "max": 14840
+            },
+            "lines": {
+              "mean": 882.5527,
+              "median": 146,
+              "p95": 4307,
+              "p99": 4451,
+              "max": 4451
+            },
+            "programs": [
+              51,
+              51
+            ],
+            "longTasks": 0,
+            "heavy": [],
+            "heap": {
+              "mean": 71426843.0208,
+              "median": 71668191,
+              "p95": 83351874,
+              "p99": 84551784,
+              "max": 84722730
+            },
+            "final": {
+              "t": 15504.799999999814,
+              "end": 15507.299999999814,
+              "time": 13,
+              "frame": 1391,
+              "calls": 285,
+              "triangles": 10140,
+              "points": 0,
+              "lines": 0,
+              "geometries": 220,
+              "textures": 12,
+              "programs": 51,
+              "dpr": 1,
+              "heap": 59139464
+            }
+          },
+          {
+            "fps": 100.0439,
+            "duration": 12994.3,
+            "intervalMs": {
+              "mean": 9.9956,
+              "median": 10,
+              "p95": 10.5,
+              "p99": 11.7,
+              "max": 13.5
+            },
+            "submissionMs": {
+              "mean": 2.0991,
+              "median": 2.3,
+              "p95": 4.3,
+              "p99": 5.8,
+              "max": 8.4
+            },
+            "calls": {
+              "mean": 232.4988,
+              "median": 285,
+              "p95": 426,
+              "p99": 430,
+              "max": 433
+            },
+            "triangles": {
+              "mean": 7242.887,
+              "median": 6056,
+              "p95": 14840,
+              "p99": 14840,
+              "max": 14840
+            },
+            "lines": {
+              "mean": 881.1468,
+              "median": 146,
+              "p95": 4255,
+              "p99": 4451,
+              "max": 4451
+            },
+            "programs": [
+              51,
+              51
+            ],
+            "longTasks": 0,
+            "heavy": [],
+            "heap": {
+              "mean": 73057285.7448,
+              "median": 73409695,
+              "p95": 84725309,
+              "p99": 85480642,
+              "max": 86533898
+            },
+            "final": {
+              "t": 29060.299999999814,
+              "end": 29062.899999999907,
+              "time": 13,
+              "frame": 2693,
+              "calls": 285,
+              "triangles": 10140,
+              "points": 0,
+              "lines": 0,
+              "geometries": 220,
+              "textures": 12,
+              "programs": 51,
+              "dpr": 1,
+              "heap": 68824054
+            }
+          },
+          {
+            "fps": 99.9831,
+            "duration": 13002.2,
+            "intervalMs": {
+              "mean": 10.0017,
+              "median": 10,
+              "p95": 10.4,
+              "p99": 11,
+              "max": 14.4
+            },
+            "submissionMs": {
+              "mean": 1.9188,
+              "median": 2.3,
+              "p95": 3.5,
+              "p99": 3.9,
+              "max": 4.2
+            },
+            "calls": {
+              "mean": 232.5058,
+              "median": 285,
+              "p95": 426,
+              "p99": 430,
+              "max": 433
+            },
+            "triangles": {
+              "mean": 7242.9977,
+              "median": 6056,
+              "p95": 14840,
+              "p99": 14840,
+              "max": 14840
+            },
+            "lines": {
+              "mean": 881.0484,
+              "median": 146,
+              "p95": 4255,
+              "p99": 4451,
+              "max": 4451
+            },
+            "programs": [
+              51,
+              51
+            ],
+            "longTasks": 0,
+            "heavy": [],
+            "heap": {
+              "mean": 74297968.1099,
+              "median": 74503972,
+              "p95": 86030883,
+              "p99": 87079958,
+              "max": 87326281
+            },
+            "final": {
+              "t": 42624.799999999814,
+              "end": 42628.19999999995,
+              "time": 13,
+              "frame": 3995,
+              "calls": 285,
+              "triangles": 10140,
+              "points": 0,
+              "lines": 0,
+              "geometries": 220,
+              "textures": 12,
+              "programs": 51,
+              "dpr": 1,
+              "heap": 75120695
+            }
+          }
+        ],
+        "idle": 0,
+        "seeks": [
+          {
+            "time": 0,
+            "calls": [
+              1
+            ],
+            "triangles": [
+              2
+            ],
+            "bytes": 0,
+            "uploads": 0,
+            "passes": {
+              "shadow": 0,
+              "transmission": 0,
+              "main": 1
+            }
+          },
+          {
+            "time": 1.3,
+            "calls": [
+              5,
+              5
+            ],
+            "triangles": [
+              26,
+              26
+            ],
+            "bytes": 1504,
+            "uploads": 4,
+            "passes": {
+              "shadow": 2,
+              "transmission": 0,
+              "main": 8
+            }
+          },
+          {
+            "time": 3.25,
+            "calls": [
+              40
+            ],
+            "triangles": [
+              340
+            ],
+            "bytes": 9520,
+            "uploads": 18,
+            "passes": {
+              "shadow": 14,
+              "transmission": 0,
+              "main": 26
+            }
+          },
+          {
+            "time": 6.5,
+            "calls": [
+              323
+            ],
+            "triangles": [
+              6056
+            ],
+            "bytes": 183320,
+            "uploads": 57,
+            "passes": {
+              "shadow": 88,
+              "transmission": 90,
+              "main": 145
+            }
+          },
+          {
+            "time": 7.8,
+            "calls": [
+              427
+            ],
+            "triangles": [
+              14600
+            ],
+            "bytes": 112288,
+            "uploads": 29,
+            "passes": {
+              "shadow": 119,
+              "transmission": 132,
+              "main": 176
+            }
+          },
+          {
+            "time": 8.3,
+            "calls": [
+              424
+            ],
+            "triangles": [
+              14600
+            ],
+            "bytes": 83420,
+            "uploads": 11,
+            "passes": {
+              "shadow": 119,
+              "transmission": 132,
+              "main": 173
+            }
+          },
+          {
+            "time": 9.75,
+            "calls": [
+              404
+            ],
+            "triangles": [
+              14840
+            ],
+            "bytes": 0,
+            "uploads": 0,
+            "passes": {
+              "shadow": 119,
+              "transmission": 133,
+              "main": 152
+            }
+          },
+          {
+            "time": 11.7,
+            "calls": [
+              404
+            ],
+            "triangles": [
+              14840
+            ],
+            "bytes": 0,
+            "uploads": 0,
+            "passes": {
+              "shadow": 119,
+              "transmission": 133,
+              "main": 152
+            }
+          },
+          {
+            "time": 13,
+            "calls": [
+              404
+            ],
+            "triangles": [
+              14840
+            ],
+            "bytes": 0,
+            "uploads": 0,
+            "passes": {
+              "shadow": 119,
+              "transmission": 133,
+              "main": 152
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "profiles": {
+    "cold": {
+      "openToButton": 3883.8,
+      "firstIndexedDraw": 501,
+      "programs": 57,
+      "shaders": 114,
+      "networkCount": 87,
+      "transferSize": 27700449,
+      "encoded": 27674349,
+      "decoded": 27674349,
+      "hdr": {
+        "name": "http://127.0.0.1:4321/environments/evening_museum_courtyard_1k.hdr",
+        "transferSize": 1490125,
+        "encodedBodySize": 1489825,
+        "decodedBodySize": 1489825,
+        "duration": 5.2999999998137355
+      },
+      "tasks": [
+        [
+          880.8999999999069,
+          62
+        ],
+        [
+          1078.5,
+          351
+        ],
+        [
+          1524.8999999999069,
+          54
+        ],
+        [
+          2083.0999999998603,
+          2498
+        ]
+      ]
+    },
+    "warm": {
+      "openToButton": 950.4,
+      "firstIndexedDraw": 446.2,
+      "programs": 57,
+      "shaders": 114,
+      "networkCount": 87,
+      "transferSize": 16500,
+      "encoded": 27322965,
+      "decoded": 27322965,
+      "hdr": {
+        "name": "http://127.0.0.1:4321/environments/evening_museum_courtyard_1k.hdr",
+        "transferSize": 300,
+        "encodedBodySize": 1489825,
+        "decodedBodySize": 1489825,
+        "duration": 2.699999999953434
+      },
+      "tasks": [
+        [
+          610.8999999999069,
+          132
+        ],
+        [
+          898.3999999999069,
+          279
+        ]
+      ]
+    },
+    "inventory": {
+      "materials": 151,
+      "depth": 121,
+      "buffers": 932552,
+      "usage": {
+        "http://127.0.0.1:4321/textures/residence/concrete-color.webp": 54,
+        "http://127.0.0.1:4321/textures/residence/concrete-surface.webp": 108,
+        "http://127.0.0.1:4321/textures/residence/wood-color.webp": 15,
+        "http://127.0.0.1:4321/textures/residence/wood-surface.webp": 30,
+        "http://127.0.0.1:4321/textures/residence/stone-color.webp": 3,
+        "http://127.0.0.1:4321/textures/residence/stone-surface.webp": 6
+      }
+    },
+    "results": [
+      {
+        "art": "noir",
+        "quality": "high",
+        "play": [
+          {
+            "fps": 99.9308,
+            "duration": 12999,
+            "intervalMs": {
+              "mean": 10.0069,
+              "median": 10,
+              "p95": 10.5,
+              "p99": 11.3,
+              "max": 14.4
+            },
+            "submissionMs": {
+              "mean": 1.9783,
+              "median": 2.4,
+              "p95": 3.4,
+              "p99": 3.9,
+              "max": 6.1
+            },
+            "calls": {
+              "mean": 235.3831,
+              "median": 293,
+              "p95": 427,
+              "p99": 430,
+              "max": 432
+            },
+            "triangles": {
+              "mean": 21392.6554,
+              "median": 6056,
+              "p95": 67392,
+              "p99": 67392,
+              "max": 67392
+            },
+            "lines": {
+              "mean": 879.9177,
+              "median": 146,
+              "p95": 4255,
+              "p99": 4451,
+              "max": 4451
+            },
+            "programs": [
+              51,
+              51
+            ],
+            "longTasks": 0,
+            "heavy": [],
+            "heap": {
+              "mean": 69113718.29,
+              "median": 69224412,
+              "p95": 81019228,
+              "p99": 82547990,
+              "max": 83317389
+            },
+            "final": {
+              "t": 18974.09999999986,
+              "end": 18976.800000000047,
+              "time": 13,
+              "frame": 1393,
+              "calls": 293,
+              "triangles": 53588,
+              "points": 0,
+              "lines": 0,
+              "geometries": 220,
+              "textures": 12,
+              "programs": 51,
+              "dpr": 1,
+              "heap": 74648788
+            }
+          },
+          {
+            "fps": 99.9631,
+            "duration": 12994.8,
+            "intervalMs": {
+              "mean": 10.0037,
+              "median": 10,
+              "p95": 10.5,
+              "p99": 11.3,
+              "max": 15.1
+            },
+            "submissionMs": {
+              "mean": 2.0832,
+              "median": 2.4,
+              "p95": 3.9,
+              "p99": 5.6,
+              "max": 7.6
+            },
+            "calls": {
+              "mean": 235.4015,
+              "median": 293,
+              "p95": 427,
+              "p99": 430,
+              "max": 433
+            },
+            "triangles": {
+              "mean": 21358.7046,
+              "median": 6056,
+              "p95": 67392,
+              "p99": 67392,
+              "max": 67392
+            },
+            "lines": {
+              "mean": 881.9015,
+              "median": 146,
+              "p95": 4255,
+              "p99": 4451,
+              "max": 4451
+            },
+            "programs": [
+              51,
+              51
+            ],
+            "longTasks": 0,
+            "heavy": [],
+            "heap": {
+              "mean": 70186683.4938,
+              "median": 69796165,
+              "p95": 82394086,
+              "p99": 83723270,
+              "max": 84846036
+            },
+            "final": {
+              "t": 32538.300000000047,
+              "end": 32545.899999999907,
+              "time": 13,
+              "frame": 2694,
+              "calls": 293,
+              "triangles": 53588,
+              "points": 0,
+              "lines": 0,
+              "geometries": 220,
+              "textures": 12,
+              "programs": 51,
+              "dpr": 1,
+              "heap": 82858955
+            }
+          },
+          {
+            "fps": 99.91,
+            "duration": 13001.7,
+            "intervalMs": {
+              "mean": 10.009,
+              "median": 10,
+              "p95": 10.6,
+              "p99": 11.5,
+              "max": 15.1
+            },
+            "submissionMs": {
+              "mean": 2.149,
+              "median": 2.3,
+              "p95": 4.3,
+              "p99": 5.7,
+              "max": 6.5
+            },
+            "calls": {
+              "mean": 235.3054,
+              "median": 293,
+              "p95": 427,
+              "p99": 430,
+              "max": 433
+            },
+            "triangles": {
+              "mean": 21348.0585,
+              "median": 6056,
+              "p95": 67392,
+              "p99": 67392,
+              "max": 67392
+            },
+            "lines": {
+              "mean": 881.8738,
+              "median": 146,
+              "p95": 4255,
+              "p99": 4451,
+              "max": 4451
+            },
+            "programs": [
+              51,
+              51
+            ],
+            "longTasks": 0,
+            "heavy": [],
+            "heap": {
+              "mean": 72483757.2377,
+              "median": 72700556,
+              "p95": 84068271,
+              "p99": 85492679,
+              "max": 85545615
+            },
+            "final": {
+              "t": 46132.09999999986,
+              "end": 46135.80000000005,
+              "time": 13,
+              "frame": 3995,
+              "calls": 293,
+              "triangles": 53588,
+              "points": 0,
+              "lines": 0,
+              "geometries": 220,
+              "textures": 12,
+              "programs": 51,
+              "dpr": 1,
+              "heap": 65254738
+            }
+          }
+        ],
+        "idle": 0,
+        "seeks": [
+          {
+            "time": 0,
+            "calls": [
+              1
+            ],
+            "triangles": [
+              2
+            ],
+            "bytes": 0,
+            "uploads": 0,
+            "passes": {
+              "shadow": 0,
+              "transmission": 0,
+              "main": 1
+            }
+          },
+          {
+            "time": 1.3,
+            "calls": [
+              5,
+              5
+            ],
+            "triangles": [
+              26,
+              26
+            ],
+            "bytes": 1504,
+            "uploads": 4,
+            "passes": {
+              "shadow": 2,
+              "transmission": 0,
+              "main": 8
+            }
+          },
+          {
+            "time": 3.25,
+            "calls": [
+              40
+            ],
+            "triangles": [
+              340
+            ],
+            "bytes": 9520,
+            "uploads": 18,
+            "passes": {
+              "shadow": 14,
+              "transmission": 0,
+              "main": 26
+            }
+          },
+          {
+            "time": 6.5,
+            "calls": [
+              323
+            ],
+            "triangles": [
+              6056
+            ],
+            "bytes": 183320,
+            "uploads": 57,
+            "passes": {
+              "shadow": 88,
+              "transmission": 90,
+              "main": 145
+            }
+          },
+          {
+            "time": 7.8,
+            "calls": [
+              427
+            ],
+            "triangles": [
+              14600
+            ],
+            "bytes": 112288,
+            "uploads": 29,
+            "passes": {
+              "shadow": 119,
+              "transmission": 132,
+              "main": 176
+            }
+          },
+          {
+            "time": 8.3,
+            "calls": [
+              427
+            ],
+            "triangles": [
+              17000
+            ],
+            "bytes": 83420,
+            "uploads": 11,
+            "passes": {
+              "shadow": 120,
+              "transmission": 133,
+              "main": 174
+            }
+          },
+          {
+            "time": 9.75,
+            "calls": [
+              414
+            ],
+            "triangles": [
+              67392
+            ],
+            "bytes": 0,
+            "uploads": 0,
+            "passes": {
+              "shadow": 121,
+              "transmission": 137,
+              "main": 156
+            }
+          },
+          {
+            "time": 11.7,
+            "calls": [
+              414
+            ],
+            "triangles": [
+              67392
+            ],
+            "bytes": 0,
+            "uploads": 0,
+            "passes": {
+              "shadow": 121,
+              "transmission": 137,
+              "main": 156
+            }
+          },
+          {
+            "time": 13,
+            "calls": [
+              414
+            ],
+            "triangles": [
+              67392
+            ],
+            "bytes": 0,
+            "uploads": 0,
+            "passes": {
+              "shadow": 121,
+              "transmission": 137,
+              "main": 156
+            }
+          }
+        ]
+      },
+      {
+        "art": "noir",
+        "quality": "balanced",
+        "play": [
+          {
+            "fps": 99.9738,
+            "duration": 12993.4,
+            "intervalMs": {
+              "mean": 10.0026,
+              "median": 10,
+              "p95": 10.4,
+              "p99": 11.4,
+              "max": 14.4
+            },
+            "submissionMs": {
+              "mean": 1.9562,
+              "median": 2.5,
+              "p95": 3.5,
+              "p99": 4.1,
+              "max": 5.3
+            },
+            "calls": {
+              "mean": 235.3046,
+              "median": 293,
+              "p95": 427,
+              "p99": 430,
+              "max": 433
+            },
+            "triangles": {
+              "mean": 18410.2123,
+              "median": 6056,
+              "p95": 56272,
+              "p99": 56272,
+              "max": 56272
+            },
+            "lines": {
+              "mean": 881.8554,
+              "median": 146,
+              "p95": 4255,
+              "p99": 4451,
+              "max": 4451
+            },
+            "programs": [
+              51,
+              51
+            ],
+            "longTasks": 0,
+            "heavy": [],
+            "heap": {
+              "mean": 96271444.5285,
+              "median": 96306974,
+              "p95": 108004626,
+              "p99": 109760957,
+              "max": 110344904
+            },
+            "final": {
+              "t": 15758.899999999907,
+              "end": 15761.299999999814,
+              "time": 13,
+              "frame": 1393,
+              "calls": 293,
+              "triangles": 44308,
+              "points": 0,
+              "lines": 0,
+              "geometries": 220,
+              "textures": 12,
+              "programs": 51,
+              "dpr": 1,
+              "heap": 100304322
+            }
+          },
+          {
+            "fps": 100.0138,
+            "duration": 12998.2,
+            "intervalMs": {
+              "mean": 9.9986,
+              "median": 10,
+              "p95": 10.4,
+              "p99": 11.1,
+              "max": 13
+            },
+            "submissionMs": {
+              "mean": 1.8994,
+              "median": 2.3,
+              "p95": 3.5,
+              "p99": 4.6,
+              "max": 6.4
+            },
+            "calls": {
+              "mean": 235.4504,
+              "median": 293,
+              "p95": 427,
+              "p99": 430,
+              "max": 433
+            },
+            "triangles": {
+              "mean": 18439.4066,
+              "median": 6056,
+              "p95": 56272,
+              "p99": 56272,
+              "max": 56272
+            },
+            "lines": {
+              "mean": 881.196,
+              "median": 146,
+              "p95": 4255,
+              "p99": 4451,
+              "max": 4451
+            },
+            "programs": [
+              51,
+              51
+            ],
+            "longTasks": 0,
+            "heavy": [],
+            "heap": {
+              "mean": 97913929.3697,
+              "median": 97526224,
+              "p95": 109965370,
+              "p99": 111443609,
+              "max": 111922838
+            },
+            "final": {
+              "t": 29319.199999999953,
+              "end": 29321.899999999907,
+              "time": 13,
+              "frame": 2695,
+              "calls": 293,
+              "triangles": 44308,
+              "points": 0,
+              "lines": 0,
+              "geometries": 220,
+              "textures": 12,
+              "programs": 51,
+              "dpr": 1,
+              "heap": 111044046
+            }
+          },
+          {
+            "fps": 99.9854,
+            "duration": 13001.9,
+            "intervalMs": {
+              "mean": 10.0015,
+              "median": 10,
+              "p95": 10.4,
+              "p99": 11,
+              "max": 14.1
+            },
+            "submissionMs": {
+              "mean": 1.9221,
+              "median": 2.3,
+              "p95": 3.5,
+              "p99": 4,
+              "max": 5.7
+            },
+            "calls": {
+              "mean": 235.4427,
+              "median": 293,
+              "p95": 427,
+              "p99": 430,
+              "max": 433
+            },
+            "triangles": {
+              "mean": 18439.3144,
+              "median": 6056,
+              "p95": 56272,
+              "p99": 56272,
+              "max": 56272
+            },
+            "lines": {
+              "mean": 881.196,
+              "median": 146,
+              "p95": 4255,
+              "p99": 4451,
+              "max": 4451
+            },
+            "programs": [
+              51,
+              51
+            ],
+            "longTasks": 0,
+            "heavy": [],
+            "heap": {
+              "mean": 100116233.6072,
+              "median": 100352446,
+              "p95": 111604132,
+              "p99": 113047723,
+              "max": 113390871
+            },
+            "final": {
+              "t": 42893,
+              "end": 42895.799999999814,
+              "time": 13,
+              "frame": 3997,
+              "calls": 293,
+              "triangles": 44308,
+              "points": 0,
+              "lines": 0,
+              "geometries": 220,
+              "textures": 12,
+              "programs": 51,
+              "dpr": 1,
+              "heap": 93198449
+            }
+          }
+        ],
+        "idle": 0,
+        "seeks": [
+          {
+            "time": 0,
+            "calls": [
+              1
+            ],
+            "triangles": [
+              2
+            ],
+            "bytes": 0,
+            "uploads": 0,
+            "passes": {
+              "shadow": 0,
+              "transmission": 0,
+              "main": 1
+            }
+          },
+          {
+            "time": 1.3,
+            "calls": [
+              5,
+              5
+            ],
+            "triangles": [
+              26,
+              26
+            ],
+            "bytes": 1504,
+            "uploads": 4,
+            "passes": {
+              "shadow": 2,
+              "transmission": 0,
+              "main": 8
+            }
+          },
+          {
+            "time": 3.25,
+            "calls": [
+              40
+            ],
+            "triangles": [
+              340
+            ],
+            "bytes": 9520,
+            "uploads": 18,
+            "passes": {
+              "shadow": 14,
+              "transmission": 0,
+              "main": 26
+            }
+          },
+          {
+            "time": 6.5,
+            "calls": [
+              323
+            ],
+            "triangles": [
+              6056
+            ],
+            "bytes": 183320,
+            "uploads": 57,
+            "passes": {
+              "shadow": 88,
+              "transmission": 90,
+              "main": 145
+            }
+          },
+          {
+            "time": 7.8,
+            "calls": [
+              427
+            ],
+            "triangles": [
+              14600
+            ],
+            "bytes": 112288,
+            "uploads": 29,
+            "passes": {
+              "shadow": 119,
+              "transmission": 132,
+              "main": 176
+            }
+          },
+          {
+            "time": 8.3,
+            "calls": [
+              427
+            ],
+            "triangles": [
+              17000
+            ],
+            "bytes": 83420,
+            "uploads": 11,
+            "passes": {
+              "shadow": 120,
+              "transmission": 133,
+              "main": 174
+            }
+          },
+          {
+            "time": 9.75,
+            "calls": [
+              414
+            ],
+            "triangles": [
+              56272
+            ],
+            "bytes": 0,
+            "uploads": 0,
+            "passes": {
+              "shadow": 121,
+              "transmission": 137,
+              "main": 156
+            }
+          },
+          {
+            "time": 11.7,
+            "calls": [
+              414
+            ],
+            "triangles": [
+              56272
+            ],
+            "bytes": 0,
+            "uploads": 0,
+            "passes": {
+              "shadow": 121,
+              "transmission": 137,
+              "main": 156
+            }
+          },
+          {
+            "time": 13,
+            "calls": [
+              414
+            ],
+            "triangles": [
+              56272
+            ],
+            "bytes": 0,
+            "uploads": 0,
+            "passes": {
+              "shadow": 121,
+              "transmission": 137,
+              "main": 156
+            }
+          }
+        ]
+      },
+      {
+        "art": "noir",
+        "quality": "lite",
+        "play": [
+          {
+            "fps": 99.9615,
+            "duration": 12995,
+            "intervalMs": {
+              "mean": 10.0038,
+              "median": 10,
+              "p95": 10.3,
+              "p99": 11.2,
+              "max": 22.4
+            },
+            "submissionMs": {
+              "mean": 1.8841,
+              "median": 2.3,
+              "p95": 3.3,
+              "p99": 3.9,
+              "max": 5.9
+            },
+            "calls": {
+              "mean": 235.5785,
+              "median": 293,
+              "p95": 427,
+              "p99": 430,
+              "max": 433
+            },
+            "triangles": {
+              "mean": 14743.8585,
+              "median": 6056,
+              "p95": 42272,
+              "p99": 42272,
+              "max": 42272
+            },
+            "lines": {
+              "mean": 881.6162,
+              "median": 146,
+              "p95": 4255,
+              "p99": 4451,
+              "max": 4451
+            },
+            "programs": [
+              51,
+              51
+            ],
+            "longTasks": 0,
+            "heavy": [],
+            "heap": {
+              "mean": 84558378.55,
+              "median": 63566774,
+              "p95": 139948308,
+              "p99": 144367153,
+              "max": 145188186
+            },
+            "final": {
+              "t": 15560.5,
+              "end": 15562.90000000014,
+              "time": 13,
+              "frame": 1394,
+              "calls": 293,
+              "triangles": 32628,
+              "points": 0,
+              "lines": 0,
+              "geometries": 220,
+              "textures": 12,
+              "programs": 51,
+              "dpr": 0.85,
+              "heap": 68242104
+            }
+          },
+          {
+            "fps": 99.9731,
+            "duration": 12993.5,
+            "intervalMs": {
+              "mean": 10.0027,
+              "median": 10,
+              "p95": 10.4,
+              "p99": 11.1,
+              "max": 12.7
+            },
+            "submissionMs": {
+              "mean": 1.8978,
+              "median": 2.4,
+              "p95": 3.5,
+              "p99": 4.1,
+              "max": 6.1
+            },
+            "calls": {
+              "mean": 235.3323,
+              "median": 293,
+              "p95": 427,
+              "p99": 430,
+              "max": 432
+            },
+            "triangles": {
+              "mean": 14715.1385,
+              "median": 6056,
+              "p95": 42272,
+              "p99": 42272,
+              "max": 42272
+            },
+            "lines": {
+              "mean": 880.2108,
+              "median": 146,
+              "p95": 4255,
+              "p99": 4451,
+              "max": 4451
+            },
+            "programs": [
+              51,
+              51
+            ],
+            "longTasks": 0,
+            "heavy": [],
+            "heap": {
+              "mean": 66608219.2523,
+              "median": 66462028,
+              "p95": 72695727,
+              "p99": 73241710,
+              "max": 73387811
+            },
+            "final": {
+              "t": 29145.199999999953,
+              "end": 29147.699999999953,
+              "time": 13,
+              "frame": 2695,
+              "calls": 293,
+              "triangles": 32628,
+              "points": 0,
+              "lines": 0,
+              "geometries": 220,
+              "textures": 12,
+              "programs": 51,
+              "dpr": 0.85,
+              "heap": 63671975
+            }
+          },
+          {
+            "fps": 97.7449,
+            "duration": 12993,
+            "intervalMs": {
+              "mean": 10.2307,
+              "median": 10,
+              "p95": 11,
+              "p99": 15.5,
+              "max": 71.6
+            },
+            "submissionMs": {
+              "mean": 2.3177,
+              "median": 2.4,
+              "p95": 6.1,
+              "p99": 8.3,
+              "max": 18.3
+            },
+            "calls": {
+              "mean": 233.6011,
+              "median": 293,
+              "p95": 427,
+              "p99": 430,
+              "max": 432
+            },
+            "triangles": {
+              "mean": 14269.2494,
+              "median": 3464,
+              "p95": 42272,
+              "p99": 42272,
+              "max": 42272
+            },
+            "lines": {
+              "mean": 900.4477,
+              "median": 146,
+              "p95": 4307,
+              "p99": 4451,
+              "max": 4451
+            },
+            "programs": [
+              51,
+              51
+            ],
+            "longTasks": 1,
+            "heavy": [
+              [
+                12.316,
+                55.1
+              ],
+              [
+                12.388,
+                71.6
+              ]
+            ],
+            "heap": {
+              "mean": 69053660.6459,
+              "median": 68476423,
+              "p95": 81858446,
+              "p99": 84070909,
+              "max": 84388010
+            },
+            "final": {
+              "t": 42705.40000000014,
+              "end": 42707.90000000014,
+              "time": 13,
+              "frame": 3967,
+              "calls": 293,
+              "triangles": 32628,
+              "points": 0,
+              "lines": 0,
+              "geometries": 220,
+              "textures": 12,
+              "programs": 51,
+              "dpr": 0.85,
+              "heap": 74629353
+            }
+          }
+        ],
+        "idle": 0,
+        "seeks": [
+          {
+            "time": 0,
+            "calls": [
+              1
+            ],
+            "triangles": [
+              2
+            ],
+            "bytes": 0,
+            "uploads": 0,
+            "passes": {
+              "shadow": 0,
+              "transmission": 0,
+              "main": 1
+            }
+          },
+          {
+            "time": 1.3,
+            "calls": [
+              5,
+              5
+            ],
+            "triangles": [
+              26,
+              26
+            ],
+            "bytes": 1504,
+            "uploads": 4,
+            "passes": {
+              "shadow": 2,
+              "transmission": 0,
+              "main": 8
+            }
+          },
+          {
+            "time": 3.25,
+            "calls": [
+              40
+            ],
+            "triangles": [
+              340
+            ],
+            "bytes": 9520,
+            "uploads": 18,
+            "passes": {
+              "shadow": 14,
+              "transmission": 0,
+              "main": 26
+            }
+          },
+          {
+            "time": 6.5,
+            "calls": [
+              323
+            ],
+            "triangles": [
+              6056
+            ],
+            "bytes": 183320,
+            "uploads": 57,
+            "passes": {
+              "shadow": 88,
+              "transmission": 90,
+              "main": 145
+            }
+          },
+          {
+            "time": 7.8,
+            "calls": [
+              427
+            ],
+            "triangles": [
+              14600
+            ],
+            "bytes": 112288,
+            "uploads": 29,
+            "passes": {
+              "shadow": 119,
+              "transmission": 132,
+              "main": 176
+            }
+          },
+          {
+            "time": 8.3,
+            "calls": [
+              427
+            ],
+            "triangles": [
+              17000
+            ],
+            "bytes": 83420,
+            "uploads": 11,
+            "passes": {
+              "shadow": 120,
+              "transmission": 133,
+              "main": 174
+            }
+          },
+          {
+            "time": 9.75,
+            "calls": [
+              414
+            ],
+            "triangles": [
+              42272
+            ],
+            "bytes": 0,
+            "uploads": 0,
+            "passes": {
+              "shadow": 121,
+              "transmission": 137,
+              "main": 156
+            }
+          },
+          {
+            "time": 11.7,
+            "calls": [
+              414
+            ],
+            "triangles": [
+              42272
+            ],
+            "bytes": 0,
+            "uploads": 0,
+            "passes": {
+              "shadow": 121,
+              "transmission": 137,
+              "main": 156
+            }
+          },
+          {
+            "time": 13,
+            "calls": [
+              414
+            ],
+            "triangles": [
+              42272
+            ],
+            "bytes": 0,
+            "uploads": 0,
+            "passes": {
+              "shadow": 121,
+              "transmission": 137,
+              "main": 156
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "beforeGpu": {
+    "samples": 198,
+    "stats": {
+      "mean": 0.9969,
+      "median": 0.9629,
+      "p95": 1.624,
+      "p99": 1.9684,
+      "max": 1.9735
+    },
+    "phases": [
+      {
+        "mean": 0.4577,
+        "median": 0.4523,
+        "p95": 0.4906,
+        "p99": 0.4945,
+        "max": 0.4945
+      },
+      {
+        "mean": 0.7591,
+        "median": 0.7558,
+        "p95": 0.943,
+        "p99": 0.9476,
+        "max": 0.9476
+      },
+      {
+        "mean": 1.1038,
+        "median": 1.0362,
+        "p95": 1.5188,
+        "p99": 1.858,
+        "max": 1.858
+      },
+      {
+        "mean": 1.4388,
+        "median": 1.323,
+        "p95": 1.8918,
+        "p99": 1.9684,
+        "max": 1.9684
+      },
+      {
+        "mean": 1.3989,
+        "median": 1.3118,
+        "p95": 1.9735,
+        "p99": 1.9735,
+        "max": 1.9735
+      }
+    ],
+    "run": {
+      "fps": 91.4261,
+      "duration": 12994.1,
+      "intervalMs": {
+        "mean": 10.9378,
+        "median": 10,
+        "p95": 10.6,
+        "p99": 11.3,
+        "max": 401.1
+      },
+      "submissionMs": {
+        "mean": 4.0216,
+        "median": 3,
+        "p95": 3.8,
+        "p99": 5.3,
+        "max": 394.5
+      },
+      "calls": {
+        "mean": 454.3852,
+        "median": 442,
+        "p95": 476,
+        "p99": 476,
+        "max": 476
+      },
+      "triangles": {
+        "mean": 31500.9992,
+        "median": 14336,
+        "p95": 73016,
+        "p99": 73016,
+        "max": 73016
+      },
+      "lines": {
+        "mean": 4970,
+        "median": 4970,
+        "p95": 4970,
+        "p99": 4970,
+        "max": 4970
+      },
+      "programs": [
+        33,
+        49
+      ],
+      "longTasks": 4,
+      "heavy": [
+        [
+          2.407,
+          401.1
+        ],
+        [
+          7.86,
+          349.8
+        ],
+        [
+          8.201,
+          190.7
+        ],
+        [
+          9.601,
+          195.5
+        ]
+      ],
+      "heap": {
+        "mean": 70172872.4458,
+        "median": 69798897,
+        "p95": 81976130,
+        "p99": 83817047,
+        "max": 86421438
+      },
+      "final": {
+        "t": 19853.699999999953,
+        "end": 19856.5,
+        "time": 13,
+        "frame": 1279,
+        "calls": 476,
+        "triangles": 73016,
+        "points": 0,
+        "lines": 4970,
+        "geometries": 216,
+        "textures": 12,
+        "programs": 49,
+        "dpr": 1,
+        "heap": 72314522
+      }
+    }
+  },
+  "stage3Gpu": {
+    "samples": 175,
+    "stats": {
+      "mean": 0.6679,
+      "median": 0.7661,
+      "p95": 1.2094,
+      "p99": 1.8706,
+      "max": 1.9808
+    },
+    "phases": [
+      {
+        "mean": 0.0859,
+        "median": 0.0694,
+        "p95": 0.1165,
+        "p99": 0.1194,
+        "max": 0.1194
+      },
+      {
+        "mean": 0.319,
+        "median": 0.3104,
+        "p95": 0.6283,
+        "p99": 0.641,
+        "max": 0.641
+      },
+      {
+        "mean": 0.8915,
+        "median": 0.8969,
+        "p95": 1.2902,
+        "p99": 1.6383,
+        "max": 1.6383
+      },
+      {
+        "mean": 1.0797,
+        "median": 1.014,
+        "p95": 1.4242,
+        "p99": 1.9808,
+        "max": 1.9808
+      },
+      {
+        "mean": 1.0169,
+        "median": 0.9573,
+        "p95": 1.8706,
+        "p99": 1.8706,
+        "max": 1.8706
+      }
+    ],
+    "run": {
+      "fps": 68.3035,
+      "duration": 15387.2,
+      "intervalMs": {
+        "mean": 14.6405,
+        "median": 10,
+        "p95": 10.6,
+        "p99": 163.2,
+        "max": 1390.7
+      },
+      "submissionMs": {
+        "mean": 6.8354,
+        "median": 2.7,
+        "p95": 3.8,
+        "p99": 155.9,
+        "max": 1382.9
+      },
+      "calls": {
+        "mean": 235.9173,
+        "median": 293,
+        "p95": 421,
+        "p99": 427,
+        "max": 432
+      },
+      "triangles": {
+        "mean": 25655.9981,
+        "median": 8576,
+        "p95": 73016,
+        "p99": 73016,
+        "max": 73016
+      },
+      "lines": {
+        "mean": 625.1502,
+        "median": 84,
+        "p95": 3647,
+        "p99": 4411,
+        "max": 4451
+      },
+      "programs": [
+        1,
+        49
+      ],
+      "longTasks": 16,
+      "heavy": [
+        [
+          1.153,
+          182.7
+        ],
+        [
+          2.214,
+          203.6
+        ],
+        [
+          3.355,
+          144.6
+        ],
+        [
+          3.761,
+          150.7
+        ],
+        [
+          4.348,
+          163.2
+        ],
+        [
+          4.646,
+          130.5
+        ],
+        [
+          5.001,
+          150.6
+        ],
+        [
+          5.304,
+          129.1
+        ],
+        [
+          5.343,
+          1390.7
+        ],
+        [
+          6.695,
+          286.7
+        ],
+        [
+          6.733,
+          560.2
+        ],
+        [
+          7.029,
+          277.7
+        ],
+        [
+          7.069,
+          553.8
+        ],
+        [
+          7.856,
+          348.2
+        ],
+        [
+          8.2,
+          197.8
+        ],
+        [
+          9.595,
+          192.5
+        ]
+      ],
+      "heap": {
+        "mean": 64065118.097,
+        "median": 62342575,
+        "p95": 78896305,
+        "p99": 82446471,
+        "max": 83728500
+      },
+      "final": {
+        "t": 18098.09999999986,
+        "end": 18100.59999999986,
+        "time": 13,
+        "frame": 1142,
+        "calls": 293,
+        "triangles": 58284,
+        "points": 0,
+        "lines": 0,
+        "geometries": 216,
+        "textures": 12,
+        "programs": 49,
+        "dpr": 1,
+        "heap": 77319764
+      }
+    }
+  },
+  "primeGpu": {
+    "samples": 216,
+    "stats": {
+      "mean": 0.6486,
+      "median": 0.7181,
+      "p95": 1.0928,
+      "p99": 1.4394,
+      "max": 1.6843
+    },
+    "phases": [
+      {
+        "mean": 0.0869,
+        "median": 0.0923,
+        "p95": 0.1178,
+        "p99": 0.1189,
+        "max": 0.1189
+      },
+      {
+        "mean": 0.3283,
+        "median": 0.322,
+        "p95": 0.6249,
+        "p99": 0.6472,
+        "max": 0.6472
+      },
+      {
+        "mean": 0.8772,
+        "median": 0.8848,
+        "p95": 1.0273,
+        "p99": 1.6843,
+        "max": 1.6843
+      },
+      {
+        "mean": 1.0684,
+        "median": 1.0228,
+        "p95": 1.4184,
+        "p99": 1.6807,
+        "max": 1.6807
+      },
+      {
+        "mean": 0.9607,
+        "median": 0.9568,
+        "p95": 1.0189,
+        "p99": 1.0189,
+        "max": 1.0189
+      }
+    ],
+    "run": {
+      "fps": 99.9461,
+      "duration": 12997,
+      "intervalMs": {
+        "mean": 10.0054,
+        "median": 10,
+        "p95": 10.6,
+        "p99": 11.5,
+        "max": 14.4
+      },
+      "submissionMs": {
+        "mean": 2.0569,
+        "median": 2.5,
+        "p95": 3.5,
+        "p99": 5,
+        "max": 7.1
+      },
+      "calls": {
+        "mean": 235.3031,
+        "median": 293,
+        "p95": 427,
+        "p99": 430,
+        "max": 432
+      },
+      "triangles": {
+        "mean": 22877.3538,
+        "median": 6056,
+        "p95": 73016,
+        "p99": 73016,
+        "max": 73016
+      },
+      "lines": {
+        "mean": 878.8715,
+        "median": 146,
+        "p95": 4255,
+        "p99": 4451,
+        "max": 4451
+      },
+      "programs": [
+        51,
+        51
+      ],
+      "longTasks": 0,
+      "heavy": [],
+      "heap": {
+        "mean": 68570679.5777,
+        "median": 68286200,
+        "p95": 81243014,
+        "p99": 82044137,
+        "max": 82676613
+      },
+      "final": {
+        "t": 19048,
+        "end": 19050.800000000047,
+        "time": 13,
+        "frame": 1392,
+        "calls": 293,
+        "triangles": 58284,
+        "points": 0,
+        "lines": 0,
+        "geometries": 220,
+        "textures": 12,
+        "programs": 51,
+        "dpr": 1,
+        "heap": 64614577
+      }
+    }
+  },
+  "beforeCpu": {
+    "info": {
+      "segments": 4970,
+      "cinematic": 2398,
+      "batches": 62,
+      "stages": 14,
+      "components": 404,
+      "solid": 138,
+      "instanced": 11,
+      "temporary": 414,
+      "glass": 19,
+      "environment": {
+        "geometries": 5,
+        "materials": 6,
+        "instancedBatches": 11,
+        "instances": 6365,
+        "instanceBytes": 483740,
+        "geometryBytes": 10468,
+        "triangles": 113678
+      }
+    },
+    "prepare": [
+      22.246399999999994,
+      19.660900000000083,
+      14.03060000000005,
+      17.754400000000032,
+      13.89689999999996
+    ],
+    "averages": {
+      "standaloneLines": 0.13242270593256358,
+      "formationAndLines": 0.26104387537345247,
+      "camera": 0.0002716175842957188,
+      "environment": 0.0004437473324791612,
+      "rigAndArt": 0.0030991463935127386,
+      "logic": 0.26733721724284926
+    },
+    "chunks": {
+      "client.BHv3q1e0.js": {
+        "raw": 208879,
+        "gzip": 64508,
+        "diagnostics": false
+      },
+      "index.astro_astro_type_script_index_0_lang.BBLxBbNy.js": {
+        "raw": 73577,
+        "gzip": 28469,
+        "diagnostics": false
+      },
+      "jsx-runtime.BfLalRod.js": {
+        "raw": 7777,
+        "gzip": 3327,
+        "diagnostics": false
+      },
+      "react.CV8pkG9t.js": {
+        "raw": 7876,
+        "gzip": 3012,
+        "diagnostics": false
+      },
+      "ResidenceCanvas.CmJWlQKA.js": {
+        "raw": 954063,
+        "gzip": 252281,
+        "diagnostics": false
+      },
+      "ResidenceViewer.BMjMd94S.js": {
+        "raw": 7688,
+        "gzip": 3383,
+        "diagnostics": false
+      },
+      "rolldown-runtime.BLXQ4ufn.js": {
+        "raw": 779,
+        "gzip": 448,
+        "diagnostics": false
+      },
+      "scheduler.DakwZBgb.js": {
+        "raw": 3557,
+        "gzip": 1560,
+        "diagnostics": false
+      }
+    }
+  },
+  "stage1Cpu": {
+    "info": {
+      "segments": 4970,
+      "cinematic": 2398,
+      "batches": 62,
+      "stages": 14,
+      "components": 404,
+      "solid": 138,
+      "instanced": 11,
+      "temporary": 414,
+      "glass": 19,
+      "environment": {
+        "geometries": 5,
+        "materials": 6,
+        "instancedBatches": 11,
+        "instances": 6365,
+        "instanceBytes": 483740,
+        "geometryBytes": 10468,
+        "triangles": 113678
+      }
+    },
+    "prepare": [
+      23.75400000000002,
+      23.734199999999987,
+      15.514400000000023,
+      17.666000000000054,
+      14.901899999999955
+    ],
+    "averages": {
+      "standaloneLines": 0.13274131455398966,
+      "formationAndLines": 0.03981762697396451,
+      "camera": 0.00031788305590799734,
+      "environment": 0.0007807511737064409,
+      "rigAndArt": 0.004440759709774786,
+      "logic": 0.04424212548015463,
+      "lines": 0.02106564233888217
+    },
+    "chunks": {
+      "client.BHv3q1e0.js": {
+        "raw": 208879,
+        "gzip": 64508,
+        "diagnostics": false
+      },
+      "index.astro_astro_type_script_index_0_lang.BBLxBbNy.js": {
+        "raw": 73577,
+        "gzip": 28469,
+        "diagnostics": false
+      },
+      "jsx-runtime.BfLalRod.js": {
+        "raw": 7777,
+        "gzip": 3327,
+        "diagnostics": false
+      },
+      "react.CV8pkG9t.js": {
+        "raw": 7876,
+        "gzip": 3012,
+        "diagnostics": false
+      },
+      "ResidenceCanvas.CmJWlQKA.js": {
+        "raw": 954063,
+        "gzip": 252281,
+        "diagnostics": false
+      },
+      "ResidenceViewer.BMjMd94S.js": {
+        "raw": 7688,
+        "gzip": 3383,
+        "diagnostics": false
+      },
+      "rolldown-runtime.BLXQ4ufn.js": {
+        "raw": 779,
+        "gzip": 448,
+        "diagnostics": false
+      },
+      "scheduler.DakwZBgb.js": {
+        "raw": 3557,
+        "gzip": 1560,
+        "diagnostics": false
+      }
+    }
+  },
+  "stage2Cpu": {
+    "info": {
+      "segments": 4970,
+      "cinematic": 2398,
+      "batches": 62,
+      "stages": 14,
+      "components": 404,
+      "solid": 138,
+      "instanced": 11,
+      "temporary": 257,
+      "glass": 19,
+      "environment": {
+        "geometries": 5,
+        "materials": 6,
+        "instancedBatches": 11,
+        "instances": 6365,
+        "instanceBytes": 483740,
+        "geometryBytes": 10468,
+        "triangles": 113678
+      }
+    },
+    "prepare": [
+      24.249399999999923,
+      18.54129999999998,
+      15.99980000000005,
+      19.010800000000017,
+      14.379400000000146
+    ],
+    "averages": {
+      "standaloneLines": 0.14190529236022198,
+      "formationAndLines": 0.02142586427656562,
+      "camera": 0.0002555271020107338,
+      "environment": 0.0006406316688021284,
+      "rigAndArt": 0.0029685446009362834,
+      "logic": 0.025425992317542223,
+      "lines": 0.020259154929579522
+    },
+    "chunks": {
+      "client.BHv3q1e0.js": {
+        "raw": 208879,
+        "gzip": 64508,
+        "diagnostics": false
+      },
+      "index.astro_astro_type_script_index_0_lang.BBLxBbNy.js": {
+        "raw": 73577,
+        "gzip": 28469,
+        "diagnostics": false
+      },
+      "jsx-runtime.BfLalRod.js": {
+        "raw": 7777,
+        "gzip": 3327,
+        "diagnostics": false
+      },
+      "react.CV8pkG9t.js": {
+        "raw": 7876,
+        "gzip": 3012,
+        "diagnostics": false
+      },
+      "ResidenceCanvas.CmJWlQKA.js": {
+        "raw": 954063,
+        "gzip": 252281,
+        "diagnostics": false
+      },
+      "ResidenceViewer.BMjMd94S.js": {
+        "raw": 7688,
+        "gzip": 3383,
+        "diagnostics": false
+      },
+      "rolldown-runtime.BLXQ4ufn.js": {
+        "raw": 779,
+        "gzip": 448,
+        "diagnostics": false
+      },
+      "scheduler.DakwZBgb.js": {
+        "raw": 3557,
+        "gzip": 1560,
+        "diagnostics": false
+      }
+    }
+  },
+  "optimizedCpu": {
+    "info": {
+      "segments": 4970,
+      "cinematic": 2398,
+      "batches": 62,
+      "stages": 14,
+      "components": 404,
+      "solid": 138,
+      "instanced": 11,
+      "temporary": 257,
+      "glass": 19,
+      "environment": {
+        "geometries": 5,
+        "materials": 6,
+        "instancedBatches": 11,
+        "instances": 6365,
+        "instanceBytes": 483740,
+        "geometryBytes": 10468,
+        "triangles": 113678
+      }
+    },
+    "prepare": [
+      31.922399999999925,
+      19.99470000000008,
+      18.319999999999936,
+      16.787500000000136,
+      21.363900000000058
+    ],
+    "averages": {
+      "standaloneLines": 0.14530512163892526,
+      "formationAndLines": 0.01982787025181341,
+      "camera": 0.0003005121638913464,
+      "environment": 0.0005181391378587815,
+      "rigAndArt": 0.0045494238156230495,
+      "logic": 0.02802355953905242,
+      "lines": 0.02127921468203058
+    },
+    "chunks": {
+      "client.BHv3q1e0.js": {
+        "raw": 208879,
+        "gzip": 64508,
+        "diagnostics": false
+      },
+      "index.astro_astro_type_script_index_0_lang.BBLxBbNy.js": {
+        "raw": 73577,
+        "gzip": 28469,
+        "diagnostics": false
+      },
+      "jsx-runtime.BfLalRod.js": {
+        "raw": 7777,
+        "gzip": 3327,
+        "diagnostics": false
+      },
+      "react.CV8pkG9t.js": {
+        "raw": 7876,
+        "gzip": 3012,
+        "diagnostics": false
+      },
+      "ResidenceCanvas.9df19rTn.js": {
+        "raw": 955483,
+        "gzip": 252897,
+        "diagnostics": false
+      },
+      "ResidenceViewer.BXjmSRSt.js": {
+        "raw": 10232,
+        "gzip": 4365,
+        "diagnostics": false
+      },
+      "rolldown-runtime.BLXQ4ufn.js": {
+        "raw": 779,
+        "gzip": 448,
+        "diagnostics": false
+      },
+      "scheduler.DakwZBgb.js": {
+        "raw": 3557,
+        "gzip": 1560,
+        "diagnostics": false
+      }
+    }
+  }
+}

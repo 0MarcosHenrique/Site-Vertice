@@ -1,0 +1,32 @@
+{
+  "screenshots": [
+    "qa/genesis/lines-000.png",
+    "qa/genesis/lines-025.png",
+    "qa/genesis/lines-050.png",
+    "qa/genesis/lines-075.png",
+    "qa/genesis/lines-100.png"
+  ],
+  "checks": [
+    "Five browser screenshots",
+    "seek backward and restart",
+    "play and pause",
+    "speed and representation",
+    "360–1440px no horizontal overflow",
+    "Two consecutive full plays have identical final pixels",
+    "Reduced motion jumps to the final state",
+    "Previous viewer modes still accessible",
+    "Genesis controls excluded from production"
+  ],
+  "errors": [],
+  "video": "Unavailable: Playwright ffmpeg executable not installed",
+  "metrics": {
+    "playbackElapsedMs": 2063,
+    "playbackDrawCalls": 12090,
+    "playbackBufferUpdates": 12028,
+    "drawCallsOnSeek": 62,
+    "bufferUpdatesOnSeek": 62,
+    "uploadedBytesOnSeek": 119280,
+    "drawCallsWhilePaused500ms": 0,
+    "bufferUpdatesWhilePaused500ms": 0
+  }
+}

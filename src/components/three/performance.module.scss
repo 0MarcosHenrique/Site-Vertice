@@ -1,0 +1,17 @@
+.overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: #111210;
+}
+.playback {
+  position: absolute;
+  z-index: 2;
+  bottom: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  font: inherit;
+  padding: .65rem 1rem;
+  cursor: pointer;
+}
+.playback:focus-visible { outline: 3px solid #e1ded5; outline-offset: 4px; }

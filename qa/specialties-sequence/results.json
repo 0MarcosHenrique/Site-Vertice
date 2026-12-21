@@ -1,0 +1,38 @@
+{
+  "results": [
+    {
+      "width": 1440,
+      "height": 900,
+      "pinPixels": 2025,
+      "reload": true,
+      "reverse": true,
+      "resize": true,
+      "reduced": true
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "pinPixels": 1728,
+      "reload": true,
+      "reverse": true,
+      "resize": true,
+      "reduced": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "static": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "static": true
+    },
+    {
+      "width": 1440,
+      "js": false,
+      "static": true
+    }
+  ],
+  "errors": []
+}

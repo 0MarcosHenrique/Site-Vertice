@@ -1,0 +1,26 @@
+{
+  "results": [
+    {
+      "width": 1440,
+      "low": "inset(0px 0px 75.2%)",
+      "high": "inset(0px 0px 7%)",
+      "reloadScroll": 1078,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "low": "inset(0px 0px 75.2%)",
+      "high": "inset(0px 0px 7%)",
+      "reloadScroll": 765,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "low": "inset(0px 0px 80%)",
+      "high": "inset(0px 0px 24.9573%)",
+      "reloadScroll": 1391,
+      "pass": true
+    }
+  ],
+  "errors": []
+}

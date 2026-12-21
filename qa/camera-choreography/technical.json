@@ -1,0 +1,128 @@
+{
+  "checks": [
+    "previous camera, lighting, landscape and global clock unchanged",
+    "all three presets and both orientations",
+    "131 time samples per configuration",
+    "seven viewport aspects",
+    "zero, normal and maximum intensity",
+    "finite normalized quaternions",
+    "frustum margin and near/far clipping",
+    "continuous positions",
+    "initial stability and final hold",
+    "deterministic seek and reverse",
+    "reduced-motion final camera",
+    "zero-intensity fixed trajectory",
+    "reused vector, quaternion and state identities"
+  ],
+  "samples": 16506,
+  "maxNdc": 0.8870400067560428,
+  "maxStepPer100ms": 0.40945322398402456,
+  "meanSampleMs": 0.00013016799999999876,
+  "endpoints": [
+    {
+      "preset": "monumental",
+      "orientation": "right",
+      "pose": [
+        13.690766105354886,
+        4.443571258361937,
+        26.37840452887088,
+        0.25,
+        4.1,
+        1.1,
+        -0.005821739427072706,
+        0.24191754101861068,
+        0.0014515226644254407,
+        0.9702782610053194,
+        28
+      ]
+    },
+    {
+      "preset": "monumental",
+      "orientation": "left",
+      "pose": [
+        -13.124696010097184,
+        4.429101442175546,
+        25.3137815194786,
+        -0.25,
+        4.1,
+        1.1,
+        -0.005821739427072702,
+        -0.2419175410186107,
+        -0.00145152266442544,
+        0.9702782610053194,
+        28
+      ]
+    },
+    {
+      "preset": "orbit",
+      "orientation": "right",
+      "pose": [
+        14.998075600229763,
+        4.443635570272248,
+        25.644919625616698,
+        0.25,
+        4.1,
+        1.1,
+        -0.005781748028617867,
+        0.26723356580191826,
+        0.0016034206359053199,
+        0.9636131079125014,
+        28
+      ]
+    },
+    {
+      "preset": "orbit",
+      "orientation": "left",
+      "pose": [
+        -14.49690412021247,
+        4.431958090985577,
+        24.810830214284675,
+        -0.25,
+        4.1,
+        1.1,
+        -0.005781748028617862,
+        -0.2672335658019183,
+        -0.0016034206359053186,
+        0.9636131079125012,
+        28
+      ]
+    },
+    {
+      "preset": "reveal",
+      "orientation": "right",
+      "pose": [
+        13.243934652558044,
+        4.4434756913584055,
+        26.602032656957842,
+        0.25,
+        4.1,
+        1.1,
+        -0.005834184517131929,
+        0.23344116185196198,
+        0.0014006637791174595,
+        0.9723524177916174,
+        28
+      ]
+    },
+    {
+      "preset": "reveal",
+      "orientation": "left",
+      "pose": [
+        -12.662819891542,
+        4.428114771080169,
+        25.461530722083637,
+        -0.25,
+        4.1,
+        1.1,
+        -0.005834184517131938,
+        -0.23344116185196198,
+        -0.0014006637791174616,
+        0.9723524177916174,
+        28
+      ]
+    }
+  ],
+  "newGeometry": 0,
+  "newMaterials": 0,
+  "newAssets": 0
+}

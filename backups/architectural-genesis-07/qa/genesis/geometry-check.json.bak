@@ -1,0 +1,69 @@
+{
+  "counts": {
+    "primary": 275,
+    "secondary": 1405,
+    "detail": 3290,
+    "filtered": 2572
+  },
+  "batches": 62,
+  "states": [
+    {
+      "time": 0,
+      "representation": "cinematic",
+      "growing": 0,
+      "complete": 0,
+      "absent": 4970,
+      "maxError": 4.196167004977269e-7
+    },
+    {
+      "time": 1.25,
+      "representation": "cinematic",
+      "growing": 44,
+      "complete": 4,
+      "absent": 4922,
+      "maxError": 4.196167004977269e-7
+    },
+    {
+      "time": 2.5,
+      "representation": "cinematic",
+      "growing": 127,
+      "complete": 131,
+      "absent": 4712,
+      "maxError": 4.196167004977269e-7
+    },
+    {
+      "time": 3.75,
+      "representation": "cinematic",
+      "growing": 834,
+      "complete": 501,
+      "absent": 3635,
+      "maxError": 4.196167004977269e-7
+    },
+    {
+      "time": 5,
+      "representation": "cinematic",
+      "growing": 0,
+      "complete": 2398,
+      "absent": 2572,
+      "maxError": 4.196167004977269e-7
+    }
+  ],
+  "technical": {
+    "time": 5,
+    "representation": "technical",
+    "growing": 0,
+    "complete": 4970,
+    "absent": 0,
+    "maxError": 4.196167004977269e-7
+  },
+  "averageCpuUpdateMs": 0.48712700000000003,
+  "positionBufferBytes": 119280,
+  "colorBufferBytes": 119280,
+  "checks": [
+    "zero state",
+    "individual segment growth",
+    "reverse/restart determinism",
+    "technical coverage",
+    "cleanup"
+  ]
+}

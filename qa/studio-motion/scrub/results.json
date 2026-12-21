@@ -1,0 +1,25 @@
+{
+  "results": [
+    {
+      "width": 1440,
+      "initial": 82.5234,
+      "low": 63.268,
+      "middle": 23.9577,
+      "high": 0,
+      "reversed": 56.7907,
+      "reload": true,
+      "reducedMotion": true
+    },
+    {
+      "width": 390,
+      "initial": 43.2469,
+      "low": 33.1559,
+      "middle": 12.5551,
+      "high": 0,
+      "reversed": 29.7615,
+      "reload": true,
+      "reducedMotion": true
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,18 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Header from '@/components/sections/Header.astro';
+import Hero from '@/components/sections/Hero.astro';
+import Studio from '@/components/sections/Studio.astro';
+import Projects from '@/components/sections/Projects.astro';
+import Specialties from '@/components/sections/Specialties.astro';
+import Process from '@/components/sections/Process.astro';
+import Contact from '@/components/sections/Contact.astro';
+import { site } from '@/data/site';
+import '@/styles/site.scss';
+---
+
+<BaseLayout title={site.title} description={site.description}>
+  <Header />
+  <main id="conteudo" tabindex="-1"><Hero /><Studio /><Projects /><Specialties /><Process /><Contact /></main>
+</BaseLayout>
+<script>import '@/lib/site-interactions';</script>

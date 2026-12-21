@@ -1,0 +1,76 @@
+{
+  "components": 404,
+  "meshes": 138,
+  "instancedBatches": 11,
+  "experimentalMaterials": 414,
+  "states": [
+    {
+      "time": 0,
+      "complete": 0,
+      "growing": 0
+    },
+    {
+      "time": 1,
+      "complete": 0,
+      "growing": 1
+    },
+    {
+      "time": 2.5,
+      "complete": 1,
+      "growing": 6
+    },
+    {
+      "time": 4,
+      "complete": 8,
+      "growing": 14
+    },
+    {
+      "time": 5,
+      "complete": 17,
+      "growing": 22
+    },
+    {
+      "time": 6,
+      "complete": 33,
+      "growing": 67
+    },
+    {
+      "time": 7.5,
+      "complete": 102,
+      "growing": 302
+    },
+    {
+      "time": 9,
+      "complete": 404,
+      "growing": 0
+    },
+    {
+      "time": 10,
+      "complete": 404,
+      "growing": 0
+    },
+    {
+      "time": 0,
+      "complete": 0,
+      "growing": 0
+    },
+    {
+      "time": 5,
+      "complete": 17,
+      "growing": 22
+    },
+    {
+      "time": 10,
+      "complete": 404,
+      "growing": 0
+    }
+  ],
+  "cpuUpdateMs": 0.6512413333333332,
+  "checks": [
+    "404 original component IDs",
+    "all stages reversible",
+    "geometry and transforms unchanged",
+    "original materials restored",
+    "instance attributes disposed"
+  ]
+}

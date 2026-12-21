@@ -1,0 +1,10 @@
+{
+  "errors": [],
+  "checks": [],
+  "captures": [
+    "qa/final-art-direction/v1-noir-right.png",
+    "qa/final-art-direction/v1-realism-right.png",
+    "qa/final-art-direction/v1-studio-right.png",
+    "qa/final-art-direction/v1-early.png"
+  ]
+}

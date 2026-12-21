@@ -1,0 +1,170 @@
+[
+  {
+    "path": "/",
+    "transfer": 3976,
+    "encoded": 3676,
+    "decoded": 13795,
+    "gzip": 3676,
+    "br": 3071
+  },
+  {
+    "path": "/_astro/index.CAVFlB5V.css",
+    "transfer": 3504,
+    "encoded": 3204,
+    "decoded": 10925,
+    "gzip": 3204,
+    "br": 2738
+  },
+  {
+    "path": "/images/hero/genesis-1920.webp",
+    "transfer": 87036,
+    "encoded": 86736,
+    "decoded": 86736,
+    "gzip": 86736,
+    "br": 86736
+  },
+  {
+    "path": "/_astro/index.astro_astro_type_script_index_0_lang.XizAgNu2.js",
+    "transfer": 1315,
+    "encoded": 1015,
+    "decoded": 2254,
+    "gzip": 1015,
+    "br": 871
+  },
+  {
+    "path": "/_astro/Hero.astro_astro_type_script_index_0_lang.CMaCGd0U.js",
+    "transfer": 2124,
+    "encoded": 1824,
+    "decoded": 3547,
+    "gzip": 1824,
+    "br": 1612
+  },
+  {
+    "path": "/_astro/preload-helper.C_TS3VOc.js",
+    "transfer": 1235,
+    "encoded": 935,
+    "decoded": 1863,
+    "gzip": 935,
+    "br": 806
+  },
+  {
+    "path": "/_astro/gsap.DRoLVGD_.js",
+    "transfer": 27493,
+    "encoded": 27193,
+    "decoded": 69972,
+    "gzip": 27193,
+    "br": 24638
+  },
+  {
+    "path": "/_astro/HeroScene.BbTQUhO7.js",
+    "transfer": 1692,
+    "encoded": 1392,
+    "decoded": 2631,
+    "gzip": 1392,
+    "br": 1214
+  },
+  {
+    "path": "/_astro/rolldown-runtime.BLXQ4ufn.js",
+    "transfer": 1079,
+    "encoded": 779,
+    "decoded": 779,
+    "gzip": 448,
+    "br": 390
+  },
+  {
+    "path": "/_astro/react.CV8pkG9t.js",
+    "transfer": 3312,
+    "encoded": 3012,
+    "decoded": 7876,
+    "gzip": 3012,
+    "br": 2695
+  },
+  {
+    "path": "/_astro/client.BZ70sfeY.js",
+    "transfer": 64119,
+    "encoded": 63819,
+    "decoded": 207084,
+    "gzip": 63819,
+    "br": 55018
+  },
+  {
+    "path": "/_astro/scheduler.DakwZBgb.js",
+    "transfer": 1860,
+    "encoded": 1560,
+    "decoded": 3557,
+    "gzip": 1560,
+    "br": 1398
+  },
+  {
+    "path": "/_astro/ResidenceRenderBudget.I7UJauZ1.js",
+    "transfer": 70814,
+    "encoded": 70514,
+    "decoded": 217667,
+    "gzip": 70514,
+    "br": 61820
+  },
+  {
+    "path": "/_astro/jsx-runtime.BPxC4yIN.js",
+    "transfer": 196092,
+    "encoded": 195792,
+    "decoded": 767624,
+    "gzip": 195792,
+    "br": 158818
+  },
+  {
+    "path": "/environments/evening_museum_courtyard_1k.hdr",
+    "transfer": 1268866,
+    "encoded": 1268566,
+    "decoded": 1489825,
+    "gzip": 1489825,
+    "br": 1489825
+  },
+  {
+    "path": "/textures/residence/concrete-surface.webp",
+    "transfer": 97322,
+    "encoded": 97022,
+    "decoded": 97022,
+    "gzip": 97022,
+    "br": 97022
+  },
+  {
+    "path": "/textures/residence/concrete-color.webp",
+    "transfer": 47106,
+    "encoded": 46806,
+    "decoded": 46806,
+    "gzip": 46806,
+    "br": 46806
+  },
+  {
+    "path": "/textures/residence/wood-color.webp",
+    "transfer": 12150,
+    "encoded": 11850,
+    "decoded": 11850,
+    "gzip": 11850,
+    "br": 11850
+  },
+  {
+    "path": "/textures/residence/wood-surface.webp",
+    "transfer": 131588,
+    "encoded": 131288,
+    "decoded": 131288,
+    "gzip": 131288,
+    "br": 131288
+  },
+  {
+    "path": "/textures/residence/stone-surface.webp",
+    "transfer": 52902,
+    "encoded": 52602,
+    "decoded": 52602,
+    "gzip": 52602,
+    "br": 52602
+  },
+  {
+    "path": "/textures/residence/stone-color.webp",
+    "transfer": 12116,
+    "encoded": 11816,
+    "decoded": 11816,
+    "gzip": 11816,
+    "br": 11816
+  }
+]

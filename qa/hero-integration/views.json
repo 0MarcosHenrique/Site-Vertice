@@ -1,0 +1,282 @@
+[
+  {
+    "width": 360,
+    "height": 800,
+    "errors": [],
+    "times": [
+      1222.4000000001397,
+      3553,
+      5750.300000000047,
+      8650.699999999953
+    ],
+    "ratio": 1,
+    "viewport": 800,
+    "hero": 800,
+    "overflow": 0,
+    "quality": "high",
+    "transitions": [
+      [
+        "loading",
+        614.8999999999069
+      ],
+      [
+        "ready",
+        4512
+      ],
+      [
+        "playing",
+        4514.899999999907
+      ],
+      [
+        "complete",
+        17517.09999999986
+      ]
+    ],
+    "poster": "http://127.0.0.1:4322/images/hero/genesis-portrait.webp"
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "errors": [],
+    "times": [
+      1220.5,
+      3552,
+      5753.100000000093,
+      8654
+    ],
+    "ratio": 1,
+    "viewport": 844,
+    "hero": 844,
+    "overflow": 0,
+    "quality": "high",
+    "transitions": [
+      [
+        "loading",
+        111.5
+      ],
+      [
+        "ready",
+        790.0999999998603
+      ],
+      [
+        "playing",
+        791.7999999998137
+      ],
+      [
+        "complete",
+        13793.199999999953
+      ]
+    ],
+    "poster": "http://127.0.0.1:4322/images/hero/genesis-portrait.webp"
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "errors": [],
+    "times": [
+      1220.9000000001397,
+      3553.100000000093,
+      5754.699999999953,
+      8651.600000000093
+    ],
+    "ratio": 1,
+    "viewport": 1024,
+    "hero": 1024,
+    "overflow": 0,
+    "quality": "high",
+    "transitions": [
+      [
+        "loading",
+        104.19999999995343
+      ],
+      [
+        "ready",
+        781.5
+      ],
+      [
+        "playing",
+        783.5
+      ],
+      [
+        "complete",
+        13786.40000000014
+      ]
+    ],
+    "poster": "http://127.0.0.1:4322/images/hero/genesis-tablet.webp"
+  },
+  {
+    "width": 1366,
+    "height": 768,
+    "errors": [],
+    "times": [
+      1223.5,
+      3553.1999999999534,
+      5754.899999999907,
+      8658.300000000047
+    ],
+    "ratio": 1,
+    "viewport": 768,
+    "hero": 768,
+    "overflow": 0,
+    "quality": "ultra",
+    "transitions": [
+      [
+        "loading",
+        98.30000000004657
+      ],
+      [
+        "ready",
+        860.8000000000466
+      ],
+      [
+        "playing",
+        863
+      ],
+      [
+        "complete",
+        13865.699999999953
+      ]
+    ],
+    "poster": "http://127.0.0.1:4322/images/hero/genesis-1920.webp"
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "errors": [],
+    "times": [
+      1223.8000000000466,
+      3555,
+      5756.100000000093,
+      8653.199999999953
+    ],
+    "ratio": 1,
+    "viewport": 900,
+    "hero": 900,
+    "overflow": 0,
+    "quality": "ultra",
+    "transitions": [
+      [
+        "loading",
+        128
+      ],
+      [
+        "ready",
+        852.8000000000466
+      ],
+      [
+        "playing",
+        855.3999999999069
+      ],
+      [
+        "complete",
+        13859.09999999986
+      ]
+    ],
+    "poster": "http://127.0.0.1:4322/images/hero/genesis-1920.webp"
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "errors": [],
+    "times": [
+      1223.1000000000931,
+      3552.5,
+      5756.300000000047,
+      8652.800000000047
+    ],
+    "ratio": 1,
+    "viewport": 1080,
+    "hero": 1080,
+    "overflow": 0,
+    "quality": "ultra",
+    "transitions": [
+      [
+        "loading",
+        217.19999999995343
+      ],
+      [
+        "ready",
+        1226.5
+      ],
+      [
+        "playing",
+        1228.5
+      ],
+      [
+        "complete",
+        14231.600000000093
+      ]
+    ],
+    "poster": "http://127.0.0.1:4322/images/hero/genesis-1920.webp"
+  },
+  {
+    "width": 2560,
+    "height": 1440,
+    "errors": [],
+    "times": [
+      1223.8000000000466,
+      3549.4000000001397,
+      5751.90000000014,
+      8654.100000000093
+    ],
+    "ratio": 1,
+    "viewport": 1440,
+    "hero": 1440,
+    "overflow": 0,
+    "quality": "ultra",
+    "transitions": [
+      [
+        "loading",
+        161.60000000009313
+      ],
+      [
+        "ready",
+        1305.3000000000466
+      ],
+      [
+        "playing",
+        1310.6999999999534
+      ],
+      [
+        "complete",
+        14314
+      ]
+    ],
+    "poster": "http://127.0.0.1:4322/images/hero/genesis-1920.webp"
+  },
+  {
+    "width": 3440,
+    "height": 1440,
+    "errors": [],
+    "times": [
+      1221.5,
+      3549.600000000093,
+      5751.40000000014,
+      8652
+    ],
+    "ratio": 1,
+    "viewport": 1440,
+    "hero": 1440,
+    "overflow": 0,
+    "quality": "high",
+    "transitions": [
+      [
+        "loading",
+        116.30000000004657
+      ],
+      [
+        "ready",
+        1139.1000000000931
+      ],
+      [
+        "playing",
+        1143.6999999999534
+      ],
+      [
+        "complete",
+        14146.600000000093
+      ]
+    ],
+    "poster": "http://127.0.0.1:4322/images/hero/genesis-wide.webp"
+  }
+]

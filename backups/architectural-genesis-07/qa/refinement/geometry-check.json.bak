@@ -1,0 +1,16 @@
+{
+  "assemblies": 55,
+  "parts": 404,
+  "openings": 4,
+  "triangles": 4928,
+  "solidDrawables": 138,
+  "instanceBatches": 11,
+  "disposedResources": 220,
+  "verified": [
+    "Real wall openings by raycasting",
+    "Stair tread/riser alignment",
+    "Five camera fits at three aspect ratios",
+    "Every owned GPU resource disposed exactly once",
+    "11 institutional file hashes unchanged"
+  ]
+}

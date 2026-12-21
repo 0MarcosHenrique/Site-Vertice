@@ -1,0 +1,49 @@
+{
+  "errors": [],
+  "captures": [
+    "qa/materialization/presentation-0.png",
+    "qa/materialization/presentation-10.png",
+    "qa/materialization/presentation-25.png",
+    "qa/materialization/presentation-40.png",
+    "qa/materialization/presentation-50.png",
+    "qa/materialization/presentation-60.png",
+    "qa/materialization/presentation-75.png",
+    "qa/materialization/presentation-90.png",
+    "qa/materialization/presentation-100.png",
+    "qa/materialization/front-0.png",
+    "qa/materialization/front-10.png",
+    "qa/materialization/front-25.png",
+    "qa/materialization/front-40.png",
+    "qa/materialization/front-50.png",
+    "qa/materialization/front-60.png",
+    "qa/materialization/front-75.png",
+    "qa/materialization/front-90.png",
+    "qa/materialization/front-100.png",
+    "qa/materialization/three-quarter-0.png",
+    "qa/materialization/three-quarter-10.png",
+    "qa/materialization/three-quarter-25.png",
+    "qa/materialization/three-quarter-40.png",
+    "qa/materialization/three-quarter-50.png",
+    "qa/materialization/three-quarter-60.png",
+    "qa/materialization/three-quarter-75.png",
+    "qa/materialization/three-quarter-90.png",
+    "qa/materialization/three-quarter-100.png"
+  ],
+  "checks": [
+    "27 states and angles",
+    "existing finishes",
+    "two identical full cycles",
+    "reverse seek",
+    "reduced motion",
+    "presentation Escape",
+    "previous modes"
+  ],
+  "metrics": {
+    "seekDraws": 438,
+    "seekBuffers": 124,
+    "programs": 24,
+    "seekCompiles": 0,
+    "idleDraws": 0,
+    "idleBuffers": 0
+  }
+}

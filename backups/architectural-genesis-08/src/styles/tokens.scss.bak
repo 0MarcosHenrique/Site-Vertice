@@ -1,0 +1,9 @@
+// Provisional identity. Replace here after client approval.
+:root {
+  --obsidian: #141414; --ivory: #f2efe8; --bronze: #a68a64; --concrete: #777773; --walnut: #47382e;
+  --font-body: Arial, Helvetica, sans-serif; --font-editorial: Georgia, 'Times New Roman', serif;
+  --gutter: clamp(1.25rem, 4.2vw, 5.5rem); --section-space: clamp(4.5rem, 8vw, 9rem);
+  --type-display: clamp(3.25rem, 7.7vw, 9.5rem); --type-heading: clamp(2.5rem, 5.3vw, 6.5rem);
+  --motion-quick: 180ms; --motion-standard: 450ms; --motion-slow: 800ms;
+  --ease: cubic-bezier(.4, 0, .2, 1);
+}

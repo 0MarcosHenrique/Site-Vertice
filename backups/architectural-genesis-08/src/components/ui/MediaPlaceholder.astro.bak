@@ -1,0 +1,13 @@
+---
+import type { MediaAsset } from '@/data/site';
+interface Props { asset: MediaAsset; }
+const { asset } = Astro.props;
+---
+<div class="media-slot" style={`aspect-ratio: ${asset.aspectRatio}`} data-asset={asset.id}>
+  {asset.status === 'ready' ? <img src={asset.path} alt={asset.alt} width={asset.width} height={asset.height} loading="lazy" decoding="async" /> :
+    <div class="media-placeholder">
+      <span class="asset-id">ASSET {asset.id} <span aria-hidden="true">↗</span></span>
+      <span class="placeholder-cross" aria-hidden="true">+</span>
+      <div><p>{asset.description}</p><span class="asset-note">Imagem a selecionar · {asset.width} × {asset.height}</span></div>
+    </div>}
+</div>

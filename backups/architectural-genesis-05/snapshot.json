@@ -1,0 +1,34 @@
+﻿[
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\three\\ResidenceCanvas.tsx",
+        "Hash":  "DDC919EF112BE3A36807E0ACA204A00DCA2D59AF5A828DDBF08CF7C1843F71D0"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\three\\ResidenceModel.tsx",
+        "Hash":  "B5CAF57AC082602E5D5AC9556DB47B667F0803D8B3A6AD892D4621E72CBEFE25"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\three\\ResidenceViewer.tsx",
+        "Hash":  "4CF3F5760761E4F10E6BC3EBF983454DC0A6C4EBCDBFC3AFFA00A7F0A9DAD348"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\three\\residence.module.scss",
+        "Hash":  "B3FF9CC050DC2A4324020ABB6BD3EC7872A6ADA5E53DD65DB1A18D65BAD02D2B"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\lib\\three\\residence-camera.ts",
+        "Hash":  "57A72156EF6BA036EAE7BFA06790578FB321224E3AD69BD39CEA630298C59E78"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\lib\\three\\residence-cinematic.ts",
+        "Hash":  "83534AE6BD238D8ABD2DC873405A362B0E5EC8AA0E9F455C35E56909A4258BA4"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\lib\\three\\residence-environment.ts",
+        "Hash":  "2DDA070335858391837A6639EA38EA1A67C960EA71936AB1779E0DD6FCF5E6C2"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\three\\ResidenceGenesis.tsx",
+        "Hash":  "3BEDB3474E8954AF979FD2E6F9D6D33A6164FBBC68FE96CE29244006238AF020"
+    }
+]

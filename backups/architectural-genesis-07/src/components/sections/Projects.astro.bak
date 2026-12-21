@@ -1,0 +1,20 @@
+---
+import { projects } from '@/data/site';
+import MediaPlaceholder from '@/components/ui/MediaPlaceholder.astro';
+---
+<section id="projetos" class="projects section-light section-pad">
+  <div class="section-label"><span>02 / Projetos</span><span class="rule"></span><span>Um olhar sobre o espaço</span></div>
+  <div class="section-heading"><h2>Formas de <em>habitar.</em></h2><p>Três perspectivas de uma mesma intenção.<br />Portfólio em curadoria.</p></div>
+  <div class="project-filters" role="group" aria-label="Filtrar categorias" hidden>
+    <button data-filter="all" aria-pressed="true">Todas</button>
+    {projects.map(project => <button data-filter={project.id} aria-pressed="false">{project.name}</button>)}
+  </div>
+  <p class="sr-only" data-filter-status aria-live="polite"></p>
+  <div class="project-grid">
+    {projects.map(project => <article class={`project project-${project.id}`} data-project={project.id}>
+      <MediaPlaceholder asset={project.media} />
+      <div class="project-caption"><span>{project.number}</span><div><h3>{project.name}</h3><p>{project.subtitle}</p></div><a href="#contato" aria-label={`Conversar sobre ${project.name.toLowerCase()}`}>↗</a></div>
+    </article>)}
+  </div>
+  <p class="portfolio-note">Categorias de atuação. As imagens e os projetos do portfólio serão apresentados após curadoria e autorização.</p>
+</section>

@@ -1,0 +1,72 @@
+﻿# VÉRTICE
+
+Prévia local de uma one-page de arquitetura, construção e interiores. Identidade e conteúdo provisórios, sem publicação. A residência da Hero é uma referência conceitual, não uma obra atribuída ao escritório.
+
+## Executar
+
+Node.js 24.16.0 / npm 11.13.0. Em uma cópia nova:
+
+```powershell
+npm.cmd ci
+npm.cmd run dev
+```
+
+Abra http://localhost:4321/ para a homepage e http://localhost:4321/estudo-residencia/ para a maquete procedural. Clique em “Abrir cena 3D”; alterne sólido/wireframe, arraste para orbitar e restaure a câmera pelo botão. Ctrl+C encerra o servidor. Em outros shells, `npm` equivale a `npm.cmd`.
+
+```powershell
+npm.cmd run check
+npm.cmd run build
+npm.cmd run preview
+```
+
+Saída estática em `dist/`. Existe aviso de chunk 3D >500 kB, carregado apenas sob demanda na rota de estudo. A homepage não carrega React, Three ou canvas. Sem lint configurado e sem dependências adicionadas nesta etapa.
+
+## Editar conteúdo
+
+- `src/data/site.ts`: copy da Hero, categorias, especialidades, processo, contatos e inventário de mídia.
+- `src/components/sections/`: copy editorial restante e composição das seções.
+- `src/styles/tokens.scss`: paleta e escalas provisórias. `site.scss`: layout da homepage.
+- Imagens pendentes: entregar no caminho de `media`, confirmar licença e mudar `status` para `ready`. Ajustar alt/dimensões. Enquanto pendente, nenhum pedido de imagem inexistente é feito.
+- Contato: preencher somente canais oficiais no objeto tipado `site.contact`. WhatsApp no formato internacional com DDI; e-mail válido; Instagram com URL HTTPS completa. Sem dados, o CTA permanece desabilitado com aviso de prévia.
+- Publicação: exige autorização, domínio/canonical/OG absoluto, revisão de noindex, identidade, imagens e contatos. Nada foi publicado.
+
+## Organização
+
+```text
+src/
+  components/
+    sections/  Header, Hero, Studio, Projects, Specialties, Process, Contact
+    ui/        MediaPlaceholder
+    three/     ResidenceViewer, ResidenceCanvas, ResidenceModel, residence.module.scss
+  data/site.ts
+  layouts/BaseLayout.astro
+  lib/
+    motion/config.ts
+    three/residence.ts
+    site-interactions.ts
+  pages/       index.astro, estudo-residencia.astro
+  styles/      tokens.scss, global.scss, site.scss, mixins.scss, setup.module.scss
+public/
+  favicon.svg
+  images/hero/  residência e wireframe em WebP (768, 1280 e 1672px)
+scripts/       prepare-assets.mjs, qa.mjs, qa-states.mjs
+docs/          status, design, motion, mídia, referências, auditoria 3D, QA e changelog
+qa/            capturas e JSONs de testes locais
+```
+
+As demais pastas da fundação permanecem reservadas. `SETUP-REPORT.md` documenta a primeira etapa e não é o status atual.
+
+## Verificação em navegador
+
+Scripts usam Playwright já disponível no ambiente, sem adicioná-lo ao manifesto. Com Chrome instalado e preview rodando na porta 4322:
+
+```powershell
+$env:PLAYWRIGHT_MODULE = 'caminho/absoluto/para/node_modules/playwright'
+$env:QA_URL = 'http://127.0.0.1:4322'
+node scripts/qa.mjs
+node scripts/qa-states.mjs
+```
+
+Para gerar novamente as imagens, `node scripts/prepare-assets.mjs 'caminho/foto.png' 'caminho/wireframe.png'` usa Sharp existente via Astro. Originais não são sobrescritos; derivados vão a `public/images/hero/`.
+
+Consulte [status](docs/PROJECT_STATUS.md), [QA](docs/QA_REPORT.md), [auditoria 3D](docs/3D_AUDIT.md) e [assets pendentes](docs/ASSETS_REQUIRED.md).

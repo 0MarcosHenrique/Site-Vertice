@@ -1,0 +1,92 @@
+{
+  "results": [
+    {
+      "width": 1440,
+      "dpr": 1,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4321/images/projects/vertice-arquitetura-640.webp",
+          "width": 460,
+          "fit": "cover",
+          "position": "52% 48%"
+        },
+        {
+          "src": "http://127.0.0.1:4321/images/projects/vertice-interiores-640.webp",
+          "width": 460,
+          "fit": "cover",
+          "position": "50% 57%"
+        },
+        {
+          "src": "http://127.0.0.1:4321/images/projects/vertice-construcao-640.webp",
+          "width": 460,
+          "fit": "cover",
+          "position": "48% 52%"
+        }
+      ],
+      "mask": [
+        "inset(0px 0px 75.2%)",
+        "inset(0px 0px 13.2%)",
+        "inset(0px 0px 75.2%)"
+      ]
+    },
+    {
+      "width": 1440,
+      "dpr": 2,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4321/images/projects/vertice-arquitetura.webp",
+          "width": 460,
+          "fit": "cover",
+          "position": "52% 48%"
+        },
+        {
+          "src": "http://127.0.0.1:4321/images/projects/vertice-interiores.webp",
+          "width": 460,
+          "fit": "cover",
+          "position": "50% 57%"
+        },
+        {
+          "src": "http://127.0.0.1:4321/images/projects/vertice-construcao.webp",
+          "width": 460,
+          "fit": "cover",
+          "position": "48% 52%"
+        }
+      ],
+      "mask": [
+        "inset(0px 0px 75.2%)",
+        "inset(0px 0px 13.2%)",
+        "inset(0px 0px 75.2%)"
+      ]
+    },
+    {
+      "width": 390,
+      "dpr": 2,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4321/images/projects/vertice-arquitetura.webp",
+          "width": 350,
+          "fit": "cover",
+          "position": "52% 48%"
+        },
+        {
+          "src": "http://127.0.0.1:4321/images/projects/vertice-interiores.webp",
+          "width": 350,
+          "fit": "cover",
+          "position": "50% 57%"
+        },
+        {
+          "src": "http://127.0.0.1:4321/images/projects/vertice-construcao.webp",
+          "width": 350,
+          "fit": "cover",
+          "position": "48% 52%"
+        }
+      ],
+      "mask": [
+        "inset(0px 0px 80%)",
+        "inset(0px 0px 30%)",
+        "inset(0px 0px 80%)"
+      ]
+    }
+  ],
+  "errors": []
+}

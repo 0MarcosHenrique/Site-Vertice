@@ -1,0 +1,14 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import ResidenceViewer from '@/components/three/ResidenceViewer';
+---
+<BaseLayout title="VÉRTICE — Estudo volumétrico">
+  <main>
+    <a href="/">Voltar ao início</a>
+    <h1>Residência — estudo volumétrico</h1>
+    <p>Reconstrução procedural aproximada a partir das referências. Não representa um projeto executivo.</p>
+    <ResidenceViewer client:load />
+    <noscript>Ative JavaScript para visualizar o modelo 3D. A cena representa uma residência de dois pavimentos, cobertura em balanço, ripados verticais e acesso frontal.</noscript>
+  </main>
+</BaseLayout>
+<style>main { max-width: 100rem; margin-inline: auto; padding: clamp(1rem, 3vw, 2.5rem); }</style>

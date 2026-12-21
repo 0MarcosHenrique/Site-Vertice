@@ -1,0 +1,54 @@
+{
+  "checks": [
+    "04A lights, environment and timeline unchanged",
+    "old landscape unchanged",
+    "deterministic distribution",
+    "circulation clear",
+    "all presets reversible",
+    "zero state empty",
+    "trees toggle",
+    "compact density",
+    "idempotent resource disposal",
+    "approved house untouched"
+  ],
+  "oldLandscape": {
+    "grassBlades": 1110,
+    "leaves": 3100,
+    "branches": 20
+  },
+  "stats": {
+    "geometries": 5,
+    "materials": 6,
+    "instancedBatches": 11,
+    "instances": 6365,
+    "instanceBytes": 483740,
+    "geometryBytes": 10468,
+    "triangles": 113678
+  },
+  "samples": [
+    {
+      "preset": "minimal",
+      "batches": 2,
+      "instances": 436,
+      "triangles": 8722
+    },
+    {
+      "preset": "architectural",
+      "batches": 6,
+      "instances": 2430,
+      "triangles": 46770
+    },
+    {
+      "preset": "cinematic",
+      "batches": 11,
+      "instances": 5100,
+      "triangles": 91370
+    }
+  ],
+  "compactInstances": 1460,
+  "cpuUpdateMs": 0.001998399999999947,
+  "disposedGeometries": 5,
+  "disposedMaterials": 6,
+  "disposedInstances": 11,
+  "assetBytesAdded": 0
+}

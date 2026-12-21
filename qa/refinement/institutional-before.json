@@ -1,0 +1,46 @@
+﻿[
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\pages\\index.astro",
+        "Hash":  "D204A6C21664099D87210DA0C9263B5576FAD1A2D9DC85A99BF31F856BAC3235"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\sections\\.gitkeep",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\sections\\Contact.astro",
+        "Hash":  "5BCCC62AC90803F4ED1A6A8FF5E4AB340F53CA7F34D44C8A21139362549FFE25"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\sections\\Header.astro",
+        "Hash":  "A77A0CE7433444FF7D797344625E8CFD754F77AE711FAE3B85FBABD83159B84E"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\sections\\Hero.astro",
+        "Hash":  "2033ADEE4E46C462FFF3134EFBB7D3951740DC37BB739D853A058A5901CCB1FE"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\sections\\Process.astro",
+        "Hash":  "1B08700F99EF3E9C9D11EE8A0B24B568951A74A2800C0310C96B7404FB671DF7"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\sections\\Projects.astro",
+        "Hash":  "6AF263AE47EAE5233D8F6329F863BE420DCABC160A2E8784056D77B8820B1D41"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\sections\\Specialties.astro",
+        "Hash":  "837AEAEE4BC1B9D5A51D1A3A5D278AEF3B9FFFC838398F24A656CA3F4D23410D"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\sections\\Studio.astro",
+        "Hash":  "5D3846E6FEED42B3A30AF847B4F7825E45D3DDFB9A34D53624276F4FEBA50623"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\styles\\site.scss",
+        "Hash":  "45577BB813DC2DCC10825C1762FE7FCB47A2F6CEC9F4275322A3930CE1869504"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\data\\site.ts",
+        "Hash":  "5AA1934FCC9999A3E57D7B6F6860D2DFBC534BFF62E4A55C442FC15BF2C003F9"
+    }
+]

@@ -1,0 +1,92 @@
+{
+  "checks": [
+    "seek, reverse, repeat, categories",
+    "metrics, idle, offscreen, visible",
+    "restart and replay"
+  ],
+  "errors": [
+    [
+      "comparator preserves cursor",
+      "Expected values to be strictly equal:\n\n0 !== 8.3\n"
+    ],
+    [
+      "free camera, stable shadows, return to animated shadows",
+      "The expression evaluated to a falsy value:\n\n  assert.ok(second.calls<first.calls)\n"
+    ],
+    [
+      "responsive",
+      "locator.selectOption: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('combobox', { name: 'Perfil gráfico', exact: true })\u001b[22m\n\u001b[2m    - locator resolved to <select disabled>…</select>\u001b[22m\n\u001b[2m  - attempting select option action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible and enabled\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying select option action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible and enabled\u001b[22m\n\u001b[2m   "
+    ],
+    [
+      "static and reduced motion",
+      "locator.selectOption: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('combobox', { name: 'Perfil gráfico', exact: true })\u001b[22m\n\u001b[2m    - locator resolved to <select disabled>…</select>\u001b[22m\n\u001b[2m  - attempting select option action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible and enabled\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying select option action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible and enabled\u001b[22m\n\u001b[2m   "
+    ],
+    [
+      "WebGL loss, restoration, retry",
+      "Expected values to be strictly equal:\n\n0 !== 6.5\n"
+    ]
+  ],
+  "expected": [],
+  "cycles": [],
+  "views": [],
+  "baseline": {
+    "time": 0,
+    "stat": {
+      "roots": 1,
+      "materials": 173,
+      "depth": 140,
+      "geometries": 201,
+      "textures": 12,
+      "programs": 33,
+      "frame": 142,
+      "calls": 440,
+      "triangles": 14332,
+      "points": 0,
+      "lines": 4970,
+      "dpr": 1,
+      "transmission": 0.5,
+      "shadow": 2048,
+      "casters": 119,
+      "instances": 0
+    }
+  },
+  "panel": "Métricas de renderização\nReproduzindo · ULTRA\n98.1 FPS · 10.20 ms\nGPU 0.45 ms\nDPR 1.00\n442 chamadas de desenho\n14336 triângulos · 4970 linhas\n202 geometrias · 313 materiais\n12 texturas · 35 programas\nÚltima amostra do quadro completo. Materiais incluem profundidade e objetos ocultos. A GPU depende do suporte do navegador.",
+  "shadowReuse": [
+    {
+      "roots": 1,
+      "materials": 173,
+      "depth": 140,
+      "geometries": 216,
+      "textures": 12,
+      "programs": 49,
+      "frame": 1574,
+      "calls": 476,
+      "triangles": 73016,
+      "points": 0,
+      "lines": 4970,
+      "dpr": 1,
+      "transmission": 0.5,
+      "shadow": 2048,
+      "casters": 121,
+      "instances": 1289
+    },
+    {
+      "roots": 1,
+      "materials": 173,
+      "depth": 140,
+      "geometries": 216,
+      "textures": 12,
+      "programs": 49,
+      "frame": 1575,
+      "calls": 476,
+      "triangles": 73016,
+      "points": 0,
+      "lines": 4970,
+      "dpr": 1,
+      "transmission": 0.5,
+      "shadow": 2048,
+      "casters": 121,
+      "instances": 1289
+    }
+  ]
+}

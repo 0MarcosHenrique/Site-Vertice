@@ -1,0 +1,171 @@
+{
+  "errors": [],
+  "checks": [
+    "three camera presets and two orientations"
+  ],
+  "poses": [
+    {
+      "preset": "monumental",
+      "orientation": "right",
+      "progress": 100,
+      "position": [
+        13.690766105354886,
+        4.443571258361937,
+        26.37840452887088
+      ],
+      "quaternion": [
+        -0.005821739427072706,
+        0.24191754101861068,
+        0.0014515226644254407,
+        0.9702782610053194
+      ],
+      "target": [
+        0.25,
+        4.1,
+        1.1
+      ],
+      "fov": 28,
+      "aspect": 2.095679012345679,
+      "projectionScale": 4.010780933535845,
+      "time": 13,
+      "control": "cinematic",
+      "reducedMotion": false
+    },
+    {
+      "preset": "monumental",
+      "orientation": "left",
+      "progress": 100,
+      "position": [
+        -13.124696010097184,
+        4.429101442175546,
+        25.3137815194786
+      ],
+      "quaternion": [
+        -0.005821739427072702,
+        -0.2419175410186107,
+        -0.00145152266442544,
+        0.9702782610053194
+      ],
+      "target": [
+        -0.25,
+        4.1,
+        1.1
+      ],
+      "fov": 28,
+      "aspect": 2.095679012345679,
+      "projectionScale": 4.010780933535845,
+      "time": 13,
+      "control": "cinematic",
+      "reducedMotion": false
+    },
+    {
+      "preset": "orbit",
+      "orientation": "right",
+      "progress": 100,
+      "position": [
+        14.998075600229763,
+        4.443635570272248,
+        25.644919625616698
+      ],
+      "quaternion": [
+        -0.005781748028617867,
+        0.26723356580191826,
+        0.0016034206359053199,
+        0.9636131079125014
+      ],
+      "target": [
+        0.25,
+        4.1,
+        1.1
+      ],
+      "fov": 28,
+      "aspect": 2.095679012345679,
+      "projectionScale": 4.010780933535845,
+      "time": 13,
+      "control": "cinematic",
+      "reducedMotion": false
+    },
+    {
+      "preset": "orbit",
+      "orientation": "left",
+      "progress": 100,
+      "position": [
+        -14.49690412021247,
+        4.431958090985577,
+        24.810830214284675
+      ],
+      "quaternion": [
+        -0.005781748028617862,
+        -0.2672335658019183,
+        -0.0016034206359053186,
+        0.9636131079125012
+      ],
+      "target": [
+        -0.25,
+        4.1,
+        1.1
+      ],
+      "fov": 28,
+      "aspect": 2.095679012345679,
+      "projectionScale": 4.010780933535845,
+      "time": 13,
+      "control": "cinematic",
+      "reducedMotion": false
+    },
+    {
+      "preset": "reveal",
+      "orientation": "right",
+      "progress": 100,
+      "position": [
+        13.243934652558044,
+        4.4434756913584055,
+        26.602032656957842
+      ],
+      "quaternion": [
+        -0.005834184517131929,
+        0.23344116185196198,
+        0.0014006637791174595,
+        0.9723524177916174
+      ],
+      "target": [
+        0.25,
+        4.1,
+        1.1
+      ],
+      "fov": 28,
+      "aspect": 2.095679012345679,
+      "projectionScale": 4.010780933535845,
+      "time": 13,
+      "control": "cinematic",
+      "reducedMotion": false
+    },
+    {
+      "preset": "reveal",
+      "orientation": "left",
+      "progress": 100,
+      "position": [
+        -12.662819891542,
+        4.428114771080169,
+        25.461530722083637
+      ],
+      "quaternion": [
+        -0.005834184517131938,
+        -0.23344116185196198,
+        -0.0014006637791174616,
+        0.9723524177916174
+      ],
+      "target": [
+        -0.25,
+        4.1,
+        1.1
+      ],
+      "fov": 28,
+      "aspect": 2.095679012345679,
+      "projectionScale": 4.010780933535845,
+      "time": 13,
+      "control": "cinematic",
+      "reducedMotion": false
+    }
+  ],
+  "responsive": []
+}

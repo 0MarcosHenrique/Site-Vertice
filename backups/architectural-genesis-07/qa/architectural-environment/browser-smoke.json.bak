@@ -1,0 +1,19 @@
+{
+  "errors": [],
+  "checks": [
+    "three compositions and three angles"
+  ],
+  "captures": [
+    "qa/architectural-environment/04a-before.png",
+    "qa/architectural-environment/minimal-front.png",
+    "qa/architectural-environment/minimal-right.png",
+    "qa/architectural-environment/minimal-left.png",
+    "qa/architectural-environment/architectural-front.png",
+    "qa/architectural-environment/architectural-right.png",
+    "qa/architectural-environment/architectural-left.png",
+    "qa/architectural-environment/cinematic-front.png",
+    "qa/architectural-environment/cinematic-right.png",
+    "qa/architectural-environment/cinematic-left.png"
+  ],
+  "loadAndSettleMs": 1367
+}

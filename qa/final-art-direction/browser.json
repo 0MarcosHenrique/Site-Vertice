@@ -1,0 +1,241 @@
+{
+  "errors": [],
+  "checks": [
+    "3 directions × 3 views",
+    "7 times each",
+    "4 garden settings each",
+    "5 viewport widths each",
+    "fullscreen",
+    "materials comparison",
+    "3 camera presets",
+    "light control",
+    "reverse pixels",
+    "2 identical plays",
+    "pause",
+    "reduced motion",
+    "idle WebGL",
+    "05 restored pixel-exactly",
+    "9 previous modes"
+  ],
+  "captures": [
+    "qa/final-art-direction/05-before.png",
+    "qa/final-art-direction/05-lines.png",
+    "qa/final-art-direction/noir-right.png",
+    "qa/final-art-direction/noir-fullscreen.png",
+    "qa/final-art-direction/noir-previous.png",
+    "qa/final-art-direction/noir-left.png",
+    "qa/final-art-direction/noir-front.png",
+    "qa/final-art-direction/noir-0.png",
+    "qa/final-art-direction/noir-10.png",
+    "qa/final-art-direction/noir-25.png",
+    "qa/final-art-direction/noir-50.png",
+    "qa/final-art-direction/noir-75.png",
+    "qa/final-art-direction/noir-90.png",
+    "qa/final-art-direction/noir-100.png",
+    "qa/final-art-direction/noir-garden-full.png",
+    "qa/final-art-direction/noir-garden-treeless.png",
+    "qa/final-art-direction/noir-garden-bare.png",
+    "qa/final-art-direction/noir-garden-low.png",
+    "qa/final-art-direction/noir-mobile-360.png",
+    "qa/final-art-direction/noir-mobile-390.png",
+    "qa/final-art-direction/noir-mobile-768.png",
+    "qa/final-art-direction/noir-mobile-1024.png",
+    "qa/final-art-direction/noir-mobile-1920.png",
+    "qa/final-art-direction/realism-right.png",
+    "qa/final-art-direction/realism-fullscreen.png",
+    "qa/final-art-direction/realism-previous.png",
+    "qa/final-art-direction/realism-left.png",
+    "qa/final-art-direction/realism-front.png",
+    "qa/final-art-direction/realism-0.png",
+    "qa/final-art-direction/realism-10.png",
+    "qa/final-art-direction/realism-25.png",
+    "qa/final-art-direction/realism-50.png",
+    "qa/final-art-direction/realism-75.png",
+    "qa/final-art-direction/realism-90.png",
+    "qa/final-art-direction/realism-100.png",
+    "qa/final-art-direction/realism-garden-full.png",
+    "qa/final-art-direction/realism-garden-treeless.png",
+    "qa/final-art-direction/realism-garden-bare.png",
+    "qa/final-art-direction/realism-garden-low.png",
+    "qa/final-art-direction/realism-mobile-360.png",
+    "qa/final-art-direction/realism-mobile-390.png",
+    "qa/final-art-direction/realism-mobile-768.png",
+    "qa/final-art-direction/realism-mobile-1024.png",
+    "qa/final-art-direction/realism-mobile-1920.png",
+    "qa/final-art-direction/studio-right.png",
+    "qa/final-art-direction/studio-fullscreen.png",
+    "qa/final-art-direction/studio-previous.png",
+    "qa/final-art-direction/studio-left.png",
+    "qa/final-art-direction/studio-front.png",
+    "qa/final-art-direction/studio-0.png",
+    "qa/final-art-direction/studio-10.png",
+    "qa/final-art-direction/studio-25.png",
+    "qa/final-art-direction/studio-50.png",
+    "qa/final-art-direction/studio-75.png",
+    "qa/final-art-direction/studio-90.png",
+    "qa/final-art-direction/studio-100.png",
+    "qa/final-art-direction/studio-garden-full.png",
+    "qa/final-art-direction/studio-garden-treeless.png",
+    "qa/final-art-direction/studio-garden-bare.png",
+    "qa/final-art-direction/studio-garden-low.png",
+    "qa/final-art-direction/studio-mobile-360.png",
+    "qa/final-art-direction/studio-mobile-390.png",
+    "qa/final-art-direction/studio-mobile-768.png",
+    "qa/final-art-direction/studio-mobile-1024.png",
+    "qa/final-art-direction/studio-mobile-1920.png",
+    "qa/final-art-direction/early.png",
+    "qa/final-art-direction/reverse-before.png",
+    "qa/final-art-direction/reverse-after.png",
+    "qa/final-art-direction/camera-orbit.png",
+    "qa/final-art-direction/camera-reveal.png",
+    "qa/final-art-direction/camera-monumental.png",
+    "qa/final-art-direction/interior-off.png",
+    "qa/final-art-direction/play-0.png",
+    "qa/final-art-direction/play-1.png",
+    "qa/final-art-direction/05-after.png",
+    "qa/final-art-direction/return-Environment.png",
+    "qa/final-art-direction/return-Cinematic Rendering.png",
+    "qa/final-art-direction/return-Materialização.png",
+    "qa/final-art-direction/return-Construção.png",
+    "qa/final-art-direction/return-Linhas.png",
+    "qa/final-art-direction/return-Sólido.png",
+    "qa/final-art-direction/return-Wireframe.png",
+    "qa/final-art-direction/return-Combinado.png"
+  ],
+  "previous": {
+    "first": {
+      "draws": 462,
+      "buffers": 124,
+      "programs": 0,
+      "perFrame": [
+        462
+      ]
+    },
+    "seek": {
+      "draws": 465,
+      "buffers": 124,
+      "programs": 0,
+      "perFrame": [
+        465
+      ]
+    },
+    "end": {
+      "draws": 476,
+      "buffers": 62,
+      "programs": 0,
+      "perFrame": [
+        476
+      ]
+    },
+    "idle": {
+      "draws": 0,
+      "buffers": 0,
+      "programs": 0,
+      "perFrame": []
+    },
+    "heapBytes": 67522387,
+    "programsTotal": 67
+  },
+  "noir": {
+    "first": {
+      "draws": 464,
+      "buffers": 124,
+      "programs": 0,
+      "perFrame": [
+        464
+      ]
+    },
+    "seek": {
+      "draws": 467,
+      "buffers": 124,
+      "programs": 0,
+      "perFrame": [
+        467
+      ]
+    },
+    "end": {
+      "draws": 476,
+      "buffers": 62,
+      "programs": 0,
+      "perFrame": [
+        476
+      ]
+    },
+    "idle": {
+      "draws": 0,
+      "buffers": 0,
+      "programs": 0,
+      "perFrame": []
+    },
+    "heapBytes": 101068027,
+    "programsTotal": 117
+  },
+  "realism": {
+    "first": {
+      "draws": 464,
+      "buffers": 124,
+      "programs": 0,
+      "perFrame": [
+        464
+      ]
+    },
+    "seek": {
+      "draws": 467,
+      "buffers": 124,
+      "programs": 0,
+      "perFrame": [
+        467
+      ]
+    },
+    "end": {
+      "draws": 480,
+      "buffers": 62,
+      "programs": 0,
+      "perFrame": [
+        480
+      ]
+    },
+    "idle": {
+      "draws": 0,
+      "buffers": 0,
+      "programs": 0,
+      "perFrame": []
+    },
+    "heapBytes": 81080205,
+    "programsTotal": 119
+  },
+  "studio": {
+    "first": {
+      "draws": 464,
+      "buffers": 124,
+      "programs": 0,
+      "perFrame": [
+        464
+      ]
+    },
+    "seek": {
+      "draws": 464,
+      "buffers": 124,
+      "programs": 0,
+      "perFrame": [
+        464
+      ]
+    },
+    "end": {
+      "draws": 466,
+      "buffers": 62,
+      "programs": 0,
+      "perFrame": [
+        466
+      ]
+    },
+    "idle": {
+      "draws": 0,
+      "buffers": 0,
+      "programs": 0,
+      "perFrame": []
+    },
+    "heapBytes": 59307341,
+    "programsTotal": 119
+  }
+}

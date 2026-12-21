@@ -1,0 +1,57 @@
+{
+  "components": 404,
+  "states": [
+    {
+      "time": 0,
+      "complete": 0,
+      "partial": 0
+    },
+    {
+      "time": 1.3,
+      "complete": 0,
+      "partial": 0
+    },
+    {
+      "time": 3.25,
+      "complete": 0,
+      "partial": 0
+    },
+    {
+      "time": 5.2,
+      "complete": 0,
+      "partial": 0
+    },
+    {
+      "time": 6.5,
+      "complete": 0,
+      "partial": 66
+    },
+    {
+      "time": 7.8,
+      "complete": 0,
+      "partial": 280
+    },
+    {
+      "time": 9.75,
+      "complete": 102,
+      "partial": 302
+    },
+    {
+      "time": 11.7,
+      "complete": 404,
+      "partial": 0
+    },
+    {
+      "time": 13,
+      "complete": 404,
+      "partial": 0
+    }
+  ],
+  "cpuMs": 0.4342083333333335,
+  "checks": [
+    "metadata derived from existing components",
+    "initial/final endpoints",
+    "deterministic reverse buffers",
+    "original materials and geometry restored"
+  ]
+}

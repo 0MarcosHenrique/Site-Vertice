@@ -1,0 +1,628 @@
+{
+  "checks": [],
+  "errors": [],
+  "expected": [],
+  "cycles": [
+    {
+      "i": 0,
+      "live": {
+        "roots": 1,
+        "materials": 151,
+        "depth": 121,
+        "geometries": 220,
+        "textures": 12,
+        "programs": 51,
+        "frame": 126,
+        "calls": 293,
+        "triangles": 58284,
+        "points": 0,
+        "lines": 0,
+        "dpr": 1,
+        "transmission": 0.5,
+        "shadow": 2048,
+        "casters": 121,
+        "instances": 1289
+      },
+      "closed": {
+        "roots": 0
+      },
+      "metrics": {
+        "Documents": 2,
+        "JSEventListeners": 711,
+        "Nodes": 5511,
+        "LayoutCount": 22,
+        "JSHeapUsedSize": 45269732
+      }
+    },
+    {
+      "i": 1,
+      "live": {
+        "roots": 1,
+        "materials": 151,
+        "depth": 121,
+        "geometries": 220,
+        "textures": 12,
+        "programs": 51,
+        "frame": 124,
+        "calls": 297,
+        "triangles": 90268,
+        "points": 0,
+        "lines": 0,
+        "dpr": 1,
+        "transmission": 0.45,
+        "shadow": 1536,
+        "casters": 121,
+        "instances": 2077
+      },
+      "closed": {
+        "roots": 0
+      },
+      "metrics": {
+        "Documents": 2,
+        "JSEventListeners": 1352,
+        "Nodes": 10133,
+        "LayoutCount": 40,
+        "JSHeapUsedSize": 67990276
+      }
+    },
+    {
+      "i": 2,
+      "live": {
+        "roots": 1,
+        "materials": 151,
+        "depth": 121,
+        "geometries": 220,
+        "textures": 12,
+        "programs": 51,
+        "frame": 125,
+        "calls": 285,
+        "triangles": 10140,
+        "points": 0,
+        "lines": 0,
+        "dpr": 1,
+        "transmission": 0.35,
+        "shadow": 1024,
+        "casters": 119,
+        "instances": 0
+      },
+      "closed": {
+        "roots": 0
+      },
+      "metrics": {
+        "Documents": 2,
+        "JSEventListeners": 1993,
+        "Nodes": 14756,
+        "LayoutCount": 58,
+        "JSHeapUsedSize": 79831588
+      }
+    },
+    {
+      "i": 3,
+      "live": {
+        "roots": 1,
+        "materials": 151,
+        "depth": 121,
+        "geometries": 220,
+        "textures": 12,
+        "programs": 51,
+        "frame": 125,
+        "calls": 293,
+        "triangles": 32628,
+        "points": 0,
+        "lines": 0,
+        "dpr": 0.85,
+        "transmission": 0.25,
+        "shadow": 512,
+        "casters": 121,
+        "instances": 584
+      },
+      "closed": {
+        "roots": 0
+      },
+      "metrics": {
+        "Documents": 2,
+        "JSEventListeners": 752,
+        "Nodes": 9248,
+        "LayoutCount": 77,
+        "JSHeapUsedSize": 42908324
+      }
+    },
+    {
+      "i": 4,
+      "live": {
+        "roots": 1,
+        "materials": 151,
+        "depth": 121,
+        "geometries": 220,
+        "textures": 12,
+        "programs": 51,
+        "frame": 126,
+        "calls": 297,
+        "triangles": 99044,
+        "points": 0,
+        "lines": 0,
+        "dpr": 1,
+        "transmission": 0.5,
+        "shadow": 2048,
+        "casters": 121,
+        "instances": 2308
+      },
+      "closed": {
+        "roots": 0
+      },
+      "metrics": {
+        "Documents": 2,
+        "JSEventListeners": 1419,
+        "Nodes": 13870,
+        "LayoutCount": 96,
+        "JSHeapUsedSize": 59639796
+      }
+    },
+    {
+      "i": 5,
+      "live": {
+        "roots": 1,
+        "materials": 151,
+        "depth": 121,
+        "geometries": 220,
+        "textures": 12,
+        "programs": 51,
+        "frame": 124,
+        "calls": 285,
+        "triangles": 10140,
+        "points": 0,
+        "lines": 0,
+        "dpr": 1,
+        "transmission": 0.45,
+        "shadow": 1536,
+        "casters": 119,
+        "instances": 0
+      },
+      "closed": {
+        "roots": 0
+      },
+      "metrics": {
+        "Documents": 2,
+        "JSEventListeners": 388,
+        "Nodes": 8991,
+        "LayoutCount": 114,
+        "JSHeapUsedSize": 33303164
+      }
+    },
+    {
+      "i": 6,
+      "live": {
+        "roots": 1,
+        "materials": 151,
+        "depth": 121,
+        "geometries": 220,
+        "textures": 12,
+        "programs": 51,
+        "frame": 124,
+        "calls": 293,
+        "triangles": 44308,
+        "points": 0,
+        "lines": 0,
+        "dpr": 1,
+        "transmission": 0.35,
+        "shadow": 1024,
+        "casters": 121,
+        "instances": 905
+      },
+      "closed": {
+        "roots": 0
+      },
+      "metrics": {
+        "Documents": 2,
+        "JSEventListeners": 1029,
+        "Nodes": 13614,
+        "LayoutCount": 132,
+        "JSHeapUsedSize": 52091764
+      }
+    },
+    {
+      "i": 7,
+      "live": {
+        "roots": 1,
+        "materials": 151,
+        "depth": 121,
+        "geometries": 220,
+        "textures": 12,
+        "programs": 51,
+        "frame": 127,
+        "calls": 297,
+        "triangles": 50948,
+        "points": 0,
+        "lines": 0,
+        "dpr": 0.85,
+        "transmission": 0.25,
+        "shadow": 512,
+        "casters": 121,
+        "instances": 1042
+      },
+      "closed": {
+        "roots": 0
+      },
+      "metrics": {
+        "Documents": 2,
+        "JSEventListeners": 1696,
+        "Nodes": 18236,
+        "LayoutCount": 151,
+        "JSHeapUsedSize": 86239548
+      }
+    },
+    {
+      "i": 8,
+      "live": {
+        "roots": 1,
+        "materials": 151,
+        "depth": 121,
+        "geometries": 220,
+        "textures": 12,
+        "programs": 51,
+        "frame": 126,
+        "calls": 285,
+        "triangles": 10140,
+        "points": 0,
+        "lines": 0,
+        "dpr": 1,
+        "transmission": 0.5,
+        "shadow": 2048,
+        "casters": 119,
+        "instances": 0
+      },
+      "closed": {
+        "roots": 0
+      },
+      "metrics": {
+        "Documents": 2,
+        "JSEventListeners": 773,
+        "Nodes": 6226,
+        "LayoutCount": 170,
+        "JSHeapUsedSize": 52948516
+      }
+    },
+    {
+      "i": 9,
+      "live": {
+        "roots": 1,
+        "materials": 151,
+        "depth": 121,
+        "geometries": 220,
+        "textures": 12,
+        "programs": 51,
+        "frame": 126,
+        "calls": 293,
+        "triangles": 53588,
+        "points": 0,
+        "lines": 0,
+        "dpr": 1,
+        "transmission": 0.45,
+        "shadow": 1536,
+        "casters": 121,
+        "instances": 1160
+      },
+      "closed": {
+        "roots": 0
+      },
+      "metrics": {
+        "Documents": 2,
+        "JSEventListeners": 1414,
+        "Nodes": 10849,
+        "LayoutCount": 188,
+        "JSHeapUsedSize": 68717816
+      }
+    },
+    {
+      "i": 10,
+      "live": {
+        "roots": 1,
+        "materials": 151,
+        "depth": 121,
+        "geometries": 220,
+        "textures": 12,
+        "programs": 51,
+        "frame": 125,
+        "calls": 297,
+        "triangles": 72868,
+        "points": 0,
+        "lines": 0,
+        "dpr": 1,
+        "transmission": 0.35,
+        "shadow": 1024,
+        "casters": 121,
+        "instances": 1619
+      },
+      "closed": {
+        "roots": 0
+      },
+      "metrics": {
+        "Documents": 2,
+        "JSEventListeners": 2055,
+        "Nodes": 15471,
+        "LayoutCount": 206,
+        "JSHeapUsedSize": 82369260
+      }
+    },
+    {
+      "i": 11,
+      "live": {
+        "roots": 1,
+        "materials": 151,
+        "depth": 121,
+        "geometries": 220,
+        "textures": 12,
+        "programs": 51,
+        "frame": 127,
+        "calls": 285,
+        "triangles": 10140,
+        "points": 0,
+        "lines": 0,
+        "dpr": 0.85,
+        "transmission": 0.25,
+        "shadow": 512,
+        "casters": 119,
+        "instances": 0
+      },
+      "closed": {
+        "roots": 0
+      },
+      "metrics": {
+        "Documents": 2,
+        "JSEventListeners": 752,
+        "Nodes": 9369,
+        "LayoutCount": 225,
+        "JSHeapUsedSize": 43814172
+      }
+    },
+    {
+      "i": 12,
+      "live": {
+        "roots": 1,
+        "materials": 151,
+        "depth": 121,
+        "geometries": 220,
+        "textures": 12,
+        "programs": 51,
+        "frame": 125,
+        "calls": 293,
+        "triangles": 58284,
+        "points": 0,
+        "lines": 0,
+        "dpr": 1,
+        "transmission": 0.5,
+        "shadow": 2048,
+        "casters": 121,
+        "instances": 1289
+      },
+      "closed": {
+        "roots": 0
+      },
+      "metrics": {
+        "Documents": 2,
+        "JSEventListeners": 1419,
+        "Nodes": 13992,
+        "LayoutCount": 244,
+        "JSHeapUsedSize": 76001528
+      }
+    },
+    {
+      "i": 13,
+      "live": {
+        "roots": 1,
+        "materials": 151,
+        "depth": 121,
+        "geometries": 220,
+        "textures": 12,
+        "programs": 51,
+        "frame": 126,
+        "calls": 297,
+        "triangles": 90268,
+        "points": 0,
+        "lines": 0,
+        "dpr": 1,
+        "transmission": 0.45,
+        "shadow": 1536,
+        "casters": 121,
+        "instances": 2077
+      },
+      "closed": {
+        "roots": 0
+      },
+      "metrics": {
+        "Documents": 2,
+        "JSEventListeners": 2060,
+        "Nodes": 18614,
+        "LayoutCount": 262,
+        "JSHeapUsedSize": 79432444
+      }
+    },
+    {
+      "i": 14,
+      "live": {
+        "roots": 1,
+        "materials": 151,
+        "depth": 121,
+        "geometries": 220,
+        "textures": 12,
+        "programs": 51,
+        "frame": 127,
+        "calls": 285,
+        "triangles": 10140,
+        "points": 0,
+        "lines": 0,
+        "dpr": 1,
+        "transmission": 0.35,
+        "shadow": 1024,
+        "casters": 119,
+        "instances": 0
+      },
+      "closed": {
+        "roots": 0
+      },
+      "metrics": {
+        "Documents": 2,
+        "JSEventListeners": 440,
+        "Nodes": 9405,
+        "LayoutCount": 282,
+        "JSHeapUsedSize": 41205668
+      }
+    },
+    {
+      "i": 15,
+      "live": {
+        "roots": 1,
+        "materials": 151,
+        "depth": 121,
+        "geometries": 220,
+        "textures": 12,
+        "programs": 51,
+        "frame": 126,
+        "calls": 293,
+        "triangles": 32628,
+        "points": 0,
+        "lines": 0,
+        "dpr": 0.85,
+        "transmission": 0.25,
+        "shadow": 512,
+        "casters": 121,
+        "instances": 584
+      },
+      "closed": {
+        "roots": 0
+      },
+      "metrics": {
+        "Documents": 2,
+        "JSEventListeners": 1107,
+        "Nodes": 14028,
+        "LayoutCount": 301,
+        "JSHeapUsedSize": 58681184
+      }
+    },
+    {
+      "i": 16,
+      "live": {
+        "roots": 1,
+        "materials": 151,
+        "depth": 121,
+        "geometries": 220,
+        "textures": 12,
+        "programs": 51,
+        "frame": 126,
+        "calls": 297,
+        "triangles": 99044,
+        "points": 0,
+        "lines": 0,
+        "dpr": 1,
+        "transmission": 0.5,
+        "shadow": 2048,
+        "casters": 121,
+        "instances": 2308
+      },
+      "closed": {
+        "roots": 0
+      },
+      "metrics": {
+        "Documents": 2,
+        "JSEventListeners": 1774,
+        "Nodes": 18650,
+        "LayoutCount": 320,
+        "JSHeapUsedSize": 90404288
+      }
+    },
+    {
+      "i": 17,
+      "live": {
+        "roots": 1,
+        "materials": 151,
+        "depth": 121,
+        "geometries": 220,
+        "textures": 12,
+        "programs": 51,
+        "frame": 126,
+        "calls": 285,
+        "triangles": 10140,
+        "points": 0,
+        "lines": 0,
+        "dpr": 1,
+        "transmission": 0.45,
+        "shadow": 1536,
+        "casters": 119,
+        "instances": 0
+      },
+      "closed": {
+        "roots": 0
+      },
+      "metrics": {
+        "Documents": 2,
+        "JSEventListeners": 763,
+        "Nodes": 5774,
+        "LayoutCount": 340,
+        "JSHeapUsedSize": 53180732
+      }
+    },
+    {
+      "i": 18,
+      "live": {
+        "roots": 1,
+        "materials": 151,
+        "depth": 121,
+        "geometries": 220,
+        "textures": 12,
+        "programs": 51,
+        "frame": 126,
+        "calls": 293,
+        "triangles": 44308,
+        "points": 0,
+        "lines": 0,
+        "dpr": 1,
+        "transmission": 0.35,
+        "shadow": 1024,
+        "casters": 121,
+        "instances": 905
+      },
+      "closed": {
+        "roots": 0
+      },
+      "metrics": {
+        "Documents": 2,
+        "JSEventListeners": 1404,
+        "Nodes": 10397,
+        "LayoutCount": 358,
+        "JSHeapUsedSize": 63304820
+      }
+    },
+    {
+      "i": 19,
+      "live": {
+        "roots": 1,
+        "materials": 151,
+        "depth": 121,
+        "geometries": 220,
+        "textures": 12,
+        "programs": 51,
+        "frame": 127,
+        "calls": 297,
+        "triangles": 50948,
+        "points": 0,
+        "lines": 0,
+        "dpr": 0.85,
+        "transmission": 0.25,
+        "shadow": 512,
+        "casters": 121,
+        "instances": 1042
+      },
+      "closed": {
+        "roots": 0
+      },
+      "metrics": {
+        "Documents": 2,
+        "JSEventListeners": 2071,
+        "Nodes": 15019,
+        "LayoutCount": 377,
+        "JSHeapUsedSize": 75759352
+      }
+    }
+  ],
+  "views": []
+}

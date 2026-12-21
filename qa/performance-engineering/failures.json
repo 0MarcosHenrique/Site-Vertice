@@ -1,0 +1,16 @@
+{
+  "checks": [
+    "**/textures/residence/wood-color.webp",
+    "**/environments/*.hdr",
+    "shader diagnostic and retry",
+    "WebGL unavailable"
+  ],
+  "errors": [],
+  "expected": [
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Falha de shader   "
+  ],
+  "cycles": [],
+  "views": []
+}

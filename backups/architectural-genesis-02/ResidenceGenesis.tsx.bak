@@ -1,0 +1,80 @@
+import { useEffect, useRef, type RefObject } from 'react';
+import { useThree } from '@react-three/fiber';
+import { gsap } from 'gsap';
+import type { Group } from 'three';
+import { createGenesisRenderer, genesisDuration, type GenesisRepresentation, type GenesisVisibility } from '@/lib/three/residence-genesis';
+
+export interface GenesisController {
+  play(): void;
+  pause(): void;
+  restart(): void;
+  seek(time: number): void;
+  speed(value: number): void;
+}
+
+export default function ResidenceGenesis({ modelRef, representation, visibility, onController, onTime }: {
+  modelRef: RefObject<Group | null>;
+  representation: GenesisRepresentation;
+  visibility: GenesisVisibility;
+  onController: (controller: GenesisController | null) => void;
+  onTime: (time: number) => void;
+}) {
+  const { invalidate } = useThree();
+  const options = useRef({ representation, visibility });
+  options.current = { representation, visibility };
+  const clock = useRef({ time: 0 });
+  const rendererRef = useRef<ReturnType<typeof createGenesisRenderer> | null>(null);
+  const lastReport = useRef(0);
+
+  useEffect(() => {
+    const root = modelRef.current?.getObjectByName('residence') as Group | undefined;
+    if (!root) return;
+    const renderer = createGenesisRenderer(root);
+    rendererRef.current = renderer;
+    clock.current.time = 0;
+    renderer.update(0, options.current.representation, options.current.visibility);
+    invalidate();
+    const report = (force = false) => {
+      const now = performance.now();
+      if (force || now - lastReport.current > 100 || clock.current.time >= genesisDuration) {
+        onTime(clock.current.time);
+        lastReport.current = now;
+      }
+    };
+    const context = gsap.context(() => {
+      const tween = gsap.to(clock.current, {
+        time: genesisDuration, duration: genesisDuration, ease: 'none', paused: true,
+        onUpdate: () => {
+          renderer.update(clock.current.time, options.current.representation, options.current.visibility);
+          invalidate();
+          report();
+        },
+      });
+      onController({
+        play: () => {
+          if (tween.time() >= genesisDuration) tween.time(0);
+          if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) tween.pause().time(genesisDuration);
+          else tween.play();
+          report(true);
+        },
+        pause: () => { tween.pause(); report(true); },
+        restart: () => { tween.pause().time(0); report(true); },
+        seek: time => { tween.pause().time(Math.max(0, Math.min(genesisDuration, time))); report(true); },
+        speed: value => tween.timeScale(value),
+      });
+    });
+    return () => {
+      onController(null);
+      context.revert();
+      renderer.dispose();
+      rendererRef.current = null;
+      invalidate();
+    };
+  }, [modelRef, invalidate, onController, onTime]);
+
+  useEffect(() => {
+    rendererRef.current?.update(clock.current.time, representation, visibility);
+    invalidate();
+  }, [representation, visibility, invalidate]);
+  return null;
+}

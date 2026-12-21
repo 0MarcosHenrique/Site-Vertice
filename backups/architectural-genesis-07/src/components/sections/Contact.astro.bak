@@ -1,0 +1,14 @@
+---
+import { site } from '@/data/site';
+const { contact } = site;
+const href = contact.whatsapp ? `https://wa.me/${contact.whatsapp.replace(/\D/g, '')}` : contact.email ? `mailto:${contact.email}` : null;
+---
+<section id="contato" class="contact section-pad">
+  <div class="section-label"><span>05 / Vamos conversar</span><span class="rule"></span><span>Novas possibilidades</span></div>
+  <h2>O próximo espaço<br />começa <em>aqui.</em><span class="contact-mark" aria-hidden="true">↗</span></h2>
+  <div class="contact-bottom"><p>Vamos transformar ideias em espaços<br />que expressam quem você é.</p><div>
+    {href ? <a class="contact-cta" href={href}>Iniciar um projeto <span aria-hidden="true">↗</span></a> : <><button class="contact-cta" disabled aria-describedby="contact-pending">Iniciar um projeto <span aria-hidden="true">↗</span></button><p id="contact-pending" class="contact-pending">Prévia: canais oficiais de contato a confirmar.</p></>}
+  </div></div>
+  {(contact.instagram || contact.location) && <div class="contact-channels">{contact.instagram && <a href={contact.instagram}>Instagram ↗</a>}{contact.location && <p>{contact.location}</p>}</div>}
+</section>
+<footer class="site-footer"><a href="#inicio" class="wordmark">VÉRTICE.</a><span>Arquitetura · Construção · Interiores</span><a href="#inicio">Voltar ao topo ↑</a><small>Prévia de desenvolvimento · identidade provisória</small></footer>

@@ -1,0 +1,127 @@
+{
+  "errors": [],
+  "checks": [
+    "three compositions and three angles",
+    "nine timeline states",
+    "three light presets",
+    "deterministic reverse seek",
+    "play and pause",
+    "two identical plays",
+    "category toggles",
+    "density control",
+    "reduced motion",
+    "fullscreen and Escape",
+    "exact 04A restoration",
+    "six previous modes",
+    "free orbit and zoom",
+    "five responsive widths"
+  ],
+  "captures": [
+    "qa/architectural-environment/04a-before.png",
+    "qa/architectural-environment/minimal-front.png",
+    "qa/architectural-environment/minimal-right.png",
+    "qa/architectural-environment/minimal-left.png",
+    "qa/architectural-environment/architectural-front.png",
+    "qa/architectural-environment/architectural-right.png",
+    "qa/architectural-environment/architectural-left.png",
+    "qa/architectural-environment/cinematic-front.png",
+    "qa/architectural-environment/cinematic-right.png",
+    "qa/architectural-environment/cinematic-left.png",
+    "qa/architectural-environment/progress-0.png",
+    "qa/architectural-environment/progress-10.png",
+    "qa/architectural-environment/progress-25.png",
+    "qa/architectural-environment/progress-40.png",
+    "qa/architectural-environment/progress-50.png",
+    "qa/architectural-environment/progress-60.png",
+    "qa/architectural-environment/progress-75.png",
+    "qa/architectural-environment/progress-90.png",
+    "qa/architectural-environment/progress-100.png",
+    "qa/architectural-environment/final-front.png",
+    "qa/architectural-environment/lighting-daylight.png",
+    "qa/architectural-environment/lighting-golden.png",
+    "qa/architectural-environment/lighting-dusk.png",
+    "qa/architectural-environment/reverse-target.png",
+    "qa/architectural-environment/reverse-return.png",
+    "qa/architectural-environment/play-0.png",
+    "qa/architectural-environment/play-1.png",
+    "qa/architectural-environment/cinematic-without-trees.png",
+    "qa/architectural-environment/density-low.png",
+    "qa/architectural-environment/density-high.png",
+    "qa/architectural-environment/fullscreen.png",
+    "qa/architectural-environment/04a-after.png",
+    "qa/architectural-environment/regression-Sólido.png",
+    "qa/architectural-environment/regression-Wireframe.png",
+    "qa/architectural-environment/regression-Combinado.png",
+    "qa/architectural-environment/regression-Linhas.png",
+    "qa/architectural-environment/regression-Construção.png",
+    "qa/architectural-environment/regression-Materialização.png",
+    "qa/architectural-environment/before-orbit.png",
+    "qa/architectural-environment/free-orbit.png",
+    "qa/architectural-environment/free-zoom.png",
+    "qa/architectural-environment/mobile-canvas.png"
+  ],
+  "loadAndSettleMs": 1352,
+  "finalCompositionMetrics": [
+    {
+      "preset": "minimal",
+      "draws": 932,
+      "bufferUpdates": 0,
+      "compiles": 0,
+      "frames": [
+        466,
+        466
+      ]
+    },
+    {
+      "preset": "architectural",
+      "draws": 476,
+      "bufferUpdates": 0,
+      "compiles": 0,
+      "frames": [
+        476
+      ]
+    },
+    {
+      "preset": "cinematic",
+      "draws": 490,
+      "bufferUpdates": 0,
+      "compiles": 0,
+      "frames": [
+        490
+      ]
+    }
+  ],
+  "metrics": {
+    "seekDraws": 462,
+    "seekBuffers": 124,
+    "seekCompiles": 0,
+    "programs": 90,
+    "idleDraws": 0,
+    "idleBuffers": 0,
+    "seekFrames": [
+      462
+    ]
+  },
+  "responsive": [
+    {
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "width": 430,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "width": 1366,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "overflow": false
+    }
+  ]
+}

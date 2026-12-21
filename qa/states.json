@@ -1,0 +1,36 @@
+{
+  "introStarted": true,
+  "desktopLab": {
+    "cls": 0,
+    "lcp": 704
+  },
+  "resources": [
+    {
+      "name": "/_astro/index.DPkFMsUR.css",
+      "bytes": 3127
+    },
+    {
+      "name": "/images/hero/residence-1672.webp",
+      "bytes": 264316
+    },
+    {
+      "name": "/images/hero/wireframe-1672.webp",
+      "bytes": 277204
+    },
+    {
+      "name": "/_astro/index.astro_astro_type_script_index_0_lang.BBLxBbNy.js",
+      "bytes": 28469
+    },
+    {
+      "name": "/favicon.svg",
+      "bytes": 234
+    }
+  ],
+  "mobileLab": {
+    "cls": 0,
+    "lcp": 76
+  },
+  "menuFocusTrap": true,
+  "delayedMedia": "Text and CTA available before images; intro skipped after 2.5s image delay",
+  "webglDisabled": "Static homepage and study fallback displayed"
+}

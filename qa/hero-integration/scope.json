@@ -1,0 +1,21 @@
+{
+  "snapshot": 151,
+  "changed": [
+    "scripts/check-construction.mjs",
+    "scripts/check-residence.mjs",
+    "src/components/sections/Hero.astro",
+    "src/components/three/ResidenceCanvas.tsx",
+    "src/components/three/ResidencePerformance.tsx",
+    "src/lib/site-interactions.ts",
+    "src/styles/site.scss"
+  ],
+  "posters": [
+    "genesis-portrait.webp",
+    "genesis-tablet.webp",
+    "genesis-square.webp",
+    "genesis-wide.webp",
+    "genesis-1920.webp",
+    "genesis-1280.webp"
+  ],
+  "preservation": "Pre-08 Hero archived, non-Hero institutional files, rules and interactions preserved"
+}

@@ -1,0 +1,84 @@
+import { useEffect, useRef, type RefObject } from 'react';
+import { useThree } from '@react-three/fiber';
+import { gsap } from 'gsap';
+import type { Group } from 'three';
+import { createGenesisRenderer, genesisDuration, type GenesisRepresentation, type GenesisVisibility } from '@/lib/three/residence-genesis';
+import {createFormationRenderer,formationDuration} from '@/lib/three/residence-formation';
+
+export interface GenesisController {
+  play(): void;
+  pause(): void;
+  restart(): void;
+  seek(time: number): void;
+  speed(value: number): void;
+}
+
+export default function ResidenceGenesis({ modelRef, representation, visibility, onController, onTime, formation=false,finish=false,intensity=1 }: {
+  formation?:boolean;finish?:boolean;intensity?:number;
+  modelRef: RefObject<Group | null>;
+  representation: GenesisRepresentation;
+  visibility: GenesisVisibility;
+  onController: (controller: GenesisController | null) => void;
+  onTime: (time: number,group?:string) => void;
+}) {
+  const { invalidate } = useThree();
+  const options = useRef({ representation, visibility,finish,intensity });
+  options.current = { representation, visibility,finish,intensity };
+  const clock = useRef({ time: 0 });
+  const rendererRef = useRef<ReturnType<typeof createGenesisRenderer>|ReturnType<typeof createFormationRenderer> | null>(null);
+  const lastReport = useRef(0);
+
+  useEffect(() => {
+    const root = modelRef.current?.getObjectByName('residence') as Group | undefined;
+    if (!root) return;
+    const renderer = formation?createFormationRenderer(root):createGenesisRenderer(root);
+    const duration=formation?formationDuration:genesisDuration;
+    const update=()=>{const o=options.current;renderer.update(clock.current.time,o.representation,o.visibility,o.finish,o.intensity);};
+    rendererRef.current = renderer;
+    clock.current.time = 0;
+    update();
+    invalidate();
+    const report = (force = false) => {
+      const now = performance.now();
+      if (force || now - lastReport.current > 100 || clock.current.time >= duration) {
+        onTime(clock.current.time,'activeGroup' in renderer?renderer.activeGroup(clock.current.time):undefined);
+        lastReport.current = now;
+      }
+    };
+    const context = gsap.context(() => {
+      const tween = gsap.to(clock.current, {
+        time: duration, duration, ease: 'none', paused: true,
+        onUpdate: () => {
+          update();
+          invalidate();
+          report();
+        },
+      });
+      onController({
+        play: () => {
+          if (tween.time() >= duration) tween.time(0);
+          if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) tween.pause().time(duration);
+          else tween.play();
+          report(true);
+        },
+        pause: () => { tween.pause(); report(true); },
+        restart: () => { tween.pause().time(0); report(true); },
+        seek: time => { tween.pause().time(Math.max(0, Math.min(duration, time))); report(true); },
+        speed: value => tween.timeScale(value),
+      });
+    });
+    return () => {
+      onController(null);
+      context.revert();
+      renderer.dispose();
+      rendererRef.current = null;
+      invalidate();
+    };
+  }, [modelRef, invalidate, onController, onTime,formation]);
+
+  useEffect(() => {
+    rendererRef.current?.update(clock.current.time, representation, visibility,finish,intensity);
+    invalidate();
+  }, [representation, visibility, invalidate,finish,intensity]);
+  return null;
+}

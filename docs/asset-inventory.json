@@ -1,0 +1,50 @@
+[
+  {
+    "name": "residence",
+    "source": "C:/Users/Marcos Henrique/Downloads/Casa minimalista moderna ao entardecer.png",
+    "width": 1672,
+    "height": 941,
+    "bytes": 2679086,
+    "outputs": [
+      {
+        "path": "public/images/hero/residence-768.webp",
+        "bytes": 68208,
+        "width": 768
+      },
+      {
+        "path": "public/images/hero/residence-1280.webp",
+        "bytes": 171352,
+        "width": 1280
+      },
+      {
+        "path": "public/images/hero/residence-1672.webp",
+        "bytes": 264316,
+        "width": 1672
+      }
+    ]
+  },
+  {
+    "name": "wireframe",
+    "source": "C:/Users/Marcos Henrique/Downloads/Wireframe da Casa Moderna no Jardim.png",
+    "width": 1672,
+    "height": 941,
+    "bytes": 2447060,
+    "outputs": [
+      {
+        "path": "public/images/hero/wireframe-768.webp",
+        "bytes": 66322,
+        "width": 768
+      },
+      {
+        "path": "public/images/hero/wireframe-1280.webp",
+        "bytes": 172520,
+        "width": 1280
+      },
+      {
+        "path": "public/images/hero/wireframe-1672.webp",
+        "bytes": 277204,
+        "width": 1672
+      }
+    ]
+  }
+]

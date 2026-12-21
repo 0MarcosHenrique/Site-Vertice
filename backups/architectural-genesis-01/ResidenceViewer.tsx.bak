@@ -1,0 +1,66 @@
+import { Component, Suspense, lazy, useCallback, useRef, useState, type ReactNode } from 'react';
+import type { VisualMode } from './ResidenceModel';
+import styles from './residence.module.scss';
+import { residenceViews, type ResidenceView } from '@/lib/three/residence-views';
+import {constructionStages,type StageId} from '@/lib/three/residence-stages';
+import {createResidenceAssemblies} from '@/lib/three/residence-architecture';
+const Scene = lazy(() => import('./ResidenceCanvas'));
+const components=createResidenceAssemblies();
+
+class SceneBoundary extends Component<{ children: ReactNode }, { failed: boolean }> {
+  state = { failed: false };
+  static getDerivedStateFromError() { return { failed: true }; }
+  render() { return this.state.failed ? <p role="alert">Não foi possível abrir a cena. Recarregue a página para tentar novamente.</p> : this.props.children; }
+}
+export default function ResidenceViewer() {
+  const [active, setActive] = useState(false);
+  const [failed, setFailed] = useState(false);
+  const [unavailable, setUnavailable] = useState(false);
+  const supported = useRef<boolean | null>(null);
+  const [mode, setMode] = useState<VisualMode>('solid');
+  const [hiddenStages,setHiddenStages]=useState<StageId[]>([]);
+  const [isolated,setIsolated]=useState('');
+  const [view, setView] = useState(0);
+  const [preset, setPreset] = useState<ResidenceView>('presentation');
+  const selectView = (next: ResidenceView) => { setPreset(next); setView(value => value + 1); };
+  const onFailure = useCallback(() => { setFailed(true); setActive(false); }, []);
+  const toggleScene = () => {
+    if (active) { setActive(false); return; }
+    if (supported.current === null) {
+      try {
+        const context = document.createElement('canvas').getContext('webgl2');
+        supported.current = !!context;
+        context?.getExtension('WEBGL_lose_context')?.loseContext();
+      } catch { supported.current = false; }
+    }
+    if (!supported.current) { setUnavailable(true); return; }
+    setFailed(false); setActive(true);
+  };
+  return <section className={styles.viewer} aria-label="Estudo tridimensional da residência">
+    <div className={styles.toolbar}>
+      <button onClick={toggleScene}>{active ? 'Encerrar 3D' : 'Abrir cena 3D'}</button>
+      <button aria-pressed={mode === 'solid'} onClick={() => setMode('solid')}>Sólido</button>
+      <button aria-pressed={mode === 'wireframe'} onClick={() => setMode('wireframe')}>Wireframe</button>
+      {import.meta.env.DEV && <button aria-pressed={mode==='combined'} onClick={()=>setMode('combined')}>Combinado</button>}
+      <button disabled={!active} onClick={() => selectView('front')}>Restaurar câmera</button>
+    </div>
+    {import.meta.env.DEV && <fieldset className={styles.inspector}><legend>Inspeção das etapas</legend>
+      <div className={styles.stageGrid}>{constructionStages.map(([id,label])=><label key={id}><input type="checkbox" checked={!hiddenStages.includes(id)} onChange={()=>setHiddenStages(current=>current.includes(id)?current.filter(x=>x!==id):[...current,id])}/>{label}</label>)}</div>
+      <label>Componente isolado <select value={isolated} onChange={e=>setIsolated(e.target.value)}><option value="">Todos</option>{components.map(a=><optgroup key={a.id} label={a.id}><option value={a.id}>Conjunto: {a.id}</option>{a.parts.map(p=><option key={p.id} value={`${a.id}/${p.id}`}>{p.id}</option>)}</optgroup>)}</select></label>
+    </fieldset>}
+    <div className={`${styles.toolbar} ${styles.views}`} role="group" aria-label="Vistas da residência">
+      {(Object.entries(residenceViews) as [ResidenceView, typeof residenceViews.front][]).map(([key, value]) =>
+        <button key={key} disabled={!active} aria-pressed={preset === key} onClick={() => selectView(key)}>{value.label}</button>)}
+    </div>
+    <p id="scene-help">Arraste para orbitar; use a roda do mouse ou dois dedos para aproximar. A câmera pode ser restaurada pelo botão acima.</p>
+    <div className={styles.stage} aria-describedby="scene-help">
+      {active ? <SceneBoundary><Suspense fallback={<p role="status">Carregando cena…</p>}>
+        <Scene mode={mode} view={view} preset={preset} hiddenStages={hiddenStages} isolated={isolated} onFailure={onFailure} />
+      </Suspense></SceneBoundary> : <div className={styles.placeholder}>
+        <p role="status">{unavailable ? 'WebGL indisponível neste dispositivo.' : failed ? 'O contexto WebGL foi interrompido. Você pode tentar abrir a cena novamente.' : 'Abra a cena para inspecionar os dois pavimentos, balanços, ripados e superfícies envidraçadas.'}</p>
+        {(unavailable || failed) && <img src="/images/hero/residence-768.webp" width="1672" height="941" alt="Imagem de referência conceitual da residência, exibida como alternativa ao 3D." style={{ width: '100%', height: 'auto', marginBlock: '1rem' }} />}
+        <p>Interpretação conceitual da fachada. Fundos e interiores não foram documentados nas referências.</p>
+      </div>}
+    </div>
+  </section>;
+}

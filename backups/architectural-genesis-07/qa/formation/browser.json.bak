@@ -1,0 +1,48 @@
+{
+  "errors": [],
+  "captures": [
+    "qa/formation/presentation-0.png",
+    "qa/formation/presentation-10.png",
+    "qa/formation/presentation-25.png",
+    "qa/formation/presentation-40.png",
+    "qa/formation/presentation-50.png",
+    "qa/formation/presentation-60.png",
+    "qa/formation/presentation-75.png",
+    "qa/formation/presentation-90.png",
+    "qa/formation/presentation-100.png",
+    "qa/formation/front-0.png",
+    "qa/formation/front-10.png",
+    "qa/formation/front-25.png",
+    "qa/formation/front-40.png",
+    "qa/formation/front-50.png",
+    "qa/formation/front-60.png",
+    "qa/formation/front-75.png",
+    "qa/formation/front-90.png",
+    "qa/formation/front-100.png",
+    "qa/formation/three-quarter-0.png",
+    "qa/formation/three-quarter-10.png",
+    "qa/formation/three-quarter-25.png",
+    "qa/formation/three-quarter-40.png",
+    "qa/formation/three-quarter-50.png",
+    "qa/formation/three-quarter-60.png",
+    "qa/formation/three-quarter-75.png",
+    "qa/formation/three-quarter-90.png",
+    "qa/formation/three-quarter-100.png"
+  ],
+  "checks": [
+    "27 states and angles",
+    "existing finishes",
+    "two identical full cycles",
+    "reverse seek",
+    "reduced motion",
+    "presentation Escape",
+    "previous modes"
+  ],
+  "metrics": {
+    "seekDraws": 319,
+    "seekBuffers": 124,
+    "programs": 45,
+    "idleDraws": 0,
+    "idleBuffers": 0
+  }
+}

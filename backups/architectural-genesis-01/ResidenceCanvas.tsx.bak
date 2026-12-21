@@ -1,0 +1,64 @@
+import { useEffect } from 'react';
+import { Canvas, useThree } from '@react-three/fiber';
+import { OrbitControls } from '@react-three/drei';
+import ResidenceModel, { type VisualMode } from './ResidenceModel';
+import { residenceConfig } from '@/lib/three/residence';
+import { fitResidenceView } from '@/lib/three/residence-camera';
+import type { ResidenceView } from '@/lib/three/residence-views';
+import ResidenceEnvironment from './ResidenceEnvironment';
+import ResidenceSetting from './ResidenceSetting';
+import {residenceLighting as lighting,presentationCamera} from '@/lib/three/residence-presentation';
+import {PCFSoftShadowMap} from 'three';
+import type {StageId} from '@/lib/three/residence-stages';
+
+function CameraFit({ preset }: { preset: ResidenceView }) {
+  const { camera, size, invalidate } = useThree();
+  useEffect(() => {
+    const fit = fitResidenceView(preset, size.width / size.height);
+    camera.position.set(...fit.position);
+    camera.lookAt(...fit.target);
+    camera.updateProjectionMatrix();
+    invalidate();
+  }, [camera, size.width, size.height, preset, invalidate]);
+  return null;
+}
+
+function ContextLifecycle({ onFailure }: { onFailure: () => void }) {
+  const { gl } = useThree();
+  useEffect(() => {
+    const canvas = gl.domElement;
+    const lost = (event: Event) => { event.preventDefault(); onFailure(); };
+    canvas?.addEventListener('webglcontextlost', lost);
+    return () => canvas?.removeEventListener('webglcontextlost', lost);
+  }, [gl, onFailure]);
+  return null;
+}
+
+export default function ResidenceCanvas({ mode, view, preset, hiddenStages, isolated, onFailure }: {
+  mode: VisualMode; view: number; preset: ResidenceView; hiddenStages:StageId[]; isolated:string; onFailure: () => void;
+}) {
+  return <div style={{ height: '100%' }}>
+    <Canvas role="img" aria-label={`Residência tridimensional em modo ${mode === 'solid' ? 'sólido' : 'wireframe'}`}
+      shadows frameloop="demand" dpr={[1, 1.5]} camera={{ ...residenceConfig.camera, near: 0.1, far: 220 }}
+      onCreated={({gl}) => { gl.transmissionResolutionScale=.5; gl.shadowMap.type=PCFSoftShadowMap; }}
+      gl={{ antialias: true, powerPreference: 'low-power' }} fallback={<p>WebGL indisponível neste dispositivo.</p>}>
+      <ContextLifecycle onFailure={onFailure} />
+      <ResidenceEnvironment />
+      <color attach="background" args={[mode === 'wireframe' ? '#141716' : lighting.sky]} />
+      {mode!=='wireframe' && <fog attach="fog" args={[lighting.sky,45,120]}/>}
+      <hemisphereLight args={[lighting.sky,lighting.ground,lighting.hemisphereIntensity]}/>
+      <directionalLight castShadow {...lighting.sun}
+        shadow-mapSize={[lighting.shadowSize,lighting.shadowSize]} shadow-camera-left={-19} shadow-camera-right={19}
+        shadow-camera-top={17} shadow-camera-bottom={-17} shadow-camera-far={65}
+        shadow-normalBias={.025} shadow-bias={-.0001}/>
+      <ResidenceModel mode={mode} hiddenStages={hiddenStages} isolated={isolated}/>
+      <ResidenceSetting visible={mode!=='wireframe'} hiddenStages={hiddenStages} isolated={isolated}/>
+      <group key={view}>
+        <CameraFit preset={preset} />
+        <OrbitControls makeDefault target={preset==='presentation' ? presentationCamera.target : preset === 'front' ? residenceConfig.camera.target : [0, 3.5, 2.8]} enableDamping={false}
+          enablePan={false} minDistance={14} maxDistance={180} maxPolarAngle={Math.PI / 2 + .1}
+          minPolarAngle={0.35} />
+      </group>
+    </Canvas>
+  </div>;
+}

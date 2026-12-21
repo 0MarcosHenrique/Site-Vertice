@@ -1,0 +1,34 @@
+﻿[
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\three\\ResidenceCanvas.tsx",
+        "Hash":  "7F41B68F848C80A0199A59D9A4BC7781164BDE51D03A95CE75A5CF3AE35FB75C"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\three\\ResidenceModel.tsx",
+        "Hash":  "0FF79995400DDE684B7C1936BA498CCEA41C26564E1C3CECA89ADE174396E298"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\three\\ResidenceViewer.tsx",
+        "Hash":  "F79B5EA228E54B16AF77CA7DEBFD62DA93670EF36C27BC9076C4889FF0D323C6"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\three\\ResidenceCinematic.tsx",
+        "Hash":  "0AD3F886EDC205A261569827734E84D616A72EF859C3212458D9FB60B9DA204D"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\lib\\three\\residence-cinematic.ts",
+        "Hash":  "83534AE6BD238D8ABD2DC873405A362B0E5EC8AA0E9F455C35E56909A4258BA4"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\lib\\three\\residence-landscape.ts",
+        "Hash":  "7C3E385BBC8EB64E2F86D3B4195C9F719B68CAC40862AD4708E72AE703DDA13E"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\three\\ResidenceGenesis.tsx",
+        "Hash":  "3BEDB3474E8954AF979FD2E6F9D6D33A6164FBBC68FE96CE29244006238AF020"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\three\\ResidenceSetting.tsx",
+        "Hash":  "89F04C91F27949380E10544C13B5A69C723D33B276BFB139B01B2F63C3BE9C4F"
+    }
+]

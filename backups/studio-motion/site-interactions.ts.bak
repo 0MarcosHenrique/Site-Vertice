@@ -1,0 +1,37 @@
+import { initializeHeader } from '@/lib/header-interactions';
+import gsap from 'gsap';
+import { motion } from '@/lib/motion/config';
+
+function initialize() {
+const listeners = new AbortController();
+const { signal } = listeners;
+const disposeHeader = initializeHeader(signal);
+
+const grid = document.querySelector<HTMLElement>('.project-grid');
+const filters = document.querySelector<HTMLElement>('.project-filters');
+if (grid && filters) {
+  filters.hidden = false;
+  filters.querySelectorAll<HTMLButtonElement>('button').forEach(button => button.addEventListener('click', () => {
+    const value = button.dataset.filter;
+    filters.querySelectorAll('button').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+    let count = 0;
+    grid.querySelectorAll<HTMLElement>('[data-project]').forEach(project => {
+      project.hidden = value !== 'all' && project.dataset.project !== value;
+      if (!project.hidden) count++;
+    });
+    grid.dataset.filtered = String(value !== 'all');
+    const status = document.querySelector('[data-filter-status]');
+    if (status) status.textContent = `${count} ${count === 1 ? 'categoria exibida' : 'categorias exibidas'}.`;
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      gsap.fromTo(grid, { y: 10, autoAlpha: 0.75 }, { y: 0, autoAlpha: 1, duration: motion.standard, ease: motion.ease, overwrite: true, clearProps: 'transform,opacity,visibility' });
+    }
+  }, { signal }));
+}
+
+return () => {
+  disposeHeader(); gsap.killTweensOf(grid); listeners.abort(); document.body.style.overflow = '';
+};
+}
+let cleanup = initialize();
+window.addEventListener('pagehide', () => cleanup());
+window.addEventListener('pageshow', event => { if (event.persisted) cleanup = initialize(); });

@@ -1,0 +1,59 @@
+{
+  "errors": [],
+  "captures": [
+    "qa/cinematic-rendering/daylight-front.png",
+    "qa/cinematic-rendering/daylight-right.png",
+    "qa/cinematic-rendering/daylight-left.png",
+    "qa/cinematic-rendering/golden-front.png",
+    "qa/cinematic-rendering/golden-right.png",
+    "qa/cinematic-rendering/golden-left.png",
+    "qa/cinematic-rendering/dusk-front.png",
+    "qa/cinematic-rendering/dusk-right.png",
+    "qa/cinematic-rendering/dusk-left.png"
+  ],
+  "checks": [
+    "three presets and three angles",
+    "nine timeline states",
+    "three tone maps",
+    "two identical plays",
+    "reverse seek",
+    "reduced motion",
+    "exact solid appearance restored",
+    "all previous modes",
+    "material comparison",
+    "light/shadow/ground switches",
+    "fullscreen and Escape",
+    "five responsive widths"
+  ],
+  "loadAndSettleMs": 3314,
+  "metrics": {
+    "seekDraws": 462,
+    "seekBuffers": 124,
+    "seekCompiles": 0,
+    "programs": 69,
+    "idleDraws": 0,
+    "idleBuffers": 0
+  },
+  "responsive": [
+    {
+      "width": 360,
+      "overflow": false
+    },
+    {
+      "width": 430,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "overflow": false
+    },
+    {
+      "width": 1366,
+      "overflow": false
+    },
+    {
+      "width": 1920,
+      "overflow": false
+    }
+  ]
+}

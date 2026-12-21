@@ -1,0 +1,17 @@
+---
+import { site } from '@/data/site';
+---
+<section class="hero" id="inicio" aria-labelledby="hero-title">
+  <div class="hero-intro page-grid">
+    <div class="hero-heading"><p class="eyebrow">{site.hero.label}</p><h1 id="hero-title">{site.hero.firstLine}<br /><em>{site.hero.secondLine}</em></h1></div>
+    <div class="hero-aside"><p>{site.hero.description}</p><a class="text-link" href="#projetos">Explorar projetos <span aria-hidden="true">↘</span></a></div>
+  </div>
+  <figure class="hero-image">
+    <img class="hero-photo" src="/images/hero/residence-1672.webp" srcset="/images/hero/residence-768.webp 768w, /images/hero/residence-1280.webp 1280w, /images/hero/residence-1672.webp 1672w" sizes="100vw" width="1672" height="941" alt="Referência conceitual: residência contemporânea de dois pavimentos, com madeira ripada, vidro e lajes em balanço, ao entardecer." fetchpriority="high" />
+    <img class="hero-wire" src="/images/hero/wireframe-1280.webp" srcset="/images/hero/wireframe-768.webp 768w, /images/hero/wireframe-1280.webp 1280w, /images/hero/wireframe-1672.webp 1672w" sizes="100vw" width="1672" height="941" alt="" aria-hidden="true" decoding="async" fetchpriority="low" />
+    <div class="hero-origin" aria-hidden="true"><span></span><span></span></div>
+    <button class="skip-intro" hidden>Pular animação ↗</button>
+    <figcaption><span>01 / Estudo de atmosfera</span><span>Imagem conceitual · acervo de referência</span></figcaption>
+  </figure>
+  <div class="hero-foot"><span>Da primeira linha ao último detalhe.</span><a href="#contato">Conversar com o estúdio ↗</a></div>
+</section>

@@ -1,0 +1,46 @@
+[
+  {
+    "test": "residence",
+    "code": 0
+  },
+  {
+    "test": "materials",
+    "code": 0
+  },
+  {
+    "test": "construction",
+    "code": 0
+  },
+  {
+    "test": "genesis",
+    "code": 0
+  },
+  {
+    "test": "formation",
+    "code": 0
+  },
+  {
+    "test": "materialization",
+    "code": 0
+  },
+  {
+    "test": "cinematic",
+    "code": 0
+  },
+  {
+    "test": "environment",
+    "code": 0
+  },
+  {
+    "test": "camera",
+    "code": 0
+  },
+  {
+    "test": "art",
+    "code": 0
+  },
+  {
+    "test": "performance-quality",
+    "code": 0
+  }
+]

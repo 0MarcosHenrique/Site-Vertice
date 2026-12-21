@@ -1,0 +1,1886 @@
+{
+  "browser": "159.0.8154.59",
+  "os": [
+    "win32",
+    "10.0.26200"
+  ],
+  "cpu": "AMD Ryzen 5 5600XT 6-Core Processor            ",
+  "errors": [],
+  "results": [
+    {
+      "id": "noir",
+      "quality": "ultra",
+      "runs": [],
+      "seeks": [
+        {
+          "frames": [
+            {
+              "t": 7881.599999999977,
+              "end": 7882.099999999977,
+              "time": 0,
+              "frame": 92,
+              "calls": 1,
+              "triangles": 2,
+              "points": 0,
+              "lines": 0,
+              "geometries": 154,
+              "textures": 12,
+              "programs": 48,
+              "dpr": 1,
+              "heap": 76614983
+            }
+          ],
+          "groups": {
+            "main_auxiliary": {
+              "calls": 1,
+              "triangles": 2
+            }
+          },
+          "targets": {},
+          "uploads": 0,
+          "bytes": 0
+        },
+        {
+          "frames": [
+            {
+              "t": 8148.699999999953,
+              "end": 8157.899999999907,
+              "time": 1.3,
+              "frame": 93,
+              "calls": 5,
+              "triangles": 26,
+              "points": 0,
+              "lines": 28,
+              "geometries": 156,
+              "textures": 12,
+              "programs": 49,
+              "dpr": 1,
+              "heap": 79145848
+            },
+            {
+              "t": 8163,
+              "end": 8163.79999999993,
+              "time": 1.3,
+              "frame": 94,
+              "calls": 5,
+              "triangles": 26,
+              "points": 0,
+              "lines": 28,
+              "geometries": 156,
+              "textures": 12,
+              "programs": 49,
+              "dpr": 1,
+              "heap": 79145848
+            }
+          ],
+          "groups": {
+            "shadow_architecture": {
+              "calls": 2,
+              "triangles": 24
+            },
+            "main_auxiliary": {
+              "calls": 2,
+              "triangles": 4
+            },
+            "main_architecture": {
+              "calls": 2,
+              "triangles": 24
+            },
+            "main_lines": {
+              "calls": 4,
+              "triangles": 0
+            }
+          },
+          "targets": {
+            "92a76ca7-752a-43de-a195-136a43d0bc57": [
+              2048,
+              2048,
+              0
+            ]
+          },
+          "uploads": 0,
+          "bytes": 0
+        },
+        {
+          "frames": [
+            {
+              "t": 8419.5,
+              "end": 8420.899999999907,
+              "time": 3.25,
+              "frame": 95,
+              "calls": 40,
+              "triangles": 340,
+              "points": 0,
+              "lines": 205,
+              "geometries": 165,
+              "textures": 12,
+              "programs": 49,
+              "dpr": 1,
+              "heap": 80874298
+            }
+          ],
+          "groups": {
+            "shadow_architecture": {
+              "calls": 14,
+              "triangles": 168
+            },
+            "main_auxiliary": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "main_architecture": {
+              "calls": 14,
+              "triangles": 168
+            },
+            "main_landscape": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "main_lines": {
+              "calls": 10,
+              "triangles": 0
+            }
+          },
+          "targets": {
+            "92a76ca7-752a-43de-a195-136a43d0bc57": [
+              2048,
+              2048,
+              0
+            ]
+          },
+          "uploads": 1,
+          "bytes": 364
+        },
+        {
+          "frames": [
+            {
+              "t": 8696.5,
+              "end": 8704.29999999993,
+              "time": 6.5,
+              "frame": 96,
+              "calls": 323,
+              "triangles": 6056,
+              "points": 0,
+              "lines": 3713,
+              "geometries": 201,
+              "textures": 12,
+              "programs": 49,
+              "dpr": 1,
+              "heap": 83614436
+            }
+          ],
+          "groups": {
+            "shadow_architecture": {
+              "calls": 85,
+              "triangles": 1100
+            },
+            "shadow_slats": {
+              "calls": 3,
+              "triangles": 840
+            },
+            "transmission_auxiliary": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "transmission_architecture": {
+              "calls": 85,
+              "triangles": 1100
+            },
+            "transmission_slats": {
+              "calls": 3,
+              "triangles": 840
+            },
+            "transmission_landscape": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "main_auxiliary": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "main_architecture": {
+              "calls": 85,
+              "triangles": 1100
+            },
+            "main_slats": {
+              "calls": 3,
+              "triangles": 840
+            },
+            "main_landscape": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "main_glass": {
+              "calls": 19,
+              "triangles": 228
+            },
+            "main_lines": {
+              "calls": 36,
+              "triangles": 0
+            }
+          },
+          "targets": {
+            "92a76ca7-752a-43de-a195-136a43d0bc57": [
+              2048,
+              2048,
+              0
+            ],
+            "b491f41e-6ccd-4682-a525-37bd48249bfd": [
+              642,
+              248.5,
+              4
+            ]
+          },
+          "uploads": 0,
+          "bytes": 0
+        },
+        {
+          "frames": [
+            {
+              "t": 8978.79999999993,
+              "end": 8986.699999999953,
+              "time": 7.8,
+              "frame": 97,
+              "calls": 427,
+              "triangles": 14600,
+              "points": 0,
+              "lines": 3647,
+              "geometries": 212,
+              "textures": 12,
+              "programs": 49,
+              "dpr": 1,
+              "heap": 58868844
+            }
+          ],
+          "groups": {
+            "shadow_architecture": {
+              "calls": 108,
+              "triangles": 1376
+            },
+            "shadow_slats": {
+              "calls": 11,
+              "triangles": 3324
+            },
+            "transmission_auxiliary": {
+              "calls": 12,
+              "triangles": 134
+            },
+            "transmission_architecture": {
+              "calls": 108,
+              "triangles": 1376
+            },
+            "transmission_slats": {
+              "calls": 11,
+              "triangles": 3324
+            },
+            "transmission_landscape": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "main_auxiliary": {
+              "calls": 12,
+              "triangles": 134
+            },
+            "main_architecture": {
+              "calls": 108,
+              "triangles": 1376
+            },
+            "main_slats": {
+              "calls": 11,
+              "triangles": 3324
+            },
+            "main_landscape": {
+              "calls": 1,
+              "triangles": 2
+            },
+            "main_glass": {
+              "calls": 19,
+              "triangles": 228
+            },
+            "main_lines": {
+              "calls": 25,
+              "triangles": 0
+            }
+          },
+          "targets": {
+            "92a76ca7-752a-43de-a195-136a43d0bc57": [
+              2048,
+              2048,
+              0
+            ],
+            "b491f41e-6ccd-4682-a525-37bd48249bfd": [
+              642,
+              248.5,
+              4
+            ]
+          },
+          "uploads": 18,
+          "bytes": 84548
+        },
+        {
+          "frames": [
+            {
+              "t": 9196.199999999953,
+              "end": 9205.5,
+              "time": 8.3,
+              "frame": 98,
+              "calls": 427,
+              "triangles": 17000,
+              "points": 0,
+              "lines": 3537,
+              "geometries": 212,
+              "textures": 12,
+              "programs": 49,
+              "dpr": 1,
+              "heap": 60397833
+            }
+          ],
+          "groups": {
+            "shadow_architecture": {
+              "calls": 108,
+              "triangles": 1376
+            },
+            "shadow_slats": {
+              "calls": 11,
+              "triangles": 3324
+            },
+            "shadow_landscape": {
+              "calls": 1,
+              "triangles": 800
+            },
+            "transmission_auxiliary": {
+              "calls": 12,
+              "triangles": 134
+            },
+            "transmission_architecture": {
+              "calls": 108,
+              "triangles": 1376
+            },
+            "transmission_slats": {
+              "calls": 11,
+              "triangles": 3324
+            },
+            "transmission_landscape": {
+              "calls": 2,
+              "triangles": 802
+            },
+            "main_auxiliary": {
+              "calls": 12,
+              "triangles": 134
+            },
+            "main_architecture": {
+              "calls": 108,
+              "triangles": 1376
+            },
+            "main_slats": {
+              "calls": 11,
+              "triangles": 3324
+            },
+            "main_landscape": {
+              "calls": 2,
+              "triangles": 802
+            },
+            "main_glass": {
+              "calls": 19,
+              "triangles": 228
+            },
+            "main_lines": {
+              "calls": 22,
+              "triangles": 0
+            }
+          },
+          "targets": {
+            "92a76ca7-752a-43de-a195-136a43d0bc57": [
+              2048,
+              2048,
+              0
+            ],
+            "b491f41e-6ccd-4682-a525-37bd48249bfd": [
+              642,
+              248.5,
+              4
+            ]
+          },
+          "uploads": 11,
+          "bytes": 83420
+        },
+        {
+          "frames": [
+            {
+              "t": 9421.699999999953,
+              "end": 9425.899999999907,
+              "time": 9.75,
+              "frame": 99,
+              "calls": 414,
+              "triangles": 73016,
+              "points": 0,
+              "lines": 0,
+              "geometries": 212,
+              "textures": 12,
+              "programs": 49,
+              "dpr": 1,
+              "heap": 61865405
+            }
+          ],
+          "groups": {
+            "shadow_architecture": {
+              "calls": 108,
+              "triangles": 1376
+            },
+            "shadow_slats": {
+              "calls": 11,
+              "triangles": 3324
+            },
+            "shadow_landscape": {
+              "calls": 2,
+              "triangles": 10032
+            },
+            "transmission_auxiliary": {
+              "calls": 13,
+              "triangles": 254
+            },
+            "transmission_architecture": {
+              "calls": 108,
+              "triangles": 1376
+            },
+            "transmission_slats": {
+              "calls": 11,
+              "triangles": 3324
+            },
+            "transmission_landscape": {
+              "calls": 5,
+              "triangles": 24074
+            },
+            "main_auxiliary": {
+              "calls": 13,
+              "triangles": 254
+            },
+            "main_architecture": {
+              "calls": 108,
+              "triangles": 1376
+            },
+            "main_slats": {
+              "calls": 11,
+              "triangles": 3324
+            },
+            "main_landscape": {
+              "calls": 5,
+              "triangles": 24074
+            },
+            "main_glass": {
+              "calls": 19,
+              "triangles": 228
+            }
+          },
+          "targets": {
+            "92a76ca7-752a-43de-a195-136a43d0bc57": [
+              2048,
+              2048,
+              0
+            ],
+            "b491f41e-6ccd-4682-a525-37bd48249bfd": [
+              642,
+              248.5,
+              4
+            ]
+          },
+          "uploads": 0,
+          "bytes": 0
+        },
+        {
+          "frames": [
+            {
+              "t": 9752.599999999977,
+              "end": 9757.099999999977,
+              "time": 11.7,
+              "frame": 100,
+              "calls": 414,
+              "triangles": 73016,
+              "points": 0,
+              "lines": 0,
+              "geometries": 212,
+              "textures": 12,
+              "programs": 49,
+              "dpr": 1,
+              "heap": 63409273
+            }
+          ],
+          "groups": {
+            "shadow_architecture": {
+              "calls": 108,
+              "triangles": 1376
+            },
+            "shadow_slats": {
+              "calls": 11,
+              "triangles": 3324
+            },
+            "shadow_landscape": {
+              "calls": 2,
+              "triangles": 10032
+            },
+            "transmission_auxiliary": {
+              "calls": 13,
+              "triangles": 254
+            },
+            "transmission_architecture": {
+              "calls": 108,
+              "triangles": 1376
+            },
+            "transmission_slats": {
+              "calls": 11,
+              "triangles": 3324
+            },
+            "transmission_landscape": {
+              "calls": 5,
+              "triangles": 24074
+            },
+            "main_auxiliary": {
+              "calls": 13,
+              "triangles": 254
+            },
+            "main_architecture": {
+              "calls": 108,
+              "triangles": 1376
+            },
+            "main_slats": {
+              "calls": 11,
+              "triangles": 3324
+            },
+            "main_landscape": {
+              "calls": 5,
+              "triangles": 24074
+            },
+            "main_glass": {
+              "calls": 19,
+              "triangles": 228
+            }
+          },
+          "targets": {
+            "92a76ca7-752a-43de-a195-136a43d0bc57": [
+              2048,
+              2048,
+              0
+            ],
+            "b491f41e-6ccd-4682-a525-37bd48249bfd": [
+              642,
+              248.5,
+              4
+            ]
+          },
+          "uploads": 0,
+          "bytes": 0
+        },
+        {
+          "frames": [
+            {
+              "t": 10079.399999999907,
+              "end": 10083.29999999993,
+              "time": 13,
+              "frame": 101,
+              "calls": 414,
+              "triangles": 73016,
+              "points": 0,
+              "lines": 0,
+              "geometries": 212,
+              "textures": 12,
+              "programs": 49,
+              "dpr": 1,
+              "heap": 64914225
+            }
+          ],
+          "groups": {
+            "shadow_architecture": {
+              "calls": 108,
+              "triangles": 1376
+            },
+            "shadow_slats": {
+              "calls": 11,
+              "triangles": 3324
+            },
+            "shadow_landscape": {
+              "calls": 2,
+              "triangles": 10032
+            },
+            "transmission_auxiliary": {
+              "calls": 13,
+              "triangles": 254
+            },
+            "transmission_architecture": {
+              "calls": 108,
+              "triangles": 1376
+            },
+            "transmission_slats": {
+              "calls": 11,
+              "triangles": 3324
+            },
+            "transmission_landscape": {
+              "calls": 5,
+              "triangles": 24074
+            },
+            "main_auxiliary": {
+              "calls": 13,
+              "triangles": 254
+            },
+            "main_architecture": {
+              "calls": 108,
+              "triangles": 1376
+            },
+            "main_slats": {
+              "calls": 11,
+              "triangles": 3324
+            },
+            "main_landscape": {
+              "calls": 5,
+              "triangles": 24074
+            },
+            "main_glass": {
+              "calls": 19,
+              "triangles": 228
+            }
+          },
+          "targets": {
+            "92a76ca7-752a-43de-a195-136a43d0bc57": [
+              2048,
+              2048,
+              0
+            ],
+            "b491f41e-6ccd-4682-a525-37bd48249bfd": [
+              642,
+              248.5,
+              4
+            ]
+          },
+          "uploads": 0,
+          "bytes": 0
+        }
+      ],
+      "idle": []
+    }
+  ],
+  "cold": {
+    "tasks": [
+      [
+        452.79999999993015,
+        75
+      ],
+      [
+        687.0999999999767,
+        63
+      ],
+      [
+        887.8999999999069,
+        361
+      ]
+    ],
+    "programs": 7,
+    "shaders": 14,
+    "open": 452.89999999990687,
+    "firstDraw": 1024.0999999999767,
+    "ready": 1285,
+    "device": "ANGLE (AMD, AMD Radeon RX 7600 (0x00007480) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "timer": true,
+    "network": [
+      {
+        "name": "http://127.0.0.1:4321/@vite/client",
+        "transferSize": 339067,
+        "encodedBodySize": 338767,
+        "decodedBodySize": 338767,
+        "duration": 16
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/styles/global.scss",
+        "transferSize": 1521,
+        "encodedBodySize": 1221,
+        "decodedBodySize": 1221,
+        "duration": 15.5
+      },
+      {
+        "name": "http://127.0.0.1:4321/@id/astro/runtime/client/dev-toolbar/entrypoint.js",
+        "transferSize": 48589,
+        "encodedBodySize": 48289,
+        "decodedBodySize": 48289,
+        "duration": 15.199999999953434
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/pages/estudo-residencia.astro?astro&type=style&index=0&lang.css",
+        "transferSize": 1051,
+        "encodedBodySize": 751,
+        "decodedBodySize": 751,
+        "duration": 16.099999999976717
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/components/three/residence.module.scss",
+        "transferSize": 4609,
+        "encodedBodySize": 4309,
+        "decodedBodySize": 4309,
+        "duration": 15.800000000046566
+      },
+      {
+        "name": "http://127.0.0.1:4321/@id/astro:scripts/before-hydration.js",
+        "transferSize": 985,
+        "encodedBodySize": 685,
+        "decodedBodySize": 685,
+        "duration": 3
+      },
+      {
+        "name": "http://127.0.0.1:4321/@react-refresh",
+        "transferSize": 119269,
+        "encodedBodySize": 118969,
+        "decodedBodySize": 118969,
+        "duration": 2.800000000046566
+      },
+      {
+        "name": "http://127.0.0.1:4321/@id/__x00__astro:toolbar:internal",
+        "transferSize": 9225,
+        "encodedBodySize": 8925,
+        "decodedBodySize": 8925,
+        "duration": 3.200000000069849
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/vite/dist/client/env.mjs",
+        "transferSize": 3690,
+        "encodedBodySize": 3390,
+        "decodedBodySize": 3390,
+        "duration": 2
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/astro-uWWomyxh.js?v=c14cacec",
+        "transferSize": 54778,
+        "encodedBodySize": 54478,
+        "decodedBodySize": 54478,
+        "duration": 1.400000000023283
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/xray-BsRzWw3T.js?v=c14cacec",
+        "transferSize": 16768,
+        "encodedBodySize": 16468,
+        "decodedBodySize": 16468,
+        "duration": 2.700000000069849
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/audit-QYz2Sz3z.js?v=c14cacec",
+        "transferSize": 172272,
+        "encodedBodySize": 171972,
+        "decodedBodySize": 171972,
+        "duration": 2.400000000023283
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/settings-CO7HgVN8.js?v=c14cacec",
+        "transferSize": 17903,
+        "encodedBodySize": 17603,
+        "decodedBodySize": 17603,
+        "duration": 2.799999999930151
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/toolbar--72C0u4u.js?v=c14cacec",
+        "transferSize": 45930,
+        "encodedBodySize": 45630,
+        "decodedBodySize": 45630,
+        "duration": 3.099999999976717
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/ui-library-DeNM22e2.js?v=c14cacec",
+        "transferSize": 83182,
+        "encodedBodySize": 82882,
+        "decodedBodySize": 82882,
+        "duration": 3.699999999953434
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/icons-up915nNG.js?v=c14cacec",
+        "transferSize": 121187,
+        "encodedBodySize": 120887,
+        "decodedBodySize": 120887,
+        "duration": 3.400000000023283
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/window-BUWLDCWI.js?v=c14cacec",
+        "transferSize": 4925,
+        "encodedBodySize": 4625,
+        "decodedBodySize": 4625,
+        "duration": 3
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/highlight-DDBEcdXm.js?v=c14cacec",
+        "transferSize": 8344,
+        "encodedBodySize": 8044,
+        "decodedBodySize": 8044,
+        "duration": 3.700000000069849
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/astro_n_html-escaper.js?v=c14cacec",
+        "transferSize": 6631,
+        "encodedBodySize": 6331,
+        "decodedBodySize": 6331,
+        "duration": 3.300000000046566
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/astro_runtime_client_dev-toolbar_entrypoint__js.js?v=c14cacec",
+        "transferSize": 48589,
+        "encodedBodySize": 48289,
+        "decodedBodySize": 48289,
+        "duration": 3.599999999976717
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/astro_n_axobject-query.js?v=c14cacec",
+        "transferSize": 262668,
+        "encodedBodySize": 262368,
+        "decodedBodySize": 262368,
+        "duration": 8.400000000023283
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/astro_n_aria-query.js?v=c14cacec",
+        "transferSize": 522966,
+        "encodedBodySize": 522666,
+        "decodedBodySize": 522666,
+        "duration": 8
+      },
+      {
+        "name": "http://127.0.0.1:4321/favicon.svg",
+        "transferSize": 534,
+        "encodedBodySize": 234,
+        "decodedBodySize": 234,
+        "duration": 9.70000000006985
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/components/three/ResidenceViewer.tsx",
+        "transferSize": 107014,
+        "encodedBodySize": 106714,
+        "decodedBodySize": 106714,
+        "duration": 8.20000000006985
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/@astrojs/react/dist/client.js",
+        "transferSize": 894,
+        "encodedBodySize": 594,
+        "decodedBodySize": 594,
+        "duration": 8.300000000046566
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/@astrojs/react-renderer/dist/client.js?v=c14cacec",
+        "transferSize": 19347,
+        "encodedBodySize": 19047,
+        "decodedBodySize": 19047,
+        "duration": 2.900000000023283
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/rolldown-runtime-nwr4M8im.js?v=c14cacec",
+        "transferSize": 8389,
+        "encodedBodySize": 8089,
+        "decodedBodySize": 8089,
+        "duration": 3.800000000046566
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/react.js?v=c14cacec",
+        "transferSize": 1055,
+        "encodedBodySize": 755,
+        "decodedBodySize": 755,
+        "duration": 3.599999999976717
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-views.ts",
+        "transferSize": 2249,
+        "encodedBodySize": 1949,
+        "decodedBodySize": 1949,
+        "duration": 3.699999999953434
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-stages.ts",
+        "transferSize": 6047,
+        "encodedBodySize": 5747,
+        "decodedBodySize": 5747,
+        "duration": 4
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-architecture.ts",
+        "transferSize": 41919,
+        "encodedBodySize": 41619,
+        "decodedBodySize": 41619,
+        "duration": 6.599999999976717
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-genesis.ts",
+        "transferSize": 24356,
+        "encodedBodySize": 24056,
+        "decodedBodySize": 24056,
+        "duration": 6.799999999930151
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-materialization.ts",
+        "transferSize": 10915,
+        "encodedBodySize": 10615,
+        "decodedBodySize": 10615,
+        "duration": 6.5
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-cinematic.ts",
+        "transferSize": 19571,
+        "encodedBodySize": 19271,
+        "decodedBodySize": 19271,
+        "duration": 6.900000000023283
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-choreography.ts",
+        "transferSize": 15799,
+        "encodedBodySize": 15499,
+        "decodedBodySize": 15499,
+        "duration": 8.199999999953434
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-environment.ts",
+        "transferSize": 48150,
+        "encodedBodySize": 47850,
+        "decodedBodySize": 47850,
+        "duration": 7.400000000023283
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-art-presets.ts",
+        "transferSize": 5780,
+        "encodedBodySize": 5480,
+        "decodedBodySize": 5480,
+        "duration": 8.20000000006985
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-quality.ts",
+        "transferSize": 5526,
+        "encodedBodySize": 5226,
+        "decodedBodySize": 5226,
+        "duration": 8.600000000093132
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=c14cacec",
+        "transferSize": 36024,
+        "encodedBodySize": 35724,
+        "decodedBodySize": 35724,
+        "duration": 10.79999999993015
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/components/three/ResidenceViewer.tsx?t=1797513848447",
+        "transferSize": 107014,
+        "encodedBodySize": 106714,
+        "decodedBodySize": 106714,
+        "duration": 12
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/react-dom_client.js?v=c14cacec",
+        "transferSize": 1074,
+        "encodedBodySize": 774,
+        "decodedBodySize": 774,
+        "duration": 1.6999999999534339
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/@astrojs/react-renderer/dist/static-html.js?v=c14cacec",
+        "transferSize": 6098,
+        "encodedBodySize": 5798,
+        "decodedBodySize": 5798,
+        "duration": 2
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/react-CMum_NdB.js?v=c14cacec",
+        "transferSize": 135578,
+        "encodedBodySize": 135278,
+        "decodedBodySize": 135278,
+        "duration": 2.099999999976717
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/three.js?v=c14cacec",
+        "transferSize": 45667,
+        "encodedBodySize": 45367,
+        "decodedBodySize": 45367,
+        "duration": 2.5
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/client-C1y7lYF5.js?v=c14cacec",
+        "transferSize": 3098309,
+        "encodedBodySize": 3098009,
+        "decodedBodySize": 3098009,
+        "duration": 51.5
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c14cacec",
+        "transferSize": 6016626,
+        "encodedBodySize": 6016326,
+        "decodedBodySize": 6016326,
+        "duration": 88.5
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/scheduler-e2k6Nw0Q.js?v=c14cacec",
+        "transferSize": 34700,
+        "encodedBodySize": 34400,
+        "decodedBodySize": 34400,
+        "duration": 1.5
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/react-dom-DOTDqbqz.js?v=c14cacec",
+        "transferSize": 51227,
+        "encodedBodySize": 50927,
+        "decodedBodySize": 50927,
+        "duration": 1.8000000000465661
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/components/three/ResidenceCanvas.tsx?t=1797513848447",
+        "transferSize": 27655,
+        "encodedBodySize": 27355,
+        "decodedBodySize": 27355,
+        "duration": 2.900000000023283
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/@react-three_fiber.js?v=c14cacec",
+        "transferSize": 3428,
+        "encodedBodySize": 3128,
+        "decodedBodySize": 3128,
+        "duration": 2.3999999999068677
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/@react-three_drei.js?v=c14cacec",
+        "transferSize": 10988885,
+        "encodedBodySize": 10988585,
+        "decodedBodySize": 10988585,
+        "duration": 116.40000000002328
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/components/three/ResidenceModel.tsx?t=1797513735833",
+        "transferSize": 12888,
+        "encodedBodySize": 12588,
+        "decodedBodySize": 12588,
+        "duration": 74.59999999997672
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence.ts",
+        "transferSize": 1037,
+        "encodedBodySize": 737,
+        "decodedBodySize": 737,
+        "duration": 75.09999999997672
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-camera.ts",
+        "transferSize": 7490,
+        "encodedBodySize": 7190,
+        "decodedBodySize": 7190,
+        "duration": 75.30000000004657
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/components/three/ResidenceEnvironment.tsx",
+        "transferSize": 9296,
+        "encodedBodySize": 8996,
+        "decodedBodySize": 8996,
+        "duration": 76.10000000009313
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/components/three/ResidenceSetting.tsx",
+        "transferSize": 17899,
+        "encodedBodySize": 17599,
+        "decodedBodySize": 17599,
+        "duration": 76.60000000009313
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-presentation.ts",
+        "transferSize": 2162,
+        "encodedBodySize": 1862,
+        "decodedBodySize": 1862,
+        "duration": 77.10000000009313
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/components/three/ResidenceGenesis.tsx?t=1797513848447",
+        "transferSize": 13802,
+        "encodedBodySize": 13502,
+        "decodedBodySize": 13502,
+        "duration": 77.19999999995343
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/components/three/ResidenceCinematic.tsx",
+        "transferSize": 6759,
+        "encodedBodySize": 6459,
+        "decodedBodySize": 6459,
+        "duration": 77.5
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/components/three/ResidenceArchitecturalEnvironment.tsx",
+        "transferSize": 5342,
+        "encodedBodySize": 5042,
+        "decodedBodySize": 5042,
+        "duration": 78.30000000004657
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/components/three/ResidenceCameraChoreography.tsx",
+        "transferSize": 15550,
+        "encodedBodySize": 15250,
+        "decodedBodySize": 15250,
+        "duration": 78.80000000004657
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/components/three/ResidenceArtDirection.tsx",
+        "transferSize": 5003,
+        "encodedBodySize": 4703,
+        "decodedBodySize": 4703,
+        "duration": 79
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/react-three-fiber.esm-CTcl8Gyi.js?v=c14cacec",
+        "transferSize": 1908418,
+        "encodedBodySize": 1908118,
+        "decodedBodySize": 1908118,
+        "duration": 86
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-geometry.ts",
+        "transferSize": 26430,
+        "encodedBodySize": 26130,
+        "decodedBodySize": 26130,
+        "duration": 12.300000000046566
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-landscape.ts",
+        "transferSize": 24564,
+        "encodedBodySize": 24264,
+        "decodedBodySize": 24264,
+        "duration": 10.400000000023283
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/three_addons_loaders_HDRLoader__js.js?v=c14cacec",
+        "transferSize": 34137,
+        "encodedBodySize": 33837,
+        "decodedBodySize": 33837,
+        "duration": 10.099999999976717
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/gsap.js?v=c14cacec",
+        "transferSize": 630584,
+        "encodedBodySize": 630284,
+        "decodedBodySize": 630284,
+        "duration": 14.599999999976717
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-formation.ts?t=1797513848447",
+        "transferSize": 34354,
+        "encodedBodySize": 34054,
+        "decodedBodySize": 34054,
+        "duration": 12.600000000093132
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-art.ts",
+        "transferSize": 26367,
+        "encodedBodySize": 26067,
+        "decodedBodySize": 26067,
+        "duration": 12.5
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-primitives.ts",
+        "transferSize": 3815,
+        "encodedBodySize": 3515,
+        "decodedBodySize": 3515,
+        "duration": 1.900000000023283
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-lines.ts",
+        "transferSize": 10361,
+        "encodedBodySize": 10061,
+        "decodedBodySize": 10061,
+        "duration": 2.1000000000931323
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-materials.ts",
+        "transferSize": 13382,
+        "encodedBodySize": 13082,
+        "decodedBodySize": 13082,
+        "duration": 2.900000000023283
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-art-shaders.ts",
+        "transferSize": 22544,
+        "encodedBodySize": 22244,
+        "decodedBodySize": 22244,
+        "duration": 3.400000000023283
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-selective-lines.ts",
+        "transferSize": 8165,
+        "encodedBodySize": 7865,
+        "decodedBodySize": 7865,
+        "duration": 3.599999999976717
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/jsx-runtime-BXIddw3J.js?v=c14cacec",
+        "transferSize": 37702,
+        "encodedBodySize": 37402,
+        "decodedBodySize": 37402,
+        "duration": 2.199999999953434
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/maath.esm-CZWBLRkt.js?v=c14cacec",
+        "transferSize": 136434,
+        "encodedBodySize": 136134,
+        "decodedBodySize": 136134,
+        "duration": 2.599999999976717
+      },
+      {
+        "name": "http://127.0.0.1:4321/environments/evening_museum_courtyard_1k.hdr",
+        "transferSize": 1490125,
+        "encodedBodySize": 1489825,
+        "decodedBodySize": 1489825,
+        "duration": 4.900000000023283
+      },
+      {
+        "name": "http://127.0.0.1:4321/textures/residence/concrete-surface.webp",
+        "transferSize": 97322,
+        "encodedBodySize": 97022,
+        "decodedBodySize": 97022,
+        "duration": 2.300000000046566
+      },
+      {
+        "name": "http://127.0.0.1:4321/textures/residence/concrete-color.webp",
+        "transferSize": 47106,
+        "encodedBodySize": 46806,
+        "decodedBodySize": 46806,
+        "duration": 5.100000000093132
+      },
+      {
+        "name": "http://127.0.0.1:4321/textures/residence/wood-surface.webp",
+        "transferSize": 131588,
+        "encodedBodySize": 131288,
+        "decodedBodySize": 131288,
+        "duration": 5.399999999906868
+      },
+      {
+        "name": "http://127.0.0.1:4321/textures/residence/wood-color.webp",
+        "transferSize": 12150,
+        "encodedBodySize": 11850,
+        "decodedBodySize": 11850,
+        "duration": 5.299999999930151
+      },
+      {
+        "name": "http://127.0.0.1:4321/textures/residence/stone-surface.webp",
+        "transferSize": 52902,
+        "encodedBodySize": 52602,
+        "decodedBodySize": 52602,
+        "duration": 5.5
+      },
+      {
+        "name": "http://127.0.0.1:4321/textures/residence/stone-color.webp",
+        "transferSize": 12116,
+        "encodedBodySize": 11816,
+        "decodedBodySize": 11816,
+        "duration": 5.599999999976717
+      }
+    ]
+  },
+  "inventory": {
+    "materials": 173,
+    "depth": 121,
+    "buffers": 1273040,
+    "usage": {
+      "http://127.0.0.1:4321/textures/residence/concrete-color.webp": 54,
+      "http://127.0.0.1:4321/textures/residence/concrete-surface.webp": 108,
+      "http://127.0.0.1:4321/textures/residence/wood-color.webp": 15,
+      "http://127.0.0.1:4321/textures/residence/wood-surface.webp": 30,
+      "http://127.0.0.1:4321/textures/residence/stone-color.webp": 3,
+      "http://127.0.0.1:4321/textures/residence/stone-surface.webp": 6
+    }
+  },
+  "warm": {
+    "tasks": [
+      [
+        389.80000000004657,
+        57
+      ],
+      [
+        732.9000000000233,
+        127
+      ]
+    ],
+    "programs": 7,
+    "shaders": 14,
+    "open": 358.5999999999767,
+    "firstDraw": 809.9000000000233,
+    "ready": 869.8000000000466,
+    "device": "ANGLE (AMD, AMD Radeon RX 7600 (0x00007480) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "timer": true,
+    "network": [
+      {
+        "name": "http://127.0.0.1:4321/@vite/client",
+        "transferSize": 300,
+        "encodedBodySize": 338767,
+        "decodedBodySize": 338767,
+        "duration": 3.699999999953434
+      },
+      {
+        "name": "http://127.0.0.1:4321/@id/astro/runtime/client/dev-toolbar/entrypoint.js",
+        "transferSize": 300,
+        "encodedBodySize": 48289,
+        "decodedBodySize": 48289,
+        "duration": 3.300000000046566
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/styles/global.scss",
+        "transferSize": 300,
+        "encodedBodySize": 1221,
+        "decodedBodySize": 1221,
+        "duration": 3.599999999976717
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/components/three/residence.module.scss",
+        "transferSize": 300,
+        "encodedBodySize": 4309,
+        "decodedBodySize": 4309,
+        "duration": 4.300000000046566
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/pages/estudo-residencia.astro?astro&type=style&index=0&lang.css",
+        "transferSize": 300,
+        "encodedBodySize": 751,
+        "decodedBodySize": 751,
+        "duration": 4.800000000046566
+      },
+      {
+        "name": "http://127.0.0.1:4321/@id/astro:scripts/before-hydration.js",
+        "transferSize": 300,
+        "encodedBodySize": 685,
+        "decodedBodySize": 685,
+        "duration": 1.5
+      },
+      {
+        "name": "http://127.0.0.1:4321/@id/__x00__astro:toolbar:internal",
+        "transferSize": 300,
+        "encodedBodySize": 8925,
+        "decodedBodySize": 8925,
+        "duration": 1.1999999999534339
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/vite/dist/client/env.mjs",
+        "transferSize": 300,
+        "encodedBodySize": 3390,
+        "decodedBodySize": 3390,
+        "duration": 1.2000000000698492
+      },
+      {
+        "name": "http://127.0.0.1:4321/@react-refresh",
+        "transferSize": 300,
+        "encodedBodySize": 118969,
+        "decodedBodySize": 118969,
+        "duration": 1.2000000000698492
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/astro-uWWomyxh.js?v=c14cacec",
+        "transferSize": 0,
+        "encodedBodySize": 54478,
+        "decodedBodySize": 54478,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/audit-QYz2Sz3z.js?v=c14cacec",
+        "transferSize": 0,
+        "encodedBodySize": 171972,
+        "decodedBodySize": 171972,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/xray-BsRzWw3T.js?v=c14cacec",
+        "transferSize": 0,
+        "encodedBodySize": 16468,
+        "decodedBodySize": 16468,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/settings-CO7HgVN8.js?v=c14cacec",
+        "transferSize": 0,
+        "encodedBodySize": 17603,
+        "decodedBodySize": 17603,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/toolbar--72C0u4u.js?v=c14cacec",
+        "transferSize": 0,
+        "encodedBodySize": 45630,
+        "decodedBodySize": 45630,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/ui-library-DeNM22e2.js?v=c14cacec",
+        "transferSize": 0,
+        "encodedBodySize": 82882,
+        "decodedBodySize": 82882,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/icons-up915nNG.js?v=c14cacec",
+        "transferSize": 0,
+        "encodedBodySize": 120887,
+        "decodedBodySize": 120887,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/window-BUWLDCWI.js?v=c14cacec",
+        "transferSize": 0,
+        "encodedBodySize": 4625,
+        "decodedBodySize": 4625,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/astro_runtime_client_dev-toolbar_entrypoint__js.js?v=c14cacec",
+        "transferSize": 0,
+        "encodedBodySize": 48289,
+        "decodedBodySize": 48289,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/highlight-DDBEcdXm.js?v=c14cacec",
+        "transferSize": 0,
+        "encodedBodySize": 8044,
+        "decodedBodySize": 8044,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/astro_n_aria-query.js?v=c14cacec",
+        "transferSize": 0,
+        "encodedBodySize": 522666,
+        "decodedBodySize": 522666,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/astro_n_axobject-query.js?v=c14cacec",
+        "transferSize": 0,
+        "encodedBodySize": 262368,
+        "decodedBodySize": 262368,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/astro_n_html-escaper.js?v=c14cacec",
+        "transferSize": 0,
+        "encodedBodySize": 6331,
+        "decodedBodySize": 6331,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/rolldown-runtime-nwr4M8im.js?v=c14cacec",
+        "transferSize": 0,
+        "encodedBodySize": 8089,
+        "decodedBodySize": 8089,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/components/three/ResidenceViewer.tsx",
+        "transferSize": 300,
+        "encodedBodySize": 106714,
+        "decodedBodySize": 106714,
+        "duration": 1.7999999999301508
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/@astrojs/react/dist/client.js",
+        "transferSize": 300,
+        "encodedBodySize": 594,
+        "decodedBodySize": 594,
+        "duration": 1.900000000023283
+      },
+      {
+        "name": "http://127.0.0.1:4321/favicon.svg",
+        "transferSize": 300,
+        "encodedBodySize": 234,
+        "decodedBodySize": 234,
+        "duration": 1.599999999976717
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/@astrojs/react-renderer/dist/client.js?v=c14cacec",
+        "transferSize": 0,
+        "encodedBodySize": 19047,
+        "decodedBodySize": 19047,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/react.js?v=c14cacec",
+        "transferSize": 0,
+        "encodedBodySize": 755,
+        "decodedBodySize": 755,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-stages.ts",
+        "transferSize": 300,
+        "encodedBodySize": 5747,
+        "decodedBodySize": 5747,
+        "duration": 2.099999999976717
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-views.ts",
+        "transferSize": 300,
+        "encodedBodySize": 1949,
+        "decodedBodySize": 1949,
+        "duration": 1.900000000023283
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-architecture.ts",
+        "transferSize": 300,
+        "encodedBodySize": 41619,
+        "decodedBodySize": 41619,
+        "duration": 2.599999999976717
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-genesis.ts",
+        "transferSize": 300,
+        "encodedBodySize": 24056,
+        "decodedBodySize": 24056,
+        "duration": 2.800000000046566
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-materialization.ts",
+        "transferSize": 300,
+        "encodedBodySize": 10615,
+        "decodedBodySize": 10615,
+        "duration": 2.800000000046566
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-cinematic.ts",
+        "transferSize": 300,
+        "encodedBodySize": 19271,
+        "decodedBodySize": 19271,
+        "duration": 3.5
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-choreography.ts",
+        "transferSize": 300,
+        "encodedBodySize": 15499,
+        "decodedBodySize": 15499,
+        "duration": 4.199999999953434
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-environment.ts",
+        "transferSize": 300,
+        "encodedBodySize": 47850,
+        "decodedBodySize": 47850,
+        "duration": 3.699999999953434
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-art-presets.ts",
+        "transferSize": 300,
+        "encodedBodySize": 5480,
+        "decodedBodySize": 5480,
+        "duration": 4.5
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=c14cacec",
+        "transferSize": 0,
+        "encodedBodySize": 35724,
+        "decodedBodySize": 35724,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-quality.ts",
+        "transferSize": 300,
+        "encodedBodySize": 5226,
+        "decodedBodySize": 5226,
+        "duration": 4.699999999953434
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/components/three/ResidenceViewer.tsx?t=1797513848447",
+        "transferSize": 300,
+        "encodedBodySize": 106714,
+        "decodedBodySize": 106714,
+        "duration": 4.900000000023283
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/react-dom_client.js?v=c14cacec",
+        "transferSize": 0,
+        "encodedBodySize": 774,
+        "decodedBodySize": 774,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/@astrojs/react-renderer/dist/static-html.js?v=c14cacec",
+        "transferSize": 0,
+        "encodedBodySize": 5798,
+        "decodedBodySize": 5798,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/react-CMum_NdB.js?v=c14cacec",
+        "transferSize": 0,
+        "encodedBodySize": 135278,
+        "decodedBodySize": 135278,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/client-C1y7lYF5.js?v=c14cacec",
+        "transferSize": 0,
+        "encodedBodySize": 3098009,
+        "decodedBodySize": 3098009,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/scheduler-e2k6Nw0Q.js?v=c14cacec",
+        "transferSize": 0,
+        "encodedBodySize": 34400,
+        "decodedBodySize": 34400,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/react-dom-DOTDqbqz.js?v=c14cacec",
+        "transferSize": 0,
+        "encodedBodySize": 50927,
+        "decodedBodySize": 50927,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/three.js?v=c14cacec",
+        "transferSize": 0,
+        "encodedBodySize": 45367,
+        "decodedBodySize": 45367,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/three.module-BDxAdPkr.js?v=c14cacec",
+        "transferSize": 0,
+        "encodedBodySize": 6016326,
+        "decodedBodySize": 6016326,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/components/three/ResidenceCanvas.tsx?t=1797513848447",
+        "transferSize": 300,
+        "encodedBodySize": 27355,
+        "decodedBodySize": 27355,
+        "duration": 1.7999999999301508
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/@react-three_fiber.js?v=c14cacec",
+        "transferSize": 0,
+        "encodedBodySize": 3128,
+        "decodedBodySize": 3128,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/@react-three_drei.js?v=c14cacec",
+        "transferSize": 0,
+        "encodedBodySize": 10988585,
+        "decodedBodySize": 10988585,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/components/three/ResidenceModel.tsx?t=1797513735833",
+        "transferSize": 300,
+        "encodedBodySize": 12588,
+        "decodedBodySize": 12588,
+        "duration": 2.5
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence.ts",
+        "transferSize": 300,
+        "encodedBodySize": 737,
+        "decodedBodySize": 737,
+        "duration": 2.400000000023283
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-camera.ts",
+        "transferSize": 300,
+        "encodedBodySize": 7190,
+        "decodedBodySize": 7190,
+        "duration": 2.5
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/components/three/ResidenceEnvironment.tsx",
+        "transferSize": 300,
+        "encodedBodySize": 8996,
+        "decodedBodySize": 8996,
+        "duration": 2.8999999999068677
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-presentation.ts",
+        "transferSize": 300,
+        "encodedBodySize": 1862,
+        "decodedBodySize": 1862,
+        "duration": 3.599999999976717
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/components/three/ResidenceSetting.tsx",
+        "transferSize": 300,
+        "encodedBodySize": 17599,
+        "decodedBodySize": 17599,
+        "duration": 3
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/components/three/ResidenceGenesis.tsx?t=1797513848447",
+        "transferSize": 300,
+        "encodedBodySize": 13502,
+        "decodedBodySize": 13502,
+        "duration": 3.799999999930151
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/components/three/ResidenceCinematic.tsx",
+        "transferSize": 300,
+        "encodedBodySize": 6459,
+        "decodedBodySize": 6459,
+        "duration": 3.800000000046566
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/components/three/ResidenceArchitecturalEnvironment.tsx",
+        "transferSize": 300,
+        "encodedBodySize": 5042,
+        "decodedBodySize": 5042,
+        "duration": 4.300000000046566
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/components/three/ResidenceArtDirection.tsx",
+        "transferSize": 300,
+        "encodedBodySize": 4703,
+        "decodedBodySize": 4703,
+        "duration": 4.800000000046566
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/components/three/ResidenceCameraChoreography.tsx",
+        "transferSize": 300,
+        "encodedBodySize": 15250,
+        "decodedBodySize": 15250,
+        "duration": 4.5
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/react-three-fiber.esm-CTcl8Gyi.js?v=c14cacec",
+        "transferSize": 0,
+        "encodedBodySize": 1908118,
+        "decodedBodySize": 1908118,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/maath.esm-CZWBLRkt.js?v=c14cacec",
+        "transferSize": 0,
+        "encodedBodySize": 136134,
+        "decodedBodySize": 136134,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/jsx-runtime-BXIddw3J.js?v=c14cacec",
+        "transferSize": 0,
+        "encodedBodySize": 37402,
+        "decodedBodySize": 37402,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-geometry.ts",
+        "transferSize": 300,
+        "encodedBodySize": 26130,
+        "decodedBodySize": 26130,
+        "duration": 1
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-landscape.ts",
+        "transferSize": 300,
+        "encodedBodySize": 24264,
+        "decodedBodySize": 24264,
+        "duration": 1.1999999999534339
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/three_addons_loaders_HDRLoader__js.js?v=c14cacec",
+        "transferSize": 0,
+        "encodedBodySize": 33837,
+        "decodedBodySize": 33837,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:4321/node_modules/.vite/deps/gsap.js?v=c14cacec",
+        "transferSize": 0,
+        "encodedBodySize": 630284,
+        "decodedBodySize": 630284,
+        "duration": 0
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-formation.ts?t=1797513848447",
+        "transferSize": 300,
+        "encodedBodySize": 34054,
+        "decodedBodySize": 34054,
+        "duration": 1
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-art.ts",
+        "transferSize": 300,
+        "encodedBodySize": 26067,
+        "decodedBodySize": 26067,
+        "duration": 0.9000000000232831
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-primitives.ts",
+        "transferSize": 300,
+        "encodedBodySize": 3515,
+        "decodedBodySize": 3515,
+        "duration": 1.400000000023283
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-lines.ts",
+        "transferSize": 300,
+        "encodedBodySize": 10061,
+        "decodedBodySize": 10061,
+        "duration": 1.5
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-materials.ts",
+        "transferSize": 300,
+        "encodedBodySize": 13082,
+        "decodedBodySize": 13082,
+        "duration": 1.599999999976717
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-art-shaders.ts",
+        "transferSize": 300,
+        "encodedBodySize": 22244,
+        "decodedBodySize": 22244,
+        "duration": 0.9000000000232831
+      },
+      {
+        "name": "http://127.0.0.1:4321/src/lib/three/residence-selective-lines.ts",
+        "transferSize": 300,
+        "encodedBodySize": 7865,
+        "decodedBodySize": 7865,
+        "duration": 1.099999999976717
+      },
+      {
+        "name": "http://127.0.0.1:4321/environments/evening_museum_courtyard_1k.hdr",
+        "transferSize": 300,
+        "encodedBodySize": 1489825,
+        "decodedBodySize": 1489825,
+        "duration": 2
+      },
+      {
+        "name": "http://127.0.0.1:4321/textures/residence/concrete-surface.webp",
+        "transferSize": 300,
+        "encodedBodySize": 97022,
+        "decodedBodySize": 97022,
+        "duration": 1.6000000000931323
+      },
+      {
+        "name": "http://127.0.0.1:4321/textures/residence/concrete-color.webp",
+        "transferSize": 300,
+        "encodedBodySize": 46806,
+        "decodedBodySize": 46806,
+        "duration": 1.8000000000465661
+      },
+      {
+        "name": "http://127.0.0.1:4321/textures/residence/wood-surface.webp",
+        "transferSize": 300,
+        "encodedBodySize": 131288,
+        "decodedBodySize": 131288,
+        "duration": 2.199999999953434
+      },
+      {
+        "name": "http://127.0.0.1:4321/textures/residence/wood-color.webp",
+        "transferSize": 300,
+        "encodedBodySize": 11850,
+        "decodedBodySize": 11850,
+        "duration": 2.799999999930151
+      },
+      {
+        "name": "http://127.0.0.1:4321/textures/residence/stone-surface.webp",
+        "transferSize": 300,
+        "encodedBodySize": 52602,
+        "decodedBodySize": 52602,
+        "duration": 3.199999999953434
+      },
+      {
+        "name": "http://127.0.0.1:4321/textures/residence/stone-color.webp",
+        "transferSize": 300,
+        "encodedBodySize": 11816,
+        "decodedBodySize": 11816,
+        "duration": 3.5
+      }
+    ]
+  },
+  "reduced": {
+    "time": 0,
+    "image": false,
+    "canvas": true
+  }
+}

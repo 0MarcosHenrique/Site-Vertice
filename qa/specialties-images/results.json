@@ -1,0 +1,65 @@
+{
+  "results": [
+    {
+      "width": 1440,
+      "item": 1,
+      "src": "/images/specialties/vertice-especialidade-arquitetura.webp",
+      "size": [
+        480,
+        320
+      ],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "item": 2,
+      "src": "/images/specialties/vertice-especialidade-construcao.webp",
+      "size": [
+        480,
+        320
+      ],
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "item": 3,
+      "src": "/images/specialties/vertice-especialidade-interiores.webp",
+      "size": [
+        480,
+        320
+      ],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "item": 1,
+      "src": "/images/specialties/vertice-especialidade-arquitetura.webp",
+      "size": [
+        280,
+        186.65625
+      ],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "item": 2,
+      "src": "/images/specialties/vertice-especialidade-construcao.webp",
+      "size": [
+        280,
+        186.65625
+      ],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "item": 3,
+      "src": "/images/specialties/vertice-especialidade-interiores.webp",
+      "size": [
+        280,
+        186.65625
+      ],
+      "pass": true
+    }
+  ],
+  "errors": []
+}

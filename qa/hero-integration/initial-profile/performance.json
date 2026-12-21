@@ -1,0 +1,80 @@
+{
+  "browser": "159.0.8154.108",
+  "production": {
+    "gpu": "ANGLE (AMD, AMD Radeon RX 7600 (0x00007480) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "errors": [],
+    "ready": 4045,
+    "wait": 3562.7000000001863,
+    "start": 4047.1999999999534,
+    "end": 17048.699999999953,
+    "frames": 1301,
+    "p50": 10,
+    "p95": 10.100000000000364,
+    "meanCalls": 235.30361260568793,
+    "maxCalls": 433,
+    "lastCalls": 293,
+    "peakHeap": 42110625,
+    "idleFrames": 0,
+    "programs": [
+      54,
+      54
+    ],
+    "transfer": 2088235,
+    "encoded": 2081635,
+    "decoded": 3237753,
+    "lcp": 476,
+    "cls": 0,
+    "gzip": 2302329,
+    "br": 2243034
+  },
+  "development": {
+    "gpu": "ANGLE (AMD, AMD Radeon RX 7600 (0x00007480) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "errors": [],
+    "ready": 975.1999999999534,
+    "wait": 914.4000000001397,
+    "start": 977.8999999999069,
+    "end": 13978.199999999953,
+    "frames": 1299,
+    "p50": 10,
+    "p95": 10.100000000000364,
+    "meanCalls": 235.46343341031562,
+    "maxCalls": 432,
+    "lastCalls": 293,
+    "peakHeap": 60971568,
+    "idleFrames": 0,
+    "programs": [
+      54,
+      54
+    ],
+    "transfer": 13719898,
+    "encoded": 15723275,
+    "decoded": 15723275,
+    "lcp": 60,
+    "cls": 0
+  },
+  "lab": {
+    "gpu": "ANGLE (AMD, AMD Radeon RX 7600 (0x00007480) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "errors": [],
+    "ready": 1805.4000000001397,
+    "wait": 1110.6000000000931,
+    "start": 2382,
+    "end": 15402.200000000186,
+    "frames": 1276,
+    "p50": 10,
+    "p95": 10.100000000000364,
+    "meanCalls": 231.8871473354232,
+    "maxCalls": 433,
+    "lastCalls": 293,
+    "peakHeap": 85104971,
+    "idleFrames": 0,
+    "programs": [
+      57,
+      57
+    ],
+    "transfer": 27630931,
+    "encoded": 27604231,
+    "decoded": 27604231,
+    "lcp": 392,
+    "cls": 0.9226720824283886
+  }
+}

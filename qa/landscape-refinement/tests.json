@@ -1,0 +1,58 @@
+﻿[
+    {
+        "name":  "check-art",
+        "code":  0
+    },
+    {
+        "name":  "check-camera",
+        "code":  0
+    },
+    {
+        "name":  "check-cinematic",
+        "code":  0
+    },
+    {
+        "name":  "check-construction",
+        "code":  0
+    },
+    {
+        "name":  "check-environment",
+        "code":  0
+    },
+    {
+        "name":  "check-formation",
+        "code":  0
+    },
+    {
+        "name":  "check-genesis",
+        "code":  0
+    },
+    {
+        "name":  "check-hero",
+        "code":  0
+    },
+    {
+        "name":  "check-landscape",
+        "code":  0
+    },
+    {
+        "name":  "check-materialization",
+        "code":  0
+    },
+    {
+        "name":  "check-materials",
+        "code":  0
+    },
+    {
+        "name":  "check-performance-quality",
+        "code":  0
+    },
+    {
+        "name":  "check-performance",
+        "code":  0
+    },
+    {
+        "name":  "check-residence",
+        "code":  0
+    }
+]

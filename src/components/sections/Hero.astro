@@ -1,0 +1,25 @@
+---
+import { site } from '@/data/site';
+---
+<section class="hero" id="inicio" tabindex="-1" aria-labelledby="hero-title" data-state="poster">
+  <h1 id="hero-title" class="sr-only">VÉRTICE — {site.hero.label}. {site.hero.firstLine} {site.hero.secondLine}</h1>
+  <picture>
+    <source media="(max-aspect-ratio: 18/25)" srcset="/images/hero/genesis-portrait.webp" />
+    <source media="(max-aspect-ratio: 21/20)" srcset="/images/hero/genesis-tablet.webp" />
+    <source media="(max-aspect-ratio: 7/5)" srcset="/images/hero/genesis-square.webp" />
+    <source media="(min-aspect-ratio: 21/10)" srcset="/images/hero/genesis-wide.webp" />
+    <img src="/images/hero/genesis-1920.webp" srcset="/images/hero/genesis-1280.webp 1280w, /images/hero/genesis-1920.webp 1920w"
+      sizes="100vw" width="1920" height="1080" fetchpriority="high"
+      alt="Residência Vértice em três quartos, com lajes em balanço, fachada de vidro e ripados de madeira iluminados ao entardecer." />
+  </picture>
+  <div class="hero-scene" aria-hidden="true"></div>
+  <button type="button" class="skip-intro" hidden>Pular animação <span aria-hidden="true">→</span></button>
+</section>
+<script>
+  import { startHero } from '@/lib/hero';
+  const hero = document.querySelector<HTMLElement>('#inicio');
+  if (hero && 'IntersectionObserver' in window) {
+    const dispose = startHero(hero);
+    if (import.meta.hot) import.meta.hot.dispose(dispose);
+  }
+</script>
