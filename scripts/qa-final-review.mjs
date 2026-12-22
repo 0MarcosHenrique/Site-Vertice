@@ -83,6 +83,7 @@ try {
       assert.ok(await page.locator('.menu-toggle').evaluate(element => element === document.activeElement));
     }
     report.layouts.push({ width, height, returnHome: true, overflow: false, navigation: true });
+    console.log('Layout validado', width, height);
     await page.close();
   }
 
@@ -130,6 +131,7 @@ try {
     assert.deepEqual(await property(selector), restored);
     await seek(1.15);
     report.motion.push({ id, reverse: true, stop: true, exit: true, reload: true });
+    console.log('Animação validada', id);
   }
   await moving.locator('#contato .contact-cta').focus();
   await moving.keyboard.press('Enter');

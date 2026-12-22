@@ -81,5 +81,8 @@
     }
   ],
   "errors": [],
-  "failedRequests": []
+  "failedRequests": [],
+  "smoothReturn": true,
+  "mobileMotion": true,
+  "noScript": true
 }
