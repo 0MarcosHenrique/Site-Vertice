@@ -14,6 +14,7 @@ class StudyBoundary extends Component<{ children: ReactNode; failure: (reason: s
 }
 
 function PublicStudy() {
+  const [interactive, setInteractive] = useState(false);
   const [state, setState] = useState<'idle' | 'loading' | 'ready' | 'error'>('idle');
   const [message, setMessage] = useState('');
   const [generation, setGeneration] = useState(0);
@@ -22,6 +23,7 @@ function PublicStudy() {
   const {visible} = useResidenceVisibility(stage, true);
   const ready = useCallback(() => setState(current => current === 'loading' ? 'ready' : current), []);
   const failure = useCallback((reason: string) => {setMessage(reason); setState('error');}, []);
+  useEffect(() => setInteractive(true), []);
   useEffect(() => {
     if (state !== 'loading') return;
     const timer = window.setTimeout(() => failure('O carregamento demorou mais que o esperado. Tente novamente.'), 25000);
@@ -53,7 +55,7 @@ function PublicStudy() {
     </div>
     {(state === 'idle' || state === 'error') && <div className={styles.opening}>
       <p>{state === 'error' ? message : 'Explore a residência em três dimensões.'}</p>
-      <button className={styles.goldButton} onClick={open}>{state === 'error' ? 'Tentar novamente' : 'Abrir experiência 3D'}</button>
+      <button className={styles.goldButton} disabled={!interactive} onClick={open}>{state === 'error' ? 'Tentar novamente' : 'Abrir experiência 3D'}</button>
     </div>}
     <p className={styles.status} role="status" aria-live="polite">{state === 'loading' ? 'Preparando a residência…' : state === 'error' ? 'Prévia disponível. Você também pode voltar ao site.' : ''}</p>
     <div className={styles.bottom}>

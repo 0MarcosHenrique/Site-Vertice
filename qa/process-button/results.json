@@ -1,0 +1,16 @@
+[
+  {
+    "width": 1440,
+    "stableSize": true,
+    "keyboard": true,
+    "reduced": true,
+    "destination": true
+  },
+  {
+    "width": 390,
+    "stableSize": true,
+    "keyboard": true,
+    "reduced": true,
+    "destination": true
+  }
+]
