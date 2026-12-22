@@ -28,7 +28,7 @@ try {
   });
   page.on('pageerror', error => report.errors.push(error.message));
   page.on('console', message => { if (message.type() === 'error') report.errors.push(message.text()); });
-  await page.goto('http://127.0.0.1:4321/estudo-residencia/');
+  await page.goto('http://127.0.0.1:4321/estudo-residencia/?tecnico=1');
   await page.waitForSelector('astro-island:not([ssr])');
   await page.getByRole('button', { name: 'Abrir cena 3D' }).click();
   const canvas = page.locator('canvas');
@@ -114,7 +114,7 @@ try {
   assert.deepEqual(report.errors, []);
   await page.close();
   const production = await browser.newPage();
-  await production.goto('http://127.0.0.1:4322/estudo-residencia/');
+  await production.goto('http://127.0.0.1:4322/estudo-residencia/?tecnico=1');
   await production.waitForSelector('astro-island:not([ssr])');
   assert.equal(await production.getByRole('button', { name: 'Architectural Genesis — Linhas' }).count(), 0);
   report.checks.push('Genesis controls excluded from production');
@@ -125,7 +125,7 @@ try {
     const videoContext = await browser.newContext({ viewport: { width: 1500, height: 1000 }, recordVideo: { dir: 'qa/genesis', size: { width: 1500, height: 1000 } } });
     const videoPage = await videoContext.newPage();
     videoPage.on('pageerror', error => report.errors.push(error.message));
-    await videoPage.goto('http://127.0.0.1:4321/estudo-residencia/');
+    await videoPage.goto('http://127.0.0.1:4321/estudo-residencia/?tecnico=1');
     await videoPage.waitForSelector('astro-island:not([ssr])');
     await videoPage.getByRole('button', { name: 'Abrir cena 3D' }).click();
     await videoPage.locator('canvas').waitFor();

@@ -12,7 +12,7 @@ try {
  await page.addInitScript(()=>{window.metrics={draws:0,buffers:0,programs:0,frames:{}};let frame=0;const raf=window.requestAnimationFrame;window.requestAnimationFrame=callback=>raf.call(window,time=>{frame=time;callback(time);});const proto=WebGL2RenderingContext.prototype;
   for(const [method,key] of [['drawArrays','draws'],['drawElements','draws'],['drawArraysInstanced','draws'],['drawElementsInstanced','draws'],['bufferSubData','buffers'],['createProgram','programs']]){const original=proto[method];proto[method]=function(...args){window.metrics[key]++;if(key==='draws')window.metrics.frames[frame]=(window.metrics.frames[frame]||0)+1;return original.apply(this,args);};}
  });
- await page.goto(process.env.STUDY_URL||'http://127.0.0.1:4321/estudo-residencia/');await page.addStyleTag({content:'astro-dev-toolbar {display:none!important}'});
+ await page.goto(process.env.STUDY_URL||'http://127.0.0.1:4321/estudo-residencia/?tecnico=1');await page.addStyleTag({content:'astro-dev-toolbar {display:none!important}'});
  await page.waitForSelector('astro-island:not([ssr])');await page.getByRole('button',{name:'Abrir cena 3D',exact:true}).click();
  const canvas=page.locator('canvas');await canvas.waitFor();await page.waitForTimeout(600);
  const click=async name=>page.getByRole('button',{name,exact:true}).click();

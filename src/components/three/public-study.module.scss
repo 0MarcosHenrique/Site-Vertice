@@ -15,7 +15,8 @@
 .bottom small { font-size: .7rem; color: #bcb7aa; }
 .controls { display: flex; gap: .6rem; }
 .hint { flex-basis: 100%; color: #bcb7aa; font-size: .72rem; }
-.technical { padding: 2rem; }
+.technical { padding: 2rem; background: #f1f1ed; color: #222; }
+.technical > a { color: #5e4727; text-decoration: underline; }
 @media (max-width: 700px) {
   .stage { height: calc(100svh - 21rem); min-height: 16rem; }
   .bottom { align-items: start; }

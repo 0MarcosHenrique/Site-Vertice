@@ -19,7 +19,7 @@ try {
   page.on('pageerror', error => report.errors.push(error.message));
   page.on('console', msg => { if (msg.type() === 'error') report.errors.push(msg.text()); });
   page.on('response', response => { if (response.status() >= 400) report.failedResponses.push(`${response.status()} ${response.url()}`); });
-  await page.goto(`${base}/estudo-residencia/`);
+  await page.goto(`${base}/estudo-residencia/?tecnico=1`);
   await page.waitForSelector('astro-island:not([ssr])');
   assert.equal(await page.locator('canvas').count(), 0);
   assert.equal(await page.evaluate(() => performance.getEntriesByType('resource').some(entry => entry.name.includes('ResidenceCanvas'))), false);
@@ -87,7 +87,7 @@ try {
 const disabled = await chromium.launch({ channel: 'chrome', headless: true, args: ['--disable-webgl'] });
 try {
   const page = await disabled.newPage({ viewport: { width: 390, height: 844 } });
-  await page.goto(`${base}/estudo-residencia/`); await page.waitForSelector('astro-island:not([ssr])');
+  await page.goto(`${base}/estudo-residencia/?tecnico=1`); await page.waitForSelector('astro-island:not([ssr])');
   await page.getByRole('button', { name: 'Abrir cena 3D' }).click();
   await page.getByText('WebGL indisponível neste dispositivo.').waitFor();
   assert.equal(await page.locator('canvas').count(), 0);

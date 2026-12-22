@@ -9,7 +9,7 @@ try{
  const page=await browser.newPage({viewport:{width:1440,height:1000}});
  page.on('pageerror',e=>report.errors.push(e.message));page.on('console',m=>{if(m.type()==='error')report.errors.push(m.text());});
  await page.addInitScript(()=>{window.metrics={draws:0,buffers:0,programs:0};const proto=WebGL2RenderingContext.prototype;for(const [method,key] of [['drawArrays','draws'],['drawElements','draws'],['drawArraysInstanced','draws'],['drawElementsInstanced','draws'],['bufferSubData','buffers'],['createProgram','programs']]){const original=proto[method];proto[method]=function(...args){window.metrics[key]++;return original.apply(this,args);};}});
- await page.goto('http://127.0.0.1:4321/estudo-residencia/');await page.addStyleTag({content:'astro-dev-toolbar {display:none!important}'});await page.waitForSelector('astro-island:not([ssr])');
+ await page.goto('http://127.0.0.1:4321/estudo-residencia/?tecnico=1');await page.addStyleTag({content:'astro-dev-toolbar {display:none!important}'});await page.waitForSelector('astro-island:not([ssr])');
  const click=async name=>page.getByRole('button',{name,exact:true}).click();
  await click('Abrir cena 3D');const canvas=page.locator('canvas');await canvas.waitFor();
  const slider=page.getByRole('slider',{name:'Progresso Genesis'});

@@ -49,7 +49,7 @@ try {
   const page = await noGL.newPage();
   await page.goto(base);
   assert.equal(await page.locator('.hero-photo').isVisible(), true);
-  await page.goto(`${base}/estudo-residencia/`);
+  await page.goto(`${base}/estudo-residencia/?tecnico=1`);
   await page.waitForSelector('astro-island:not([ssr])');
   await page.getByRole('button', { name: 'Abrir cena 3D' }).click();
   await page.getByText('WebGL indisponível neste dispositivo.').waitFor();

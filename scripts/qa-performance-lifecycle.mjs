@@ -40,7 +40,7 @@ const ready=async()=>{
 };
 const mode='Architectural Genesis — Performance Engineering';
 async function visit(){
- await page.goto(process.env.STUDY_URL||'http://127.0.0.1:4321/estudo-residencia/');
+ await page.goto(process.env.STUDY_URL||'http://127.0.0.1:4321/estudo-residencia/?tecnico=1');
  await page.waitForSelector('astro-island:not([ssr])',{state:'attached'});
  await page.addStyleTag({content:'astro-dev-toolbar{display:none!important}'});
  await click(mode);

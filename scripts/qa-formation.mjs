@@ -9,7 +9,7 @@ try{
  const page=await browser.newPage({viewport:{width:1500,height:1000}});
  await page.addInitScript(()=>{window.metrics={draws:0,buffers:0,programs:0};const p=WebGL2RenderingContext.prototype;for(const [method,key] of [['drawArrays','draws'],['drawElements','draws'],['drawArraysInstanced','draws'],['drawElementsInstanced','draws'],['bufferSubData','buffers'],['createProgram','programs']]){const old=p[method];p[method]=function(...args){window.metrics[key]++;return old.apply(this,args);};}});
  page.on('pageerror',e=>report.errors.push(e.message));page.on('console',m=>{if(m.type()==='error')report.errors.push(m.text());});
- await page.goto('http://127.0.0.1:4321/estudo-residencia/');await page.waitForSelector('astro-island:not([ssr])');
+ await page.goto('http://127.0.0.1:4321/estudo-residencia/?tecnico=1');await page.waitForSelector('astro-island:not([ssr])');
  await page.getByRole('button',{name:'Abrir cena 3D'}).click();await page.locator('canvas').waitFor();
  await page.getByRole('button',{name:'Architectural Genesis — Construção'}).click();
  const slider=page.getByRole('slider',{name:'Progresso Genesis'}),canvas=page.locator('canvas');

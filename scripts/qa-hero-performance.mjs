@@ -104,5 +104,5 @@ async function run(id,url){
 try {
   await run('production','http://127.0.0.1:4322/');
   await run('development','http://127.0.0.1:4321/');
-  await run('lab','http://127.0.0.1:4321/estudo-residencia/');
+  await run('lab','http://127.0.0.1:4321/estudo-residencia/?tecnico=1');
 } finally {await browser.close()}

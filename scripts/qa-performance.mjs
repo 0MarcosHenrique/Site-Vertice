@@ -19,7 +19,7 @@ const action=name=>button(name).evaluate(el=>el.click());
 const select=(name,id)=>page.getByRole('combobox',{name,exact:true}).selectOption(id);
 const slider=page.getByRole('slider',{name:'Progresso Genesis'});
 const wait=ms=>page.waitForTimeout(ms);
-const url=process.env.STUDY_URL||'http://127.0.0.1:4321/estudo-residencia/';
+const url=process.env.STUDY_URL||'http://127.0.0.1:4321/estudo-residencia/?tecnico=1';
 await page.addInitScript(()=>{
  const stats=window.loadStats={tasks:[],programs:0,shaders:0};
  if(PerformanceObserver.supportedEntryTypes.includes('longtask'))new PerformanceObserver(list=>stats.tasks.push(...list.getEntries().map(t=>[t.startTime,t.duration]))).observe({type:'longtask'});

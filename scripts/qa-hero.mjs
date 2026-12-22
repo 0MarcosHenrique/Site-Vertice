@@ -148,7 +148,7 @@ try {
     await skip.click();await state('complete');await page.waitForTimeout(600);await shot('left');
   });
   await check('lab modes',async({page})=>{
-    await page.goto(dev+'estudo-residencia/');
+    await page.goto(dev+'estudo-residencia/?tecnico=1');
     await page.waitForSelector('astro-island:not([ssr])',{state:'attached'});
     const button=name=>page.getByRole('button',{name,exact:true});
     await button('Abrir cena 3D').click();
