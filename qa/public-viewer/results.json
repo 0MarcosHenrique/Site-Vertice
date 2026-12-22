@@ -1,0 +1,27 @@
+{
+  "results": [
+    {
+      "width": 1440,
+      "height": 900,
+      "buttons": 3,
+      "idleDraws": 0,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "buttons": 3,
+      "idleDraws": 0,
+      "pass": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "buttons": 3,
+      "idleDraws": 0,
+      "pass": true
+    }
+  ],
+  "webglFallback": true,
+  "technicalDevOnly": true
+}

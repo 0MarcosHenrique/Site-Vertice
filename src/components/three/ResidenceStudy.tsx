@@ -20,7 +20,7 @@ function PublicStudy() {
   const [command, setCommand] = useState<ViewCommand>({action: 'reset', revision: 0});
   const stage = useRef<HTMLDivElement>(null);
   const {visible} = useResidenceVisibility(stage, true);
-  const ready = useCallback(() => setState('ready'), []);
+  const ready = useCallback(() => setState(current => current === 'loading' ? 'ready' : current), []);
   const failure = useCallback((reason: string) => {setMessage(reason); setState('error');}, []);
   useEffect(() => {
     if (state !== 'loading') return;
