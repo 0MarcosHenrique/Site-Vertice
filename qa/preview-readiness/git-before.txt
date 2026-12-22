@@ -1,0 +1,18 @@
+ M qa/hero-integration/development-frames.json
+ M qa/hero-integration/lab-frames.json
+ M qa/hero-integration/payload.json
+ M qa/hero-integration/performance.json
+ M qa/hero-integration/production-frames.json
+ M scripts/qa-hero-performance.mjs
+ M src/components/three/PublicResidenceCanvas.tsx
+ M src/components/three/ResidenceStudy.tsx
+ M src/lib/hero-config.ts
+?? docs/HERO_SPEED.md
+?? docs/PUBLIC_VIEWER_REFINEMENT.md
+?? qa/hero-speed/
+?? qa/preview-readiness/
+?? qa/public-presentation/
+?? scripts/qa-hero-speed.mjs
+?? scripts/qa-public-presentation.mjs
+?? src/components/three/PublicResidencePresentation.tsx
+?? src/lib/three/public-residence-presentation.ts

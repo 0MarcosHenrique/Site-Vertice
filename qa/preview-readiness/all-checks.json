@@ -1,0 +1,62 @@
+[
+  {
+    "test": "check-art",
+    "exit": 0
+  },
+  {
+    "test": "check-camera",
+    "exit": 0
+  },
+  {
+    "test": "check-cinematic",
+    "exit": 0
+  },
+  {
+    "test": "check-construction",
+    "exit": 0
+  },
+  {
+    "test": "check-environment",
+    "exit": 0
+  },
+  {
+    "test": "check-formation",
+    "exit": 0
+  },
+  {
+    "test": "check-genesis",
+    "exit": 0
+  },
+  {
+    "test": "check-hero",
+    "exit": 0
+  },
+  {
+    "test": "check-landscape",
+    "exit": 0
+  },
+  {
+    "test": "check-materialization",
+    "exit": 0
+  },
+  {
+    "test": "check-materials",
+    "exit": 0
+  },
+  {
+    "test": "check-performance-quality",
+    "exit": 0
+  },
+  {
+    "test": "check-performance",
+    "exit": 0
+  },
+  {
+    "test": "check-preview-contracts",
+    "exit": 0
+  },
+  {
+    "test": "check-residence",
+    "exit": 0
+  }
+]

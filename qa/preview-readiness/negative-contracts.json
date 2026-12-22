@@ -1,0 +1,14 @@
+{
+  "passed": [
+    "missing anchor",
+    "duplicate ID",
+    "unlabelled conceptual images",
+    "invented contact",
+    "missing final return",
+    "wrong image",
+    "missing cleanup",
+    "missing reduced motion",
+    "changed logo",
+    "corrupt archive"
+  ]
+}

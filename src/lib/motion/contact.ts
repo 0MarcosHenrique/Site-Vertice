@@ -25,7 +25,8 @@ export function initializeContact(signal: AbortSignal) {
         {clipPath: 'inset(0% 0% 0% 0%)', duration: .85}, .1)
       .fromTo(section.querySelector('h2'), {y: 12}, {y: 0, duration: .6}, .05);
   }, section);
-  const refresh = () => { if (!signal.aborted) ScrollTrigger.refresh(); };
+  // A late image load must not restore the old position during anchor scrolling.
+  const refresh = () => { if (!signal.aborted) ScrollTrigger.refresh(true); };
   document.fonts.ready.then(refresh);
   section.querySelectorAll('img').forEach(image => {
     if (!image.complete) image.addEventListener('load', refresh, {once: true, signal});

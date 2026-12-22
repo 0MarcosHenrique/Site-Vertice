@@ -17,7 +17,7 @@
   "samples": 16506,
   "maxNdc": 0.8870400067560428,
   "maxStepPer100ms": 0.40945322398402456,
-  "meanSampleMs": 0.00010035899999999856,
+  "meanSampleMs": 0.00009481800000000022,
   "endpoints": [
     {
       "preset": "monumental",

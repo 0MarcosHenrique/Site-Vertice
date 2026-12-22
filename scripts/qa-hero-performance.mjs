@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import {createRequire} from 'node:module';
 import {readFile,writeFile} from 'node:fs/promises';
 import {gzipSync,brotliCompressSync} from 'node:zlib';
+import {heroConfig} from '../src/lib/hero-config.ts';
 const {chromium}=createRequire(import.meta.url)(process.env.PLAYWRIGHT_MODULE||'playwright');
 const browser=await chromium.launch({channel:'chrome',args:['--enable-precise-memory-info']});
 const dir='qa/hero-integration/';
@@ -99,7 +100,8 @@ async function run(id,url){
   await writeFile(dir+'performance.json',JSON.stringify(report,null,2));
   assert.deepEqual(errors,[]);
   assert.equal(data.idleFrames,0);
-  assert.ok(frames.length>10&&end-start>12000);
+  const expectedMs=(lab?13:heroConfig.duration)*1000;
+  assert.ok(frames.length>10&&Math.abs(end-start-expectedMs)<1000);
 }
 try {
   await run('production','http://127.0.0.1:4322/');

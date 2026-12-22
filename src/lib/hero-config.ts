@@ -25,7 +25,7 @@ export const heroConfig: {
   },
   portraitLens: 2.25,
   portraitLift: 10,
-  duration: 13,
+  duration: 13 / 1.5, // Hero a 1,5×; o relógio lógico e o visualizador mantêm seus 13 s.
   quality: 'auto',
 };
 

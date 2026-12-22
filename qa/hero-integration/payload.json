@@ -1,51 +1,51 @@
 [
   {
     "path": "/",
-    "transfer": 3976,
-    "encoded": 3676,
-    "decoded": 13795,
-    "gzip": 3676,
-    "br": 3067
+    "transfer": 4392,
+    "encoded": 4092,
+    "decoded": 14761,
+    "gzip": 4092,
+    "br": 3445
   },
   {
-    "path": "/_astro/index.CAVFlB5V.css",
-    "transfer": 3504,
-    "encoded": 3204,
-    "decoded": 10925,
-    "gzip": 3204,
-    "br": 2738
+    "path": "/_astro/index.CbTxq7CA.css",
+    "transfer": 5086,
+    "encoded": 4786,
+    "decoded": 19799,
+    "gzip": 4786,
+    "br": 4202
   },
   {
     "path": "/images/hero/genesis-1920.webp",
-    "transfer": 87036,
-    "encoded": 86736,
-    "decoded": 86736,
-    "gzip": 86736,
-    "br": 86736
+    "transfer": 94534,
+    "encoded": 94234,
+    "decoded": 94234,
+    "gzip": 94234,
+    "br": 94234
   },
   {
-    "path": "/_astro/Hero.astro_astro_type_script_index_0_lang.CfPVqbum.js",
-    "transfer": 2237,
-    "encoded": 1937,
-    "decoded": 3753,
-    "gzip": 1937,
-    "br": 1716
+    "path": "/images/brand/vertice-emblema.png",
+    "transfer": 151524,
+    "encoded": 151224,
+    "decoded": 151224,
+    "gzip": 151224,
+    "br": 151224
   },
   {
-    "path": "/_astro/index.astro_astro_type_script_index_0_lang.XizAgNu2.js",
-    "transfer": 1315,
-    "encoded": 1015,
-    "decoded": 2254,
-    "gzip": 1015,
-    "br": 871
+    "path": "/_astro/Hero.astro_astro_type_script_index_0_lang.DO4xXdu6.js",
+    "transfer": 2235,
+    "encoded": 1935,
+    "decoded": 3752,
+    "gzip": 1935,
+    "br": 1719
   },
   {
-    "path": "/_astro/gsap.DRoLVGD_.js",
-    "transfer": 27493,
-    "encoded": 27193,
-    "decoded": 69972,
-    "gzip": 27193,
-    "br": 24638
+    "path": "/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js",
+    "transfer": 20863,
+    "encoded": 20563,
+    "decoded": 53251,
+    "gzip": 20563,
+    "br": 18544
   },
   {
     "path": "/_astro/preload-helper.C_TS3VOc.js",
@@ -56,12 +56,52 @@
     "br": 806
   },
   {
-    "path": "/_astro/HeroScene.Dg2KEmF2.js",
-    "transfer": 1694,
-    "encoded": 1394,
-    "decoded": 2631,
-    "gzip": 1394,
-    "br": 1214
+    "path": "/_astro/gsap.DRoLVGD_.js",
+    "transfer": 27493,
+    "encoded": 27193,
+    "decoded": 69972,
+    "gzip": 27193,
+    "br": 24638
+  },
+  {
+    "path": "/images/studio/vertice-materialidade.webp",
+    "transfer": 455320,
+    "encoded": 455020,
+    "decoded": 455020,
+    "gzip": 455020,
+    "br": 455020
+  },
+  {
+    "path": "/images/projects/vertice-arquitetura-640.webp",
+    "transfer": 204272,
+    "encoded": 203972,
+    "decoded": 203972,
+    "gzip": 203972,
+    "br": 203972
+  },
+  {
+    "path": "/images/projects/vertice-interiores-640.webp",
+    "transfer": 117306,
+    "encoded": 117006,
+    "decoded": 117006,
+    "gzip": 117006,
+    "br": 117006
+  },
+  {
+    "path": "/images/projects/vertice-construcao-640.webp",
+    "transfer": 108646,
+    "encoded": 108346,
+    "decoded": 108346,
+    "gzip": 108346,
+    "br": 108346
+  },
+  {
+    "path": "/_astro/HeroScene.ezsIkmUv.js",
+    "transfer": 22365,
+    "encoded": 22065,
+    "decoded": 59299,
+    "gzip": 22065,
+    "br": 19615
   },
   {
     "path": "/_astro/rolldown-runtime.BLXQ4ufn.js",
@@ -80,14 +120,6 @@
     "br": 2695
   },
   {
-    "path": "/_astro/client.BZ70sfeY.js",
-    "transfer": 64119,
-    "encoded": 63819,
-    "decoded": 207084,
-    "gzip": 63819,
-    "br": 55018
-  },
-  {
     "path": "/_astro/scheduler.DakwZBgb.js",
     "transfer": 1860,
     "encoded": 1560,
@@ -96,20 +128,28 @@
     "br": 1398
   },
   {
-    "path": "/_astro/ResidenceRenderBudget.I7UJauZ1.js",
-    "transfer": 70814,
-    "encoded": 70514,
-    "decoded": 217667,
-    "gzip": 70514,
-    "br": 61820
+    "path": "/_astro/client.BZ70sfeY.js",
+    "transfer": 64119,
+    "encoded": 63819,
+    "decoded": 207084,
+    "gzip": 63819,
+    "br": 55018
   },
   {
-    "path": "/_astro/jsx-runtime.BPxC4yIN.js",
-    "transfer": 196092,
-    "encoded": 195792,
-    "decoded": 767624,
-    "gzip": 195792,
-    "br": 158818
+    "path": "/_astro/ResidenceContext.DnvXTKXM.js",
+    "transfer": 247573,
+    "encoded": 247273,
+    "decoded": 935692,
+    "gzip": 247273,
+    "br": 203246
+  },
+  {
+    "path": "/_astro/jsx-runtime.CemZBeCw.js",
+    "transfer": 691,
+    "encoded": 391,
+    "decoded": 391,
+    "gzip": 290,
+    "br": 259
   },
   {
     "path": "/environments/evening_museum_courtyard_1k.hdr",
@@ -136,20 +176,20 @@
     "br": 46806
   },
   {
-    "path": "/textures/residence/wood-color.webp",
-    "transfer": 12150,
-    "encoded": 11850,
-    "decoded": 11850,
-    "gzip": 11850,
-    "br": 11850
-  },
-  {
     "path": "/textures/residence/wood-surface.webp",
     "transfer": 131588,
     "encoded": 131288,
     "decoded": 131288,
     "gzip": 131288,
     "br": 131288
+  },
+  {
+    "path": "/textures/residence/wood-color.webp",
+    "transfer": 12150,
+    "encoded": 11850,
+    "decoded": 11850,
+    "gzip": 11850,
+    "br": 11850
   },
   {
     "path": "/textures/residence/stone-surface.webp",

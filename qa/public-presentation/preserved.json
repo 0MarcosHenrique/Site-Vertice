@@ -1,0 +1,34 @@
+[
+  {
+    "Path": "src/components/three/HeroScene.tsx",
+    "Hash": "7A11695647FCA4EACAD2056416262C22C338A0A8FDCFB9308BED9DC9346D0363"
+  },
+  {
+    "Path": "src/lib/hero-config.ts",
+    "Hash": "FCA5F4197086490E0927DE8032A4D8A4CEC93F1FDB37A9D8A64BF75532321725"
+  },
+  {
+    "Path": "src/lib/hero.ts",
+    "Hash": "158DD0E4337ED2A231BD39860A60F6A61A2CE6E1C1DD66E96DF551D0079A4C9E"
+  },
+  {
+    "Path": "src/lib/three/residence-architecture.ts",
+    "Hash": "20BC7E2D86535491EB34C8D3D9C125EE5AE8DB0F7FCCF7235305C79AC0E3D243"
+  },
+  {
+    "Path": "src/lib/three/residence-materials.ts",
+    "Hash": "0F335708A81685B5923BFFF17119879BC14F859A8B4E1056BD080BB8765631E5"
+  },
+  {
+    "Path": "src/lib/three/residence-art.ts",
+    "Hash": "2B51037E6B5A1BABB480B28E7894288D40C39F3550D8A083A7A0E3FA4F45944A"
+  },
+  {
+    "Path": "src/lib/three/residence-art-shaders.ts",
+    "Hash": "3A6BFACCE391D0D1E6E0D0F61D0B6D3E615F20A75CF556DBC8E98542C61952F2"
+  },
+  {
+    "Path": "src/pages/index.astro",
+    "Hash": "D204A6C21664099D87210DA0C9263B5576FAD1A2D9DC85A99BF31F856BAC3235"
+  }
+]

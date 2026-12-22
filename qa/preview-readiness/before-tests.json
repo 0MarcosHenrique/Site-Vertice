@@ -1,0 +1,14 @@
+[
+  {
+    "test": "check-construction",
+    "exit": 1
+  },
+  {
+    "test": "check-residence",
+    "exit": 1
+  },
+  {
+    "test": "check-hero",
+    "exit": 1
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "browser": "159.0.8154.113",
+  "cases": [
+    {
+      "width": 1440,
+      "height": 900,
+      "deviceScaleFactor": 1,
+      "restorePixelDifference": 0,
+      "passed": [
+        "menu and anchors",
+        "gallery and specialty images",
+        "conceptual labels",
+        "site → viewer → site",
+        "keyboard and zoom",
+        "restored scene",
+        "final return",
+        "public query isolation"
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "deviceScaleFactor": 2,
+      "restorePixelDifference": 0,
+      "passed": [
+        "menu and anchors",
+        "gallery and specialty images",
+        "conceptual labels",
+        "site → viewer → site",
+        "keyboard and zoom",
+        "restored scene",
+        "final return",
+        "public query isolation"
+      ]
+    }
+  ],
+  "errors": [],
+  "httpErrors": [],
+  "abortedRequests": []
+}

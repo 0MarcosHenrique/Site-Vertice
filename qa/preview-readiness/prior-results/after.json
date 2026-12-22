@@ -1,0 +1,376 @@
+[
+  {
+    "name": "desktop",
+    "width": 1440,
+    "height": 900,
+    "loadMs": 4913,
+    "camera": null,
+    "errors": [],
+    "consoleErrors": [],
+    "resources": [
+      {
+        "url": "/images/brand/vertice-emblema.png",
+        "bytes": 151224
+      },
+      {
+        "url": "/images/hero/genesis-1920.webp",
+        "bytes": 94234
+      },
+      {
+        "url": "/_astro/ResidenceStudy.BCbbuTB9.js",
+        "bytes": 2204
+      },
+      {
+        "url": "/_astro/client.rhG70D5r.js",
+        "bytes": 983
+      },
+      {
+        "url": "/_astro/rolldown-runtime.BLXQ4ufn.js",
+        "bytes": 779
+      },
+      {
+        "url": "/_astro/react.CV8pkG9t.js",
+        "bytes": 3012
+      },
+      {
+        "url": "/_astro/client.BZ70sfeY.js",
+        "bytes": 63819
+      },
+      {
+        "url": "/_astro/jsx-runtime.CemZBeCw.js",
+        "bytes": 391
+      },
+      {
+        "url": "/_astro/preload-helper.C_TS3VOc.js",
+        "bytes": 935
+      },
+      {
+        "url": "/favicon.svg",
+        "bytes": 234
+      },
+      {
+        "url": "/_astro/scheduler.DakwZBgb.js",
+        "bytes": 1560
+      },
+      {
+        "url": "/_astro/PublicResidenceCanvas.CBUuqbJd.js",
+        "bytes": 7115
+      },
+      {
+        "url": "/_astro/ResidenceContext.DXRNk_6N.js",
+        "bytes": 260226
+      },
+      {
+        "url": "/_astro/hero-config.DAdRzWKD.js",
+        "bytes": 397
+      },
+      {
+        "url": "/environments/evening_museum_courtyard_1k.hdr",
+        "bytes": 1268566
+      },
+      {
+        "url": "/textures/residence/concrete-color.webp",
+        "bytes": 46806
+      },
+      {
+        "url": "/textures/residence/concrete-surface.webp",
+        "bytes": 97022
+      },
+      {
+        "url": "/textures/residence/wood-surface.webp",
+        "bytes": 131288
+      },
+      {
+        "url": "/textures/residence/wood-color.webp",
+        "bytes": 11850
+      },
+      {
+        "url": "/textures/residence/stone-surface.webp",
+        "bytes": 52602
+      },
+      {
+        "url": "/textures/residence/stone-color.webp",
+        "bytes": 11816
+      }
+    ],
+    "probe": {
+      "frames": [
+        {
+          "tick": 752.4,
+          "at": 814.8999999994412,
+          "end": 971.2000000001863,
+          "calls": 42,
+          "triangles": 504
+        },
+        {
+          "tick": 757.5,
+          "at": 988.5999999996275,
+          "end": 5071.5999999996275,
+          "calls": 414,
+          "triangles": 166780
+        }
+      ],
+      "deleted": 9
+    },
+    "navigationFrame": {
+      "tick": 8422.7,
+      "at": 8423.299999999814,
+      "end": 8426.299999999814,
+      "calls": 293,
+      "triangles": 129340
+    },
+    "interactions": "zoom, wheel, drag, arrows, Home, reset, reduced motion, context loss, retry, back"
+  },
+  {
+    "name": "tablet",
+    "width": 768,
+    "height": 1024,
+    "loadMs": 967,
+    "camera": null,
+    "errors": [],
+    "consoleErrors": [],
+    "resources": [
+      {
+        "url": "/images/brand/vertice-emblema.png",
+        "bytes": 151224
+      },
+      {
+        "url": "/images/hero/genesis-1920.webp",
+        "bytes": 94234
+      },
+      {
+        "url": "/_astro/ResidenceStudy.BCbbuTB9.js",
+        "bytes": 2204
+      },
+      {
+        "url": "/_astro/client.rhG70D5r.js",
+        "bytes": 983
+      },
+      {
+        "url": "/_astro/rolldown-runtime.BLXQ4ufn.js",
+        "bytes": 779
+      },
+      {
+        "url": "/_astro/react.CV8pkG9t.js",
+        "bytes": 3012
+      },
+      {
+        "url": "/_astro/client.BZ70sfeY.js",
+        "bytes": 63819
+      },
+      {
+        "url": "/_astro/jsx-runtime.CemZBeCw.js",
+        "bytes": 391
+      },
+      {
+        "url": "/_astro/preload-helper.C_TS3VOc.js",
+        "bytes": 935
+      },
+      {
+        "url": "/favicon.svg",
+        "bytes": 234
+      },
+      {
+        "url": "/_astro/scheduler.DakwZBgb.js",
+        "bytes": 1560
+      },
+      {
+        "url": "/_astro/PublicResidenceCanvas.CBUuqbJd.js",
+        "bytes": 7115
+      },
+      {
+        "url": "/_astro/ResidenceContext.DXRNk_6N.js",
+        "bytes": 260226
+      },
+      {
+        "url": "/_astro/hero-config.DAdRzWKD.js",
+        "bytes": 397
+      },
+      {
+        "url": "/environments/evening_museum_courtyard_1k.hdr",
+        "bytes": 1268566
+      },
+      {
+        "url": "/textures/residence/concrete-surface.webp",
+        "bytes": 97022
+      },
+      {
+        "url": "/textures/residence/concrete-color.webp",
+        "bytes": 46806
+      },
+      {
+        "url": "/textures/residence/wood-surface.webp",
+        "bytes": 131288
+      },
+      {
+        "url": "/textures/residence/wood-color.webp",
+        "bytes": 11850
+      },
+      {
+        "url": "/textures/residence/stone-surface.webp",
+        "bytes": 52602
+      },
+      {
+        "url": "/textures/residence/stone-color.webp",
+        "bytes": 11816
+      }
+    ],
+    "probe": {
+      "frames": [
+        {
+          "tick": 589.2,
+          "at": 632.9000000003725,
+          "end": 639.2000000001863,
+          "calls": 42,
+          "triangles": 504
+        },
+        {
+          "tick": 594.2,
+          "at": 655.3000000007451,
+          "end": 1042.300000000745,
+          "calls": 414,
+          "triangles": 166780
+        }
+      ],
+      "deleted": 9
+    },
+    "navigationFrame": {
+      "tick": 4184.4,
+      "at": 4185.100000000559,
+      "end": 4187.300000000745,
+      "calls": 293,
+      "triangles": 129340
+    },
+    "interactions": "zoom, wheel, drag, arrows, Home, reset, reduced motion, context loss, retry, back"
+  },
+  {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "loadMs": 959,
+    "camera": null,
+    "errors": [],
+    "consoleErrors": [],
+    "resources": [
+      {
+        "url": "/images/brand/vertice-emblema.png",
+        "bytes": 151224
+      },
+      {
+        "url": "/images/hero/genesis-1920.webp",
+        "bytes": 94234
+      },
+      {
+        "url": "/_astro/ResidenceStudy.BCbbuTB9.js",
+        "bytes": 2204
+      },
+      {
+        "url": "/_astro/client.rhG70D5r.js",
+        "bytes": 983
+      },
+      {
+        "url": "/_astro/rolldown-runtime.BLXQ4ufn.js",
+        "bytes": 779
+      },
+      {
+        "url": "/_astro/react.CV8pkG9t.js",
+        "bytes": 3012
+      },
+      {
+        "url": "/_astro/client.BZ70sfeY.js",
+        "bytes": 63819
+      },
+      {
+        "url": "/_astro/jsx-runtime.CemZBeCw.js",
+        "bytes": 391
+      },
+      {
+        "url": "/_astro/preload-helper.C_TS3VOc.js",
+        "bytes": 935
+      },
+      {
+        "url": "/favicon.svg",
+        "bytes": 234
+      },
+      {
+        "url": "/_astro/scheduler.DakwZBgb.js",
+        "bytes": 1560
+      },
+      {
+        "url": "/_astro/PublicResidenceCanvas.CBUuqbJd.js",
+        "bytes": 7115
+      },
+      {
+        "url": "/_astro/ResidenceContext.DXRNk_6N.js",
+        "bytes": 260226
+      },
+      {
+        "url": "/_astro/hero-config.DAdRzWKD.js",
+        "bytes": 397
+      },
+      {
+        "url": "/environments/evening_museum_courtyard_1k.hdr",
+        "bytes": 1268566
+      },
+      {
+        "url": "/textures/residence/concrete-surface.webp",
+        "bytes": 97022
+      },
+      {
+        "url": "/textures/residence/concrete-color.webp",
+        "bytes": 46806
+      },
+      {
+        "url": "/textures/residence/wood-surface.webp",
+        "bytes": 131288
+      },
+      {
+        "url": "/textures/residence/wood-color.webp",
+        "bytes": 11850
+      },
+      {
+        "url": "/textures/residence/stone-surface.webp",
+        "bytes": 52602
+      },
+      {
+        "url": "/textures/residence/stone-color.webp",
+        "bytes": 11816
+      }
+    ],
+    "probe": {
+      "frames": [
+        {
+          "tick": 591.7,
+          "at": 635.5,
+          "end": 642.4000000003725,
+          "calls": 42,
+          "triangles": 504
+        },
+        {
+          "tick": 596.7,
+          "at": 656.5,
+          "end": 1036.9000000003725,
+          "calls": 414,
+          "triangles": 101020
+        }
+      ],
+      "deleted": 9
+    },
+    "navigationFrame": {
+      "tick": 4246.8,
+      "at": 4247.4000000003725,
+      "end": 4250.5,
+      "calls": 293,
+      "triangles": 77260
+    },
+    "interactions": "zoom, wheel, drag, arrows, Home, reset, reduced motion, context loss, retry, back"
+  },
+  {
+    "name": "fallback-WebGL",
+    "passed": true
+  },
+  {
+    "name": "fallback-HDR",
+    "passed": true
+  }
+]

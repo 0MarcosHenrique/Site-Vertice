@@ -31,6 +31,7 @@ function PublicStudy() {
   }, [state, failure]);
   function open() {
     setMessage('');
+    setCommand(previous => ({ action: 'reset', revision: previous.revision + 1 }));
     setGeneration(value => value + 1);
     setState('loading');
   }
@@ -42,10 +43,12 @@ function PublicStudy() {
     <p id="study-description" className={styles.description}>Estudo conceitual de uma residência de dois pavimentos, com lajes em balanço, ripados verticais e fachada envidraçada.</p>
     <div className={styles.stage} ref={stage} tabIndex={state === 'ready' ? 0 : -1}
       role="group" aria-describedby="study-description"
-      aria-label="Cena 3D. Arraste para girar. Use mais e menos para zoom ou Home para restaurar."
+      aria-label="Cena 3D. Arraste ou use as setas para girar. Use mais e menos para zoom ou Home para restaurar."
       onKeyDown={event => {
         if (event.target !== event.currentTarget || state !== 'ready') return;
-        const action = event.key === 'Home' ? 'reset' : ['+', '='].includes(event.key) ? 'in' : event.key === '-' ? 'out' : null;
+        const action = event.key === 'Home' ? 'reset' : ['+', '='].includes(event.key) ? 'in' : event.key === '-' ? 'out'
+          : event.key === 'ArrowLeft' ? 'left' : event.key === 'ArrowRight' ? 'right'
+          : event.key === 'ArrowUp' ? 'up' : event.key === 'ArrowDown' ? 'down' : null;
         if (action) {event.preventDefault(); navigate(action);}
       }}>
       <img className={styles.preview} src="/images/hero/genesis-1920.webp" width="1920" height="1080"

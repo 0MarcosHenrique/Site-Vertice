@@ -1,0 +1,2294 @@
+[
+  {
+    "at": 4788.700000001118,
+    "y": 9735,
+    "hash": "#inicio",
+    "heroY": -9735,
+    "focus": "inicio",
+    "trace": [
+      {
+        "event": "image",
+        "at": 91.70000000111759,
+        "y": 0,
+        "src": "/images/brand/vertice-emblema.png"
+      },
+      {
+        "event": "image",
+        "at": 136.2000000011176,
+        "y": 0,
+        "src": "/images/brand/vertice-emblema.png"
+      },
+      {
+        "event": "image",
+        "at": 136.30000000074506,
+        "y": 0,
+        "src": "/images/hero/genesis-1920.webp"
+      },
+      {
+        "event": "scrollTo",
+        "at": 166.2000000011176,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:28777)\n    at t.init (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:35769)\n    at new e (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:23150)\n    at $.create (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39776)\n    at qe (http://127.0.0.1:4322/_astro/gsap.DRoLVGD_.js:1:5429)\n    at new o (http://127.0.0.1:4322/_astro/gsap.DRoLVGD_.js:1:38411)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 171.30000000074506,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at t.init (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:35769)\n    at new e (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:23150)\n    at $.create (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39776)\n    at qe (http://127.0.0.1:4322/_astro/gsap.DRoLVGD_.js:1:5429)\n    at new o (http://127.0.0.1:4322/_astro/gsap.DRoLVGD_.js:1:38411)\n    at o.to (http://127.0.0.1:4322/_astro/gsap.DRoLVGD_.js:1:41948)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 173.30000000074506,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:46754"
+      },
+      {
+        "event": "scrollTo",
+        "at": 173.40000000037253,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4109\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:46754"
+      },
+      {
+        "event": "scrollTo",
+        "at": 176.2000000011176,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:46754"
+      },
+      {
+        "event": "scrollTo",
+        "at": 176.2000000011176,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:46754"
+      },
+      {
+        "event": "scrollTo",
+        "at": 178.09999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:46754"
+      },
+      {
+        "event": "scrollTo",
+        "at": 178.2000000011176,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:46754"
+      },
+      {
+        "event": "scrollTo",
+        "at": 179.40000000037253,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:47480"
+      },
+      {
+        "event": "scrollTo",
+        "at": 179.80000000074506,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4109\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:47480"
+      },
+      {
+        "event": "scrollTo",
+        "at": 182.2000000011176,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:47480"
+      },
+      {
+        "event": "scrollTo",
+        "at": 182.30000000074506,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:47480"
+      },
+      {
+        "event": "scrollTo",
+        "at": 183.40000000037253,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:47480"
+      },
+      {
+        "event": "scrollTo",
+        "at": 183.40000000037253,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:47480"
+      },
+      {
+        "event": "scrollTo",
+        "at": 184.40000000037253,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at a (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:49554)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 185,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4109\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at a (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:49554)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 187.5,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at a (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:49554)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 187.59999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at a (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:49554)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 188.80000000074506,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at a (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:49554)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 188.80000000074506,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at a (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:49554)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 189.80000000074506,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:51885"
+      },
+      {
+        "event": "scrollTo",
+        "at": 190.30000000074506,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4109\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:51885"
+      },
+      {
+        "event": "scrollTo",
+        "at": 193.09999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:51885"
+      },
+      {
+        "event": "scrollTo",
+        "at": 193.09999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:51885"
+      },
+      {
+        "event": "scrollTo",
+        "at": 194.09999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:51885"
+      },
+      {
+        "event": "scrollTo",
+        "at": 194.09999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:51885"
+      },
+      {
+        "event": "scrollTo",
+        "at": 195.2000000011176,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 195.59999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4109\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 198,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 198,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 199,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 199,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 200,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at HTMLDocument.tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 200.5,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4109\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at HTMLDocument.tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 202.7000000011176,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at HTMLDocument.tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 202.7000000011176,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at HTMLDocument.tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 203.80000000074506,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at HTMLDocument.tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 203.80000000074506,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at HTMLDocument.tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 205,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 205.5,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4109\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 207.59999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 207.59999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 208.59999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 208.59999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)"
+      },
+      {
+        "event": "image",
+        "at": 512.2000000011176,
+        "y": 0,
+        "src": "/images/projects/vertice-arquitetura.webp"
+      },
+      {
+        "event": "image",
+        "at": 512.2000000011176,
+        "y": 0,
+        "src": "/images/projects/vertice-interiores.webp"
+      },
+      {
+        "event": "image",
+        "at": 512.2000000011176,
+        "y": 0,
+        "src": "/images/projects/vertice-construcao.webp"
+      },
+      {
+        "event": "image",
+        "at": 4712.0999999996275,
+        "y": 9751,
+        "src": "/images/process/frame-08.webp"
+      },
+      {
+        "event": "image",
+        "at": 4759.0999999996275,
+        "y": 9735,
+        "src": "/images/studio/vertice-materialidade.webp"
+      },
+      {
+        "event": "image",
+        "at": 4759.0999999996275,
+        "y": 9735,
+        "src": "/images/studio/vertice-materialidade.webp"
+      },
+      {
+        "event": "scrollTo",
+        "at": 4760,
+        "y": 5730,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at HTMLImageElement.i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 4761.0999999996275,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4109\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at HTMLImageElement.i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 4766,
+        "y": 0,
+        "args": [
+          0,
+          9735
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at HTMLImageElement.i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 4766,
+        "y": 7874,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at HTMLImageElement.i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 4768.300000000745,
+        "y": 0,
+        "args": [
+          0,
+          9735
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at HTMLImageElement.i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 4768.300000000745,
+        "y": 9735,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at HTMLImageElement.i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 4769.5999999996275,
+        "y": 0,
+        "args": [
+          0,
+          9735
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:19051\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18926)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at HTMLImageElement.i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      }
+    ]
+  },
+  {
+    "at": 5007,
+    "y": 9700,
+    "hash": "#inicio",
+    "heroY": -9700,
+    "focus": "inicio",
+    "trace": [
+      {
+        "event": "image",
+        "at": 91.70000000111759,
+        "y": 0,
+        "src": "/images/brand/vertice-emblema.png"
+      },
+      {
+        "event": "image",
+        "at": 136.2000000011176,
+        "y": 0,
+        "src": "/images/brand/vertice-emblema.png"
+      },
+      {
+        "event": "image",
+        "at": 136.30000000074506,
+        "y": 0,
+        "src": "/images/hero/genesis-1920.webp"
+      },
+      {
+        "event": "scrollTo",
+        "at": 166.2000000011176,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:28777)\n    at t.init (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:35769)\n    at new e (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:23150)\n    at $.create (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39776)\n    at qe (http://127.0.0.1:4322/_astro/gsap.DRoLVGD_.js:1:5429)\n    at new o (http://127.0.0.1:4322/_astro/gsap.DRoLVGD_.js:1:38411)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 171.30000000074506,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at t.init (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:35769)\n    at new e (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:23150)\n    at $.create (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39776)\n    at qe (http://127.0.0.1:4322/_astro/gsap.DRoLVGD_.js:1:5429)\n    at new o (http://127.0.0.1:4322/_astro/gsap.DRoLVGD_.js:1:38411)\n    at o.to (http://127.0.0.1:4322/_astro/gsap.DRoLVGD_.js:1:41948)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 173.30000000074506,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:46754"
+      },
+      {
+        "event": "scrollTo",
+        "at": 173.40000000037253,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4109\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:46754"
+      },
+      {
+        "event": "scrollTo",
+        "at": 176.2000000011176,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:46754"
+      },
+      {
+        "event": "scrollTo",
+        "at": 176.2000000011176,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:46754"
+      },
+      {
+        "event": "scrollTo",
+        "at": 178.09999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:46754"
+      },
+      {
+        "event": "scrollTo",
+        "at": 178.2000000011176,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:46754"
+      },
+      {
+        "event": "scrollTo",
+        "at": 179.40000000037253,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:47480"
+      },
+      {
+        "event": "scrollTo",
+        "at": 179.80000000074506,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4109\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:47480"
+      },
+      {
+        "event": "scrollTo",
+        "at": 182.2000000011176,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:47480"
+      },
+      {
+        "event": "scrollTo",
+        "at": 182.30000000074506,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:47480"
+      },
+      {
+        "event": "scrollTo",
+        "at": 183.40000000037253,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:47480"
+      },
+      {
+        "event": "scrollTo",
+        "at": 183.40000000037253,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:47480"
+      },
+      {
+        "event": "scrollTo",
+        "at": 184.40000000037253,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at a (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:49554)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 185,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4109\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at a (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:49554)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 187.5,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at a (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:49554)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 187.59999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at a (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:49554)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 188.80000000074506,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at a (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:49554)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 188.80000000074506,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at a (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:49554)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 189.80000000074506,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:51885"
+      },
+      {
+        "event": "scrollTo",
+        "at": 190.30000000074506,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4109\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:51885"
+      },
+      {
+        "event": "scrollTo",
+        "at": 193.09999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:51885"
+      },
+      {
+        "event": "scrollTo",
+        "at": 193.09999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:51885"
+      },
+      {
+        "event": "scrollTo",
+        "at": 194.09999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:51885"
+      },
+      {
+        "event": "scrollTo",
+        "at": 194.09999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:51885"
+      },
+      {
+        "event": "scrollTo",
+        "at": 195.2000000011176,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 195.59999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4109\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 198,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 198,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 199,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 199,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 200,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at HTMLDocument.tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 200.5,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4109\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at HTMLDocument.tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 202.7000000011176,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at HTMLDocument.tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 202.7000000011176,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at HTMLDocument.tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 203.80000000074506,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at HTMLDocument.tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 203.80000000074506,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at HTMLDocument.tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 205,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 205.5,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4109\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 207.59999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 207.59999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 208.59999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 208.59999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)"
+      },
+      {
+        "event": "image",
+        "at": 512.2000000011176,
+        "y": 0,
+        "src": "/images/projects/vertice-arquitetura.webp"
+      },
+      {
+        "event": "image",
+        "at": 512.2000000011176,
+        "y": 0,
+        "src": "/images/projects/vertice-interiores.webp"
+      },
+      {
+        "event": "image",
+        "at": 512.2000000011176,
+        "y": 0,
+        "src": "/images/projects/vertice-construcao.webp"
+      },
+      {
+        "event": "image",
+        "at": 4712.0999999996275,
+        "y": 9751,
+        "src": "/images/process/frame-08.webp"
+      },
+      {
+        "event": "image",
+        "at": 4759.0999999996275,
+        "y": 9735,
+        "src": "/images/studio/vertice-materialidade.webp"
+      },
+      {
+        "event": "image",
+        "at": 4759.0999999996275,
+        "y": 9735,
+        "src": "/images/studio/vertice-materialidade.webp"
+      },
+      {
+        "event": "scrollTo",
+        "at": 4760,
+        "y": 5730,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at HTMLImageElement.i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 4761.0999999996275,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4109\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at HTMLImageElement.i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 4766,
+        "y": 0,
+        "args": [
+          0,
+          9735
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at HTMLImageElement.i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 4766,
+        "y": 7874,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at HTMLImageElement.i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 4768.300000000745,
+        "y": 0,
+        "args": [
+          0,
+          9735
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at HTMLImageElement.i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 4768.300000000745,
+        "y": 9735,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at HTMLImageElement.i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 4769.5999999996275,
+        "y": 0,
+        "args": [
+          0,
+          9735
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:19051\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18926)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at HTMLImageElement.i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      }
+    ]
+  },
+  {
+    "at": 6023.5,
+    "y": 9700,
+    "hash": "#inicio",
+    "heroY": -9700,
+    "focus": "inicio",
+    "trace": [
+      {
+        "event": "image",
+        "at": 91.70000000111759,
+        "y": 0,
+        "src": "/images/brand/vertice-emblema.png"
+      },
+      {
+        "event": "image",
+        "at": 136.2000000011176,
+        "y": 0,
+        "src": "/images/brand/vertice-emblema.png"
+      },
+      {
+        "event": "image",
+        "at": 136.30000000074506,
+        "y": 0,
+        "src": "/images/hero/genesis-1920.webp"
+      },
+      {
+        "event": "scrollTo",
+        "at": 166.2000000011176,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:28777)\n    at t.init (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:35769)\n    at new e (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:23150)\n    at $.create (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39776)\n    at qe (http://127.0.0.1:4322/_astro/gsap.DRoLVGD_.js:1:5429)\n    at new o (http://127.0.0.1:4322/_astro/gsap.DRoLVGD_.js:1:38411)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 171.30000000074506,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at t.init (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:35769)\n    at new e (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:23150)\n    at $.create (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39776)\n    at qe (http://127.0.0.1:4322/_astro/gsap.DRoLVGD_.js:1:5429)\n    at new o (http://127.0.0.1:4322/_astro/gsap.DRoLVGD_.js:1:38411)\n    at o.to (http://127.0.0.1:4322/_astro/gsap.DRoLVGD_.js:1:41948)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 173.30000000074506,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:46754"
+      },
+      {
+        "event": "scrollTo",
+        "at": 173.40000000037253,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4109\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:46754"
+      },
+      {
+        "event": "scrollTo",
+        "at": 176.2000000011176,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:46754"
+      },
+      {
+        "event": "scrollTo",
+        "at": 176.2000000011176,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:46754"
+      },
+      {
+        "event": "scrollTo",
+        "at": 178.09999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:46754"
+      },
+      {
+        "event": "scrollTo",
+        "at": 178.2000000011176,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:46754"
+      },
+      {
+        "event": "scrollTo",
+        "at": 179.40000000037253,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:47480"
+      },
+      {
+        "event": "scrollTo",
+        "at": 179.80000000074506,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4109\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:47480"
+      },
+      {
+        "event": "scrollTo",
+        "at": 182.2000000011176,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:47480"
+      },
+      {
+        "event": "scrollTo",
+        "at": 182.30000000074506,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:47480"
+      },
+      {
+        "event": "scrollTo",
+        "at": 183.40000000037253,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:47480"
+      },
+      {
+        "event": "scrollTo",
+        "at": 183.40000000037253,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:47480"
+      },
+      {
+        "event": "scrollTo",
+        "at": 184.40000000037253,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at a (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:49554)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 185,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4109\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at a (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:49554)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 187.5,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at a (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:49554)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 187.59999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at a (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:49554)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 188.80000000074506,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at a (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:49554)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 188.80000000074506,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at a (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:49554)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 189.80000000074506,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:51885"
+      },
+      {
+        "event": "scrollTo",
+        "at": 190.30000000074506,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4109\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:51885"
+      },
+      {
+        "event": "scrollTo",
+        "at": 193.09999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:51885"
+      },
+      {
+        "event": "scrollTo",
+        "at": 193.09999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:51885"
+      },
+      {
+        "event": "scrollTo",
+        "at": 194.09999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:51885"
+      },
+      {
+        "event": "scrollTo",
+        "at": 194.09999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:51885"
+      },
+      {
+        "event": "scrollTo",
+        "at": 195.2000000011176,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 195.59999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4109\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 198,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 198,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 199,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 199,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 200,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at HTMLDocument.tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 200.5,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4109\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at HTMLDocument.tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 202.7000000011176,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at HTMLDocument.tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 202.7000000011176,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at HTMLDocument.tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 203.80000000074506,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at HTMLDocument.tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 203.80000000074506,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at HTMLDocument.tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 205,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 205.5,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4109\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 207.59999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 207.59999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 208.59999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 208.59999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)"
+      },
+      {
+        "event": "image",
+        "at": 512.2000000011176,
+        "y": 0,
+        "src": "/images/projects/vertice-arquitetura.webp"
+      },
+      {
+        "event": "image",
+        "at": 512.2000000011176,
+        "y": 0,
+        "src": "/images/projects/vertice-interiores.webp"
+      },
+      {
+        "event": "image",
+        "at": 512.2000000011176,
+        "y": 0,
+        "src": "/images/projects/vertice-construcao.webp"
+      },
+      {
+        "event": "image",
+        "at": 4712.0999999996275,
+        "y": 9751,
+        "src": "/images/process/frame-08.webp"
+      },
+      {
+        "event": "image",
+        "at": 4759.0999999996275,
+        "y": 9735,
+        "src": "/images/studio/vertice-materialidade.webp"
+      },
+      {
+        "event": "image",
+        "at": 4759.0999999996275,
+        "y": 9735,
+        "src": "/images/studio/vertice-materialidade.webp"
+      },
+      {
+        "event": "scrollTo",
+        "at": 4760,
+        "y": 5730,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at HTMLImageElement.i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 4761.0999999996275,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4109\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at HTMLImageElement.i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 4766,
+        "y": 0,
+        "args": [
+          0,
+          9735
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at HTMLImageElement.i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 4766,
+        "y": 7874,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at HTMLImageElement.i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 4768.300000000745,
+        "y": 0,
+        "args": [
+          0,
+          9735
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at HTMLImageElement.i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 4768.300000000745,
+        "y": 9735,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at HTMLImageElement.i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 4769.5999999996275,
+        "y": 0,
+        "args": [
+          0,
+          9735
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:19051\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18926)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at HTMLImageElement.i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      }
+    ]
+  },
+  {
+    "at": 8029.4000000003725,
+    "y": 9700,
+    "hash": "#inicio",
+    "heroY": -9700,
+    "focus": "inicio",
+    "trace": [
+      {
+        "event": "image",
+        "at": 91.70000000111759,
+        "y": 0,
+        "src": "/images/brand/vertice-emblema.png"
+      },
+      {
+        "event": "image",
+        "at": 136.2000000011176,
+        "y": 0,
+        "src": "/images/brand/vertice-emblema.png"
+      },
+      {
+        "event": "image",
+        "at": 136.30000000074506,
+        "y": 0,
+        "src": "/images/hero/genesis-1920.webp"
+      },
+      {
+        "event": "scrollTo",
+        "at": 166.2000000011176,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:28777)\n    at t.init (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:35769)\n    at new e (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:23150)\n    at $.create (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39776)\n    at qe (http://127.0.0.1:4322/_astro/gsap.DRoLVGD_.js:1:5429)\n    at new o (http://127.0.0.1:4322/_astro/gsap.DRoLVGD_.js:1:38411)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 171.30000000074506,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at t.init (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:35769)\n    at new e (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:23150)\n    at $.create (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39776)\n    at qe (http://127.0.0.1:4322/_astro/gsap.DRoLVGD_.js:1:5429)\n    at new o (http://127.0.0.1:4322/_astro/gsap.DRoLVGD_.js:1:38411)\n    at o.to (http://127.0.0.1:4322/_astro/gsap.DRoLVGD_.js:1:41948)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 173.30000000074506,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:46754"
+      },
+      {
+        "event": "scrollTo",
+        "at": 173.40000000037253,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4109\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:46754"
+      },
+      {
+        "event": "scrollTo",
+        "at": 176.2000000011176,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:46754"
+      },
+      {
+        "event": "scrollTo",
+        "at": 176.2000000011176,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:46754"
+      },
+      {
+        "event": "scrollTo",
+        "at": 178.09999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:46754"
+      },
+      {
+        "event": "scrollTo",
+        "at": 178.2000000011176,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:46754"
+      },
+      {
+        "event": "scrollTo",
+        "at": 179.40000000037253,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:47480"
+      },
+      {
+        "event": "scrollTo",
+        "at": 179.80000000074506,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4109\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:47480"
+      },
+      {
+        "event": "scrollTo",
+        "at": 182.2000000011176,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:47480"
+      },
+      {
+        "event": "scrollTo",
+        "at": 182.30000000074506,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:47480"
+      },
+      {
+        "event": "scrollTo",
+        "at": 183.40000000037253,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:47480"
+      },
+      {
+        "event": "scrollTo",
+        "at": 183.40000000037253,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:47480"
+      },
+      {
+        "event": "scrollTo",
+        "at": 184.40000000037253,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at a (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:49554)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 185,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4109\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at a (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:49554)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 187.5,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at a (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:49554)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 187.59999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at a (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:49554)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 188.80000000074506,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at a (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:49554)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 188.80000000074506,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at a (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:49554)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 189.80000000074506,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:51885"
+      },
+      {
+        "event": "scrollTo",
+        "at": 190.30000000074506,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4109\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:51885"
+      },
+      {
+        "event": "scrollTo",
+        "at": 193.09999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:51885"
+      },
+      {
+        "event": "scrollTo",
+        "at": 193.09999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:51885"
+      },
+      {
+        "event": "scrollTo",
+        "at": 194.09999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:51885"
+      },
+      {
+        "event": "scrollTo",
+        "at": 194.09999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:51885"
+      },
+      {
+        "event": "scrollTo",
+        "at": 195.2000000011176,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 195.59999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4109\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 198,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 198,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 199,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 199,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 200,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at HTMLDocument.tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 200.5,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4109\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at HTMLDocument.tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 202.7000000011176,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at HTMLDocument.tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 202.7000000011176,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at HTMLDocument.tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 203.80000000074506,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at HTMLDocument.tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 203.80000000074506,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at HTMLDocument.tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 205,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 205.5,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4109\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 207.59999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 207.59999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 208.59999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 208.59999999962747,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)"
+      },
+      {
+        "event": "image",
+        "at": 512.2000000011176,
+        "y": 0,
+        "src": "/images/projects/vertice-arquitetura.webp"
+      },
+      {
+        "event": "image",
+        "at": 512.2000000011176,
+        "y": 0,
+        "src": "/images/projects/vertice-interiores.webp"
+      },
+      {
+        "event": "image",
+        "at": 512.2000000011176,
+        "y": 0,
+        "src": "/images/projects/vertice-construcao.webp"
+      },
+      {
+        "event": "image",
+        "at": 4712.0999999996275,
+        "y": 9751,
+        "src": "/images/process/frame-08.webp"
+      },
+      {
+        "event": "image",
+        "at": 4759.0999999996275,
+        "y": 9735,
+        "src": "/images/studio/vertice-materialidade.webp"
+      },
+      {
+        "event": "image",
+        "at": 4759.0999999996275,
+        "y": 9735,
+        "src": "/images/studio/vertice-materialidade.webp"
+      },
+      {
+        "event": "scrollTo",
+        "at": 4760,
+        "y": 5730,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at HTMLImageElement.i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 4761.0999999996275,
+        "y": 0,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4109\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18405\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18329)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at HTMLImageElement.i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 4766,
+        "y": 0,
+        "args": [
+          0,
+          9735
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at HTMLImageElement.i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 4766,
+        "y": 7874,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at HTMLImageElement.i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 4768.300000000745,
+        "y": 0,
+        "args": [
+          0,
+          9735
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30379)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at HTMLImageElement.i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 4768.300000000745,
+        "y": 9735,
+        "args": [
+          0,
+          0
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at j.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:30771)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18453\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18424)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at HTMLImageElement.i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      },
+      {
+        "event": "scrollTo",
+        "at": 4769.5999999996275,
+        "y": 0,
+        "args": [
+          0,
+          9735
+        ],
+        "stack": "Error\n    at window.scrollTo (<anonymous>:5:121)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:4296\n    at n (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:3839)\n    at http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:19051\n    at Array.forEach (<anonymous>)\n    at tn (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:18926)\n    at $.refresh (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:39846)\n    at HTMLImageElement.i (http://127.0.0.1:4322/_astro/index.astro_astro_type_script_index_0_lang.I8LdOsqd.js:1:52791)"
+      }
+    ]
+  }
+]

@@ -64,7 +64,8 @@ export function initializeSpecialties(signal: AbortSignal) {
       stage.style.removeProperty('--specialty-offset');
     };
   }, section);
-  const refresh = () => { if (!signal.aborted) ScrollTrigger.refresh(); };
+  // Defer layout refreshes until scrolling settles, including native anchors.
+  const refresh = () => { if (!signal.aborted) ScrollTrigger.refresh(true); };
   document.fonts.ready.then(refresh);
   section.querySelectorAll('img').forEach(image => {
     if (!image.complete) image.addEventListener('load', refresh, {once: true, signal});

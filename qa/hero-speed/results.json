@@ -1,0 +1,200 @@
+{
+  "browser": "159.0.8154.113",
+  "expectedMs": 8666.666666666666,
+  "cases": [
+    {
+      "name": "desktop",
+      "action": "play",
+      "activeMs": 8667.5,
+      "events": [
+        {
+          "state": "loading",
+          "at": 470.90000000037253
+        },
+        {
+          "state": "ready",
+          "at": 4117.800000000745
+        },
+        {
+          "state": "playing",
+          "at": 4120.10000000149
+        },
+        {
+          "state": "complete",
+          "at": 12787.60000000149
+        }
+      ],
+      "errors": [],
+      "image": "qa/hero-speed/desktop.png",
+      "meanPixelDifference": 0
+    },
+    {
+      "name": "mobile",
+      "action": "play",
+      "activeMs": 8667.200000001118,
+      "events": [
+        {
+          "state": "loading",
+          "at": 80.90000000037253
+        },
+        {
+          "state": "ready",
+          "at": 824.5999999996275
+        },
+        {
+          "state": "playing",
+          "at": 826.2999999988824
+        },
+        {
+          "state": "complete",
+          "at": 9493.5
+        }
+      ],
+      "errors": [],
+      "image": "qa/hero-speed/mobile.png",
+      "meanPixelDifference": 0
+    },
+    {
+      "name": "desktop-skip",
+      "action": "skip",
+      "activeMs": 944.1999999992549,
+      "events": [
+        {
+          "state": "loading",
+          "at": 160.2000000011176
+        },
+        {
+          "state": "ready",
+          "at": 890.7000000011176
+        },
+        {
+          "state": "playing",
+          "at": 892.1000000014901
+        },
+        {
+          "state": "complete",
+          "at": 1836.300000000745
+        }
+      ],
+      "errors": [],
+      "image": "qa/hero-speed/desktop-skip.png"
+    },
+    {
+      "name": "desktop-reduced",
+      "action": "reduced",
+      "activeMs": 0,
+      "events": [
+        {
+          "state": "complete",
+          "at": 80.60000000149012
+        }
+      ],
+      "errors": [],
+      "image": "qa/hero-speed/desktop-reduced.png"
+    },
+    {
+      "name": "desktop-visibility",
+      "action": "visibility",
+      "activeMs": 8674.400000000373,
+      "events": [
+        {
+          "state": "loading",
+          "at": 189.80000000074506
+        },
+        {
+          "state": "ready",
+          "at": 1012.6999999992549
+        },
+        {
+          "state": "playing",
+          "at": 1014.0999999996275
+        },
+        {
+          "state": "paused",
+          "at": 2355.9000000003725
+        },
+        {
+          "state": "playing",
+          "at": 3573.9000000003725
+        },
+        {
+          "state": "complete",
+          "at": 10906.5
+        }
+      ],
+      "errors": [],
+      "image": "qa/hero-speed/desktop-visibility.png"
+    },
+    {
+      "name": "mobile-skip",
+      "action": "skip",
+      "activeMs": 1285.9000000003725,
+      "events": [
+        {
+          "state": "loading",
+          "at": 77.5
+        },
+        {
+          "state": "ready",
+          "at": 806.4000000003725
+        },
+        {
+          "state": "playing",
+          "at": 808.5
+        },
+        {
+          "state": "complete",
+          "at": 2094.4000000003725
+        }
+      ],
+      "errors": [],
+      "image": "qa/hero-speed/mobile-skip.png"
+    },
+    {
+      "name": "mobile-reduced",
+      "action": "reduced",
+      "activeMs": 0,
+      "events": [
+        {
+          "state": "complete",
+          "at": 87.29999999888241
+        }
+      ],
+      "errors": [],
+      "image": "qa/hero-speed/mobile-reduced.png"
+    },
+    {
+      "name": "mobile-visibility",
+      "action": "visibility",
+      "activeMs": 8667.900000000373,
+      "events": [
+        {
+          "state": "loading",
+          "at": 83.80000000074506
+        },
+        {
+          "state": "ready",
+          "at": 802
+        },
+        {
+          "state": "playing",
+          "at": 804.0999999996275
+        },
+        {
+          "state": "paused",
+          "at": 2525
+        },
+        {
+          "state": "playing",
+          "at": 3746.9000000003725
+        },
+        {
+          "state": "complete",
+          "at": 10693.900000000373
+        }
+      ],
+      "errors": [],
+      "image": "qa/hero-speed/mobile-visibility.png"
+    }
+  ]
+}

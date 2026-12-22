@@ -1,0 +1,287 @@
+[
+  {
+    "name": "desktop",
+    "width": 1440,
+    "height": 900,
+    "loadMs": 6555,
+    "camera": null,
+    "errors": [],
+    "probe": {
+      "frames": [
+        {
+          "tick": 943.2,
+          "at": 1012.1000000005588,
+          "end": 1179.9000000003725,
+          "calls": 42,
+          "triangles": 504
+        },
+        {
+          "tick": 948.2,
+          "at": 1190.1000000005588,
+          "end": 5497.100000000559,
+          "calls": 414,
+          "triangles": 166780
+        },
+        {
+          "tick": 5493.4,
+          "at": 5502.9000000003725,
+          "end": 5551.800000000745,
+          "calls": 293,
+          "triangles": 129340
+        }
+      ],
+      "deleted": 9
+    },
+    "initial": {
+      "position": [
+        14.60622372843745,
+        8.432853581058447,
+        25.058425368447498
+      ],
+      "target": [
+        0,
+        3.25,
+        1.5
+      ],
+      "fov": 30,
+      "quality": "ultra",
+      "memory": {
+        "geometries": 154,
+        "textures": 15
+      },
+      "render": {
+        "frame": 46,
+        "calls": 293,
+        "triangles": 129340,
+        "points": 0,
+        "lines": 0
+      },
+      "programs": 47
+    },
+    "ndc": {
+      "x": [
+        -0.473865430182449,
+        0.5657684079377627
+      ],
+      "y": [
+        -0.7293035308215886,
+        0.7973863699032474
+      ]
+    },
+    "reopened": {
+      "position": [
+        14.60622372843745,
+        8.432853581058447,
+        25.058425368447498
+      ],
+      "target": [
+        0,
+        3.25,
+        1.5
+      ],
+      "fov": 30,
+      "quality": "ultra",
+      "memory": {
+        "geometries": 154,
+        "textures": 15
+      },
+      "render": {
+        "frame": 45,
+        "calls": 414,
+        "triangles": 166780,
+        "points": 0,
+        "lines": 0
+      },
+      "programs": 47
+    },
+    "interactions": "zoom, wheel, drag, arrows, Home, reset, reduced motion, context loss, retry, back"
+  },
+  {
+    "name": "tablet",
+    "width": 768,
+    "height": 1024,
+    "loadMs": 2386,
+    "camera": null,
+    "errors": [],
+    "probe": {
+      "frames": [
+        {
+          "tick": 710.7,
+          "at": 769.2999999998137,
+          "end": 778.5999999996275,
+          "calls": 42,
+          "triangles": 504
+        },
+        {
+          "tick": 715.8,
+          "at": 799,
+          "end": 1270.7999999998137,
+          "calls": 414,
+          "triangles": 166780
+        }
+      ],
+      "deleted": 9
+    },
+    "initial": {
+      "position": [
+        19.854987146207414,
+        10.295318019621984,
+        33.524172816463576
+      ],
+      "target": [
+        0,
+        3.25,
+        1.5
+      ],
+      "fov": 30,
+      "quality": "ultra",
+      "memory": {
+        "geometries": 154,
+        "textures": 15
+      },
+      "render": {
+        "frame": 44,
+        "calls": 414,
+        "triangles": 166780,
+        "points": 0,
+        "lines": 0
+      },
+      "programs": 47
+    },
+    "ndc": {
+      "x": [
+        -0.7921943449890962,
+        0.9355364657054878
+      ],
+      "y": [
+        -0.5023848855997723,
+        0.5966291722392468
+      ]
+    },
+    "reopened": {
+      "position": [
+        19.854987146207414,
+        10.295318019621984,
+        33.524172816463576
+      ],
+      "target": [
+        0,
+        3.25,
+        1.5
+      ],
+      "fov": 30,
+      "quality": "ultra",
+      "memory": {
+        "geometries": 154,
+        "textures": 15
+      },
+      "render": {
+        "frame": 45,
+        "calls": 414,
+        "triangles": 166780,
+        "points": 0,
+        "lines": 0
+      },
+      "programs": 47
+    },
+    "interactions": "zoom, wheel, drag, arrows, Home, reset, reduced motion, context loss, retry, back"
+  },
+  {
+    "name": "mobile",
+    "width": 390,
+    "height": 844,
+    "loadMs": 2380,
+    "camera": null,
+    "errors": [],
+    "probe": {
+      "frames": [
+        {
+          "tick": 685.4,
+          "at": 736.5999999996275,
+          "end": 743.7999999998137,
+          "calls": 42,
+          "triangles": 504
+        },
+        {
+          "tick": 690.4,
+          "at": 759.5,
+          "end": 1239.0999999996275,
+          "calls": 414,
+          "triangles": 101020
+        }
+      ],
+      "deleted": 9
+    },
+    "initial": {
+      "position": [
+        25.9578228565328,
+        12.46084036844712,
+        43.3674562202142
+      ],
+      "target": [
+        0,
+        3.25,
+        1.5
+      ],
+      "fov": 30,
+      "quality": "high",
+      "memory": {
+        "geometries": 154,
+        "textures": 15
+      },
+      "render": {
+        "frame": 45,
+        "calls": 414,
+        "triangles": 101020,
+        "points": 0,
+        "lines": 0
+      },
+      "programs": 47
+    },
+    "ndc": {
+      "x": [
+        -0.7978019724296581,
+        0.9353139884428276
+      ],
+      "y": [
+        -0.36891960998101103,
+        0.4664675138957786
+      ]
+    },
+    "reopened": {
+      "position": [
+        25.9578228565328,
+        12.46084036844712,
+        43.3674562202142
+      ],
+      "target": [
+        0,
+        3.25,
+        1.5
+      ],
+      "fov": 30,
+      "quality": "high",
+      "memory": {
+        "geometries": 154,
+        "textures": 15
+      },
+      "render": {
+        "frame": 45,
+        "calls": 414,
+        "triangles": 101020,
+        "points": 0,
+        "lines": 0
+      },
+      "programs": 47
+    },
+    "interactions": "zoom, wheel, drag, arrows, Home, reset, reduced motion, context loss, retry, back"
+  },
+  {
+    "name": "fallback-WebGL",
+    "passed": true
+  },
+  {
+    "name": "fallback-HDR",
+    "passed": true
+  }
+]

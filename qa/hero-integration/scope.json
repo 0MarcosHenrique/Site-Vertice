@@ -1,12 +1,34 @@
 {
   "snapshot": 151,
   "changed": [
+    "README.md",
     "scripts/check-construction.mjs",
     "scripts/check-residence.mjs",
+    "scripts/qa-art.mjs",
+    "scripts/qa-camera.mjs",
+    "scripts/qa-cinematic.mjs",
+    "scripts/qa-construction.mjs",
+    "scripts/qa-environment.mjs",
+    "scripts/qa-formation.mjs",
+    "scripts/qa-genesis.mjs",
+    "scripts/qa-materialization.mjs",
+    "scripts/qa-materials.mjs",
+    "scripts/qa-performance-lifecycle.mjs",
+    "scripts/qa-performance.mjs",
+    "scripts/qa-residence.mjs",
+    "scripts/qa-states.mjs",
+    "src/components/sections/Contact.astro",
+    "src/components/sections/Header.astro",
     "src/components/sections/Hero.astro",
+    "src/components/sections/Process.astro",
+    "src/components/sections/Projects.astro",
+    "src/components/sections/Specialties.astro",
+    "src/components/sections/Studio.astro",
     "src/components/three/ResidenceCanvas.tsx",
     "src/components/three/ResidencePerformance.tsx",
+    "src/data/site.ts",
     "src/lib/site-interactions.ts",
+    "src/pages/estudo-residencia.astro",
     "src/styles/site.scss"
   ],
   "posters": [
@@ -17,5 +39,5 @@
     "genesis-1920.webp",
     "genesis-1280.webp"
   ],
-  "preservation": "Pre-08 Hero archived, non-Hero institutional files, rules and interactions preserved"
+  "preservation": "Original pre-08 archive intact; current section order, links, conceptual content, images, logo, accessibility hooks and cleanup verified"
 }

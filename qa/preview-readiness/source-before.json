@@ -1,0 +1,558 @@
+[
+  {
+    "Path": "src\\styles\\tokens.scss",
+    "Hash": "CFABC5512CC4A26F6D76B95127076D5AB03D53AF446BA685A35D765942E4B984"
+  },
+  {
+    "Path": "src\\styles\\site.scss",
+    "Hash": "89E45C7D3F591B50F94933BF00043599071C13ABA7C31E7326AED57BB087FE07"
+  },
+  {
+    "Path": "src\\styles\\setup.module.scss",
+    "Hash": "FFDBF723B338E103831D79BB0F23F3E35E48A56E4DE47B48B43DA218F544EE89"
+  },
+  {
+    "Path": "src\\styles\\mixins.scss",
+    "Hash": "E03BB8AC719F57B51662CF9A58A3096C7283707695FBE438BB7915E1CE1D682A"
+  },
+  {
+    "Path": "src\\styles\\global.scss",
+    "Hash": "A155767866E8B3BFBDC8E416272534E93B37F00CE367F7F9AC2D14EFA8FF3D9A"
+  },
+  {
+    "Path": "public\\textures\\residence\\wood-surface.webp",
+    "Hash": "3CE89860D4A41A2D52A882A967FCC1BFD299ECB3E80B974266E48326D35EB223"
+  },
+  {
+    "Path": "public\\textures\\residence\\wood-color.webp",
+    "Hash": "EACD18E3A7DE31FB4D75A190890A15928591FD8715DA8DBB6824B15D10DE9099"
+  },
+  {
+    "Path": "public\\textures\\residence\\stone-surface.webp",
+    "Hash": "0B05F0F8A35BEBC41115C6ED802273A6CBBCF9DF27A010ADDF0DAD6971829E5D"
+  },
+  {
+    "Path": "public\\textures\\residence\\stone-color.webp",
+    "Hash": "0C139714D3203ADF60997D33AE251633D408FCD29827D79E082AC53E720D6785"
+  },
+  {
+    "Path": "public\\textures\\residence\\manifest.json",
+    "Hash": "12CA7365893E392706FCF1486829E57D914E12CCF76C0383F291F3B8647F1438"
+  },
+  {
+    "Path": "public\\textures\\residence\\concrete-surface.webp",
+    "Hash": "C4AD0D6CF6AB07D3A3C178EB939BE8ED96CF63BAFFE99A619ABFA9CCB09CC44D"
+  },
+  {
+    "Path": "public\\textures\\residence\\concrete-color.webp",
+    "Hash": "FE9908DB2B2FFDF0938AA1EA4917DFE702FF17EA09A5ED4CB7986C7F2F831DAD"
+  },
+  {
+    "Path": "src\\pages\\index.astro",
+    "Hash": "D204A6C21664099D87210DA0C9263B5576FAD1A2D9DC85A99BF31F856BAC3235"
+  },
+  {
+    "Path": "src\\pages\\estudo-residencia.astro",
+    "Hash": "3DA0D7855DE245CC96CEF9337DA971FDB5508960B516991973B57E8E39E034FA"
+  },
+  {
+    "Path": "src\\lib\\header-interactions.ts",
+    "Hash": "8696BEF9F78EA846D132F721B9C75FA2FBC4C0F8C7D2D29CEB08A21189430552"
+  },
+  {
+    "Path": "src\\env.d.ts",
+    "Hash": "9C9283A414423D9223E5EA86941B142443B8AF7A007F77612DC2C098DE2D2500"
+  },
+  {
+    "Path": "public\\favicon.svg",
+    "Hash": "7711973701D9BA00866C7DE491F921D5CA940D6B54CA200F023BEB0097552FF4"
+  },
+  {
+    "Path": "public\\images\\studio\\vertice-materialidade.webp",
+    "Hash": "6B4802B50D88F870DE98436FB20455E0990B8EA01883F542D1BB4A0E4709BD66"
+  },
+  {
+    "Path": "src\\lib\\three\\residence.ts",
+    "Hash": "093ACE85818A79FD60A93FFCCA319A9505673817F999C0E6B75D81BC75CFE51B"
+  },
+  {
+    "Path": "src\\lib\\three\\residence-views.ts",
+    "Hash": "D9537AC60D21565D31A1323F459A9122FA13AEFB7AD89E747AA1072F96E2DBA5"
+  },
+  {
+    "Path": "src\\lib\\three\\residence-stages.ts",
+    "Hash": "8B379FBA4E3D1B76EA6FD5CF6D830187907C9D3798ADA7620EFEA4568C85B937"
+  },
+  {
+    "Path": "src\\lib\\three\\residence-selective-lines.ts",
+    "Hash": "FE5D0764AB05B394818A1D571EE96E42FEA8270D56110CBED02B0D13E47DB20A"
+  },
+  {
+    "Path": "src\\lib\\three\\residence-quality.ts",
+    "Hash": "E49F66B5769222E8FA61814317D7CE4AC9DBBCAF8E57E931116E61A536D80499"
+  },
+  {
+    "Path": "src\\lib\\three\\residence-primitives.ts",
+    "Hash": "73716E0B05AF70D495C1EB3FC3E092E8A4F7406963CF9D90EA66888D6408B8B6"
+  },
+  {
+    "Path": "src\\lib\\three\\residence-presentation.ts",
+    "Hash": "7F87BA9C4BB26BC6621DF422443383B9F023C506C41379055430ED3CF28ECA6A"
+  },
+  {
+    "Path": "src\\lib\\three\\residence-materials.ts",
+    "Hash": "0F335708A81685B5923BFFF17119879BC14F859A8B4E1056BD080BB8765631E5"
+  },
+  {
+    "Path": "src\\lib\\three\\residence-materialization.ts",
+    "Hash": "3879DDAB8A0C6D7407B32A0B4C3FC94D2061E90A9B8908B1B8CDAA6DEE96C424"
+  },
+  {
+    "Path": "src\\lib\\three\\residence-lines.ts",
+    "Hash": "CFF933225CCEC4AFB6AD1140622591CBF116E916B57ABEB14144CB6B62ECED2D"
+  },
+  {
+    "Path": "src\\lib\\three\\residence-landscape.ts",
+    "Hash": "7C3E385BBC8EB64E2F86D3B4195C9F719B68CAC40862AD4708E72AE703DDA13E"
+  },
+  {
+    "Path": "src\\lib\\three\\residence-geometry.ts",
+    "Hash": "974A8BCCBD3F888899BD1C257BB4E86F15A3F51436B4B59F4632FE6CDA89D9BC"
+  },
+  {
+    "Path": "src\\lib\\three\\residence-genesis.ts",
+    "Hash": "0D96B8E68D899C3809A9BFBB8FDE1358A697B5832498DE67A985C8F710E7AA88"
+  },
+  {
+    "Path": "src\\lib\\three\\residence-formation.ts",
+    "Hash": "8EF204FEF4B3D371F73A7125214D95F51939CDBF676A25C1FACA1C62C3ADB74E"
+  },
+  {
+    "Path": "src\\lib\\three\\residence-environment.ts",
+    "Hash": "2DDA070335858391837A6639EA38EA1A67C960EA71936AB1779E0DD6FCF5E6C2"
+  },
+  {
+    "Path": "src\\lib\\three\\residence-cinematic.ts",
+    "Hash": "83534AE6BD238D8ABD2DC873405A362B0E5EC8AA0E9F455C35E56909A4258BA4"
+  },
+  {
+    "Path": "src\\lib\\three\\residence-choreography.ts",
+    "Hash": "60E50FB08F88B04140D6909DCE3B66390C227C94E58EE4053145E2605D37008D"
+  },
+  {
+    "Path": "src\\lib\\three\\residence-camera.ts",
+    "Hash": "57A72156EF6BA036EAE7BFA06790578FB321224E3AD69BD39CEA630298C59E78"
+  },
+  {
+    "Path": "src\\lib\\three\\residence-art.ts",
+    "Hash": "2B51037E6B5A1BABB480B28E7894288D40C39F3550D8A083A7A0E3FA4F45944A"
+  },
+  {
+    "Path": "src\\lib\\three\\residence-art-shaders.ts",
+    "Hash": "3A6BFACCE391D0D1E6E0D0F61D0B6D3E615F20A75CF556DBC8E98542C61952F2"
+  },
+  {
+    "Path": "src\\lib\\three\\residence-art-presets.ts",
+    "Hash": "179E981F6B27F0B12ACF7BD69CFDBEBD621715E5AAEA5DAC8330AC3ACEA8F42A"
+  },
+  {
+    "Path": "src\\lib\\three\\residence-architecture.ts",
+    "Hash": "20BC7E2D86535491EB34C8D3D9C125EE5AE8DB0F7FCCF7235305C79AC0E3D243"
+  },
+  {
+    "Path": "src\\lib\\three\\public-residence-presentation.ts",
+    "Hash": "4F546F02DBCC6FCE0B5566F2F6A7B602E043F2959BC42248FB347E363073EAAF"
+  },
+  {
+    "Path": "src\\lib\\three\\landscape-refinement.ts",
+    "Hash": "8DB5171B37EAC4FAB746972A9AAEA439D5251178D81F6DEC75574E25B75BED07"
+  },
+  {
+    "Path": "src\\lib\\site-interactions.ts",
+    "Hash": "5DF42C5CAB9584897A149AFCDC273285821A2099F0B41BB917BFCD361C8D2CB4"
+  },
+  {
+    "Path": "public\\environments\\README.md",
+    "Hash": "54EDD5D5EB2CC523300D2CF179CDDB69A37C09844449B0F0AE4584F35D16406D"
+  },
+  {
+    "Path": "public\\environments\\evening_museum_courtyard_1k.hdr",
+    "Hash": "B93BF3411CF3BDC459E2E6D942E14D64061F1D3F1FFA39A76DAB3893F1DE4AD1"
+  },
+  {
+    "Path": "src\\lib\\motion\\config.ts",
+    "Hash": "5A39B3FAD87548FA4B696B95FB49CF2C19D9CBFACDFFAAB2318CF2B0CDFADAE7"
+  },
+  {
+    "Path": "src\\lib\\motion\\studio.ts",
+    "Hash": "CAA2A293B486DC0A177D182C1C7FD0369EE873E04C11F8FAEAA3BCDE7C198C0D"
+  },
+  {
+    "Path": "src\\lib\\motion\\specialties.ts",
+    "Hash": "CF78C37AF34AB226771F4BEF8766BBECC7568559DA6664FA6A786174727BFC78"
+  },
+  {
+    "Path": "src\\lib\\hero.ts",
+    "Hash": "158DD0E4337ED2A231BD39860A60F6A61A2CE6E1C1DD66E96DF551D0079A4C9E"
+  },
+  {
+    "Path": "src\\lib\\motion\\projects.ts",
+    "Hash": "234DC70DBD9967FF6A2E770F3D55A067E775463593CCF1AC834A45680CFF12B5"
+  },
+  {
+    "Path": "src\\lib\\motion\\process.ts",
+    "Hash": "8E72686611C13F090E0B717EB08492407FF8BB5BAE4C3A99BD19CADC16E5690C"
+  },
+  {
+    "Path": "src\\lib\\hero-config.ts",
+    "Hash": "FCA5F4197086490E0927DE8032A4D8A4CEC93F1FDB37A9D8A64BF75532321725"
+  },
+  {
+    "Path": "src\\lib\\motion\\contact.ts",
+    "Hash": "ABAEFEBECE06A6D071BA4A979CAF5EC82E69783BC722CFCF9C1E1D8292575C16"
+  },
+  {
+    "Path": "src\\data\\site.ts",
+    "Hash": "0F17C204F465B54B3DF317E0897FF03CB27CE112F517807BBFB2A50BD8ECB97F"
+  },
+  {
+    "Path": "src\\layouts\\BaseLayout.astro",
+    "Hash": "EFD55E95271126FBF5EB69E3A116B56ED9A3A6DCD7B6ACA12511AE4F6BB6BA44"
+  },
+  {
+    "Path": "public\\images\\specialties\\vertice-especialidade-interiores.webp",
+    "Hash": "0247E3D01CC860CC6A203D1EDB55127769B1545D6C5A67AE1A906432FAF9CEF0"
+  },
+  {
+    "Path": "public\\images\\specialties\\vertice-especialidade-construcao.webp",
+    "Hash": "0E29D6F29BCB6A7FE869BECB3263240A270E41C9E2CE86D3F77034011B20D755"
+  },
+  {
+    "Path": "public\\images\\specialties\\vertice-especialidade-arquitetura.webp",
+    "Hash": "9BDE25BD1B21CA2F5B2A1E03FB7791249E64D92F875B06E4E2EB80BE3AC023B5"
+  },
+  {
+    "Path": "public\\images\\hero\\genesis-portrait.webp",
+    "Hash": "C82F4BD5BA7F9EBECC54E8ACEEC10793A7CBBA2E4BB592068B6C9EDE458A744B"
+  },
+  {
+    "Path": "public\\images\\hero\\genesis-1920.webp",
+    "Hash": "8D2CFEE713C922E8EE357AB9C86EB5E5DAE3916EA59B3679640919B4E33ACFAE"
+  },
+  {
+    "Path": "public\\images\\hero\\genesis-1280.webp",
+    "Hash": "B988FF9478E83C9268BF2417FB38B6BAA915DDC1CE0704DE0D2EB4C10D9608FB"
+  },
+  {
+    "Path": "public\\images\\hero\\genesis-square.webp",
+    "Hash": "E2F72FA7EABD6CD4898A76C7ACD84C5AE94D4D88EB40FBA4C62129695D7601C3"
+  },
+  {
+    "Path": "public\\images\\hero\\genesis-tablet.webp",
+    "Hash": "82D38CE3E924F1DDBB296CC089EF5ADE842516708BCD5F6AECD46DA860F68D99"
+  },
+  {
+    "Path": "public\\images\\hero\\genesis-wide.webp",
+    "Hash": "A2B5D4FD8343E94A1B7EF5CA5E405A38A8F70850BF474932844801BD490F6156"
+  },
+  {
+    "Path": "public\\images\\projects\\vertice-arquitetura-640.webp",
+    "Hash": "514A9CE73A7ABCF26AF8FC83117D6F37E23809C15EA1D19CBD44EE26E8260448"
+  },
+  {
+    "Path": "public\\images\\brand\\vertice-emblema.png",
+    "Hash": "64650B7BF9B69517B3F3F3B8636EA0F457A3B8F67D1BD1AEF7F6247848BC0518"
+  },
+  {
+    "Path": "public\\images\\projects\\vertice-interiores.webp",
+    "Hash": "DAA718C8558DFFA66C7A3890F55DD4B549B7D62B34C652386661513EB913CC67"
+  },
+  {
+    "Path": "public\\images\\projects\\vertice-interiores-640.webp",
+    "Hash": "E34D946595983835ECCA790AA2FFE08B04A77E08E83F18B31CBBF4D7DD7328C1"
+  },
+  {
+    "Path": "public\\images\\projects\\vertice-construcao.webp",
+    "Hash": "EAFA71753CDC2B8094845856C58FFF01C59406BECCD502A32E031AA8C13EF9B2"
+  },
+  {
+    "Path": "public\\images\\projects\\vertice-construcao-640.webp",
+    "Hash": "85B44698465C64443B91BD432C440B4B2EB91B346D5B78E3CB89F935E9C6C729"
+  },
+  {
+    "Path": "public\\images\\projects\\vertice-arquitetura.webp",
+    "Hash": "1E8A13C3F0F9DF8BC874C29C0DD81AAF23B0EAD071CD78EF2F3D303A74366E06"
+  },
+  {
+    "Path": "public\\images\\hero\\wireframe-768.webp",
+    "Hash": "90DE8F40553434FF85DA7C242BC6DA704503B448CA73C3513567A6B1382C2D83"
+  },
+  {
+    "Path": "public\\images\\hero\\wireframe-1672.webp",
+    "Hash": "8AF47683BAA6786F8B32B8D83D918DBED1617E1359E6F42B9308543DFF682CC3"
+  },
+  {
+    "Path": "public\\images\\hero\\wireframe-1280.webp",
+    "Hash": "3165558F91800EDD1E72DE2F7F7C2E5964EF17CD0650F50A92E6891D94863B68"
+  },
+  {
+    "Path": "public\\images\\hero\\residence-768.webp",
+    "Hash": "210048A618DC698330033FF8672D73E443235B17DB940787C50655B5415CE8EE"
+  },
+  {
+    "Path": "public\\images\\hero\\residence-1672.webp",
+    "Hash": "7E6A455408F1CEECAF31A0A99615E7641722653738475AFFE49CFE8E3BB5860B"
+  },
+  {
+    "Path": "public\\images\\hero\\residence-1280.webp",
+    "Hash": "DFD6B30A56A57D2FCB48CE11689C59407D1F95B36135A6530F7EFDE614CE0A5D"
+  },
+  {
+    "Path": "public\\images\\process\\frame-01.webp",
+    "Hash": "0FA7C0F5BC14310DD074A03D2C242AFC124F71179F7E8BAF336B1933BA8EC6D6"
+  },
+  {
+    "Path": "public\\images\\process\\frame-00.webp",
+    "Hash": "E8A0C37835592B4E8AD5C38F259184A717584F2E3E0C6A11CEFE35E75A129D7D"
+  },
+  {
+    "Path": "public\\images\\process\\frame-02.webp",
+    "Hash": "906483DD59601D8E1EBA6C27EC05CD5472A5D3C133D0E93BF4B6D0FE735ED0BD"
+  },
+  {
+    "Path": "public\\images\\process\\frame-03.webp",
+    "Hash": "1CF235FFDAE9B3A37A9D22738A35ECC8083F0F471C8A819586C6156610369A42"
+  },
+  {
+    "Path": "src\\components\\ui\\MediaPlaceholder.astro",
+    "Hash": "2D6254059B158555224787F231FF3DC91D04D82085D25CA29BBD8A478FB18948"
+  },
+  {
+    "Path": "public\\images\\process\\frame-05.webp",
+    "Hash": "A20F10C082680510AACA7D4558C1216877313051C9526A78AA3BA4DCB2FF2F7C"
+  },
+  {
+    "Path": "public\\images\\process\\frame-04.webp",
+    "Hash": "E0F7AC70A9687009CDB1DAD49177EC39750EF34A5522175167B8F82564D03C58"
+  },
+  {
+    "Path": "public\\images\\process\\frame-07.webp",
+    "Hash": "07252989F3184E83A0883E4951277A6225CBE1BE04CDAD5ACB701BBAD9BDE878"
+  },
+  {
+    "Path": "public\\images\\process\\frame-06.webp",
+    "Hash": "971F036EC3019F7A327C9584AE62D9AE56469150C689ABB5CCF6D736B8F985EC"
+  },
+  {
+    "Path": "public\\images\\process\\frame-08.webp",
+    "Hash": "871E0A29E33471BF169DD660DD8E1B733CE9FCB0F49621AD59BD290B54F8ACAB"
+  },
+  {
+    "Path": "public\\images\\process\\frame-09.webp",
+    "Hash": "F411A3E485EB6FBF7C2CED43610A6D6FE2DE8A3F9C9F8FEF13674AB45A743F8F"
+  },
+  {
+    "Path": "public\\images\\process\\frame-31.webp",
+    "Hash": "1C2639697C3433135BF355E5C6171510D3F25FCF0897DEC2DCD2E1C7FAECBE75"
+  },
+  {
+    "Path": "public\\images\\process\\frame-30.webp",
+    "Hash": "1C2639697C3433135BF355E5C6171510D3F25FCF0897DEC2DCD2E1C7FAECBE75"
+  },
+  {
+    "Path": "public\\images\\process\\frame-29.webp",
+    "Hash": "1C2639697C3433135BF355E5C6171510D3F25FCF0897DEC2DCD2E1C7FAECBE75"
+  },
+  {
+    "Path": "public\\images\\process\\frame-28.webp",
+    "Hash": "1C2639697C3433135BF355E5C6171510D3F25FCF0897DEC2DCD2E1C7FAECBE75"
+  },
+  {
+    "Path": "public\\images\\process\\frame-27.webp",
+    "Hash": "96DA058C11CBE19E4BC85A4F973C7B15F4E4BD1868BAF82B5CC3840987B2475A"
+  },
+  {
+    "Path": "public\\images\\process\\frame-18.webp",
+    "Hash": "FE919D89ED2527E637649BB371C195C6C56B4F21776A2B0D4988BF033E68B944"
+  },
+  {
+    "Path": "public\\images\\process\\frame-26.webp",
+    "Hash": "C3DB118AAD78A50F9718668E221F7E30EFC7F9857B6BB9D342EB14BE1622DC29"
+  },
+  {
+    "Path": "public\\images\\process\\frame-17.webp",
+    "Hash": "C3B2CC4466907DDF2CFB8F58EBAA87419F1D71AC3C76146192567171CC53B3F5"
+  },
+  {
+    "Path": "public\\images\\process\\frame-25.webp",
+    "Hash": "22112F7F9A6B7854FEC7178940596432AC9A7188F457DE83A38261077C714961"
+  },
+  {
+    "Path": "public\\images\\process\\frame-16.webp",
+    "Hash": "EB712C312EB24867567FF79161A626A54D1280C3773925F291C8507040B24EBB"
+  },
+  {
+    "Path": "public\\images\\process\\frame-24.webp",
+    "Hash": "09729C8D3198AAC5CAB70F35BD040AE21D01008AECEFACEB890F0FA05ED855AB"
+  },
+  {
+    "Path": "public\\images\\process\\frame-15.webp",
+    "Hash": "B14A0FF1A5B0465D4472888C658A4B83FA876E65DD0BEB1F79F9293092B51A26"
+  },
+  {
+    "Path": "public\\images\\process\\frame-23.webp",
+    "Hash": "53B7EC27F33D9F20866C971A77E1A995FDA979F1A9BC354010897C5256311D07"
+  },
+  {
+    "Path": "public\\images\\process\\frame-14.webp",
+    "Hash": "47051DDE9CC0A8D0277ED190562629BED3F192CEC81EA0BDB74FBAC8B33E2B34"
+  },
+  {
+    "Path": "public\\images\\process\\frame-22.webp",
+    "Hash": "8D53EB0FF9493810F3AA83AB8409F764FF360BB338FCB5A2FC34532B5CDDC11B"
+  },
+  {
+    "Path": "public\\images\\process\\frame-21.webp",
+    "Hash": "1ECAD8EC1679B2F42FEF2E008DCE3DA08D6D0EA43859E70A02DB2E6C7D1AEFAC"
+  },
+  {
+    "Path": "public\\images\\process\\frame-13.webp",
+    "Hash": "B6A2592D1367BE9DC36EF164735A3B5512E0AB04B5F2ED84C58118E479CD3855"
+  },
+  {
+    "Path": "public\\images\\process\\frame-20.webp",
+    "Hash": "CBF07B627CED1E8B67B3644D5B7E5DFD804A393B1CC1E7DE7B71C2E073D7FEAB"
+  },
+  {
+    "Path": "public\\images\\process\\frame-12.webp",
+    "Hash": "EEB6F4041478489BD179491D60B75CC25ED854FD2A144587A193B2115573BCE1"
+  },
+  {
+    "Path": "public\\images\\process\\frame-19.webp",
+    "Hash": "B5D255408115F0324BABCD67655FC4F4CCEA02579A1806F3EA5D076B1B945FC1"
+  },
+  {
+    "Path": "public\\images\\process\\frame-11.webp",
+    "Hash": "64FD40E57F47A63A8975ADC14F83BD678DA4230D17BC08A6AFE0BB8340C2D234"
+  },
+  {
+    "Path": "public\\images\\process\\frame-10.webp",
+    "Hash": "04C0946AAD1FB41BADD952C5BBAC795252928AB8472684A01255C6A950681D93"
+  },
+  {
+    "Path": "src\\components\\sections\\Studio.astro",
+    "Hash": "4D734C9F094902B8BAF42F68FE3CADE5D6A1D9E6072EDD59A434B4F099D438AF"
+  },
+  {
+    "Path": "src\\components\\sections\\Specialties.astro",
+    "Hash": "530BD6C4EBE40F32F1822785612CBFE939B2B139E9F4D9A8F37644F2064DAD30"
+  },
+  {
+    "Path": "src\\components\\sections\\Projects.astro",
+    "Hash": "7F83B7CD9BAE9AA1AB3809F620EA9E6A12E7D55396D65863FADDF2A3FA41DE5E"
+  },
+  {
+    "Path": "src\\components\\sections\\Process.astro",
+    "Hash": "CE80B938EDCB9C46C84369403375821A76DD5DCE9DC8B315C0A244393190825D"
+  },
+  {
+    "Path": "src\\components\\sections\\Hero.astro",
+    "Hash": "59D887E46F721D196252ADED8F9C79FDE24C3FB561CC2EC1EDAF18372CC0B616"
+  },
+  {
+    "Path": "src\\components\\sections\\Header.astro",
+    "Hash": "B7D30B17806DC08340D3639B931F6DDBCCD4B29DB3062D2BC34B629F9FBD4A8A"
+  },
+  {
+    "Path": "src\\components\\sections\\Contact.astro",
+    "Hash": "3187EFDF3537EA4234129FE9920382026436C742159EE62A2CC7AFEC0651846F"
+  },
+  {
+    "Path": "src\\components\\three\\useResidenceVisibility.ts",
+    "Hash": "3FFA9E4E58304FF722243036F1A525197C336AB347F68EBDDA973DE67309D4C9"
+  },
+  {
+    "Path": "src\\components\\three\\ResidenceViewer.tsx",
+    "Hash": "099C282FD3B30ED9CA1BD9117579C9D1A65CCE9FF81AE3468C26419B7BDE3276"
+  },
+  {
+    "Path": "src\\components\\three\\ResidenceStudy.tsx",
+    "Hash": "114CCD514426F365956438485DA2A3F91E35B0D1BAD4AD8EC6B0AF1E2EC480A6"
+  },
+  {
+    "Path": "src\\components\\three\\ResidenceSetting.tsx",
+    "Hash": "89F04C91F27949380E10544C13B5A69C723D33B276BFB139B01B2F63C3BE9C4F"
+  },
+  {
+    "Path": "src\\components\\three\\ResidenceRenderBudget.tsx",
+    "Hash": "10D9228F96C7DCFED902C017AB4CFC6685E546B377E3723DBFC32F0C3A87DFFC"
+  },
+  {
+    "Path": "src\\components\\three\\ResidencePerformance.tsx",
+    "Hash": "EEFA10ED65341777CACD4965F149C129658A57464D18C8C822335F17DDCED779"
+  },
+  {
+    "Path": "src\\components\\three\\ResidenceModel.tsx",
+    "Hash": "AFA5E52EA0B13F880A2EA1F317522457B2560F318AFECC16CD2F84409C5E4A71"
+  },
+  {
+    "Path": "src\\components\\three\\ResidenceGenesis.tsx",
+    "Hash": "3BEDB3474E8954AF979FD2E6F9D6D33A6164FBBC68FE96CE29244006238AF020"
+  },
+  {
+    "Path": "src\\components\\three\\ResidenceEnvironment.tsx",
+    "Hash": "AC7D484692B578B87BDBB46C7BA45E3B2E5A84EADF9A289BC6F5E2F3E29C633E"
+  },
+  {
+    "Path": "src\\components\\three\\ResidenceDiagnostics.tsx",
+    "Hash": "DED25675B4F3CEA6BCDB449808C9FA10725F90DDD9AF63BE25615B1B299F4D5B"
+  },
+  {
+    "Path": "src\\components\\three\\ResidenceContext.tsx",
+    "Hash": "CD31B11EC528BB09B3B623D68F716603E4D8D5D6D5D4160F9FC5E28A041B314A"
+  },
+  {
+    "Path": "src\\components\\three\\ResidenceCinematic.tsx",
+    "Hash": "0AD3F886EDC205A261569827734E84D616A72EF859C3212458D9FB60B9DA204D"
+  },
+  {
+    "Path": "src\\components\\three\\ResidenceCanvas.tsx",
+    "Hash": "65DD21D607B35119031E0326B61F371D7A03265758FB25A7CF9C830E68AF98C2"
+  },
+  {
+    "Path": "src\\components\\three\\ResidenceCameraChoreography.tsx",
+    "Hash": "EB039EB4A454794CC9B1D45B9DDE94493FE60145949CFDAA22501A9F1DD95C65"
+  },
+  {
+    "Path": "src\\components\\three\\ResidenceArtDirection.tsx",
+    "Hash": "6C04C70A6FCE42E47E451F3CAA33DD1B71727A4F201444A3183127A888E1C765"
+  },
+  {
+    "Path": "src\\components\\three\\ResidenceArchitecturalEnvironment.tsx",
+    "Hash": "E7ADE53F20E6BC70937391161DF4CC1633DF0481B40C9FA728378051CCB29F8C"
+  },
+  {
+    "Path": "src\\components\\three\\residence.module.scss",
+    "Hash": "06D2C7AB5648159F0D8F949AFB18E82D4075016FA2FE32A05517E86C44348895"
+  },
+  {
+    "Path": "src\\components\\three\\PublicResidencePresentation.tsx",
+    "Hash": "54E8BF5B03485EF1FA603D2D2155741E80CDC97EFF7B7D06CCA542BE4CFA4C08"
+  },
+  {
+    "Path": "src\\components\\three\\PublicResidenceCanvas.tsx",
+    "Hash": "3EC3B4730078BE669A81DB761A0217CF8559E3A6255B65354F0BED91E6FB0192"
+  },
+  {
+    "Path": "src\\components\\three\\public-study.module.scss",
+    "Hash": "24BFD429C452AD97A687447AC372D2CB9BFBBDC59ED5C98820925B7D534DC6A1"
+  },
+  {
+    "Path": "src\\components\\three\\performance.module.scss",
+    "Hash": "74E868A213BB8B1ED968E30C1A774ACD59AC4D6D2C3CFFA4A5A616F4E03B0A58"
+  },
+  {
+    "Path": "src\\components\\three\\HeroScene.tsx",
+    "Hash": "7A11695647FCA4EACAD2056416262C22C338A0A8FDCFB9308BED9DC9346D0363"
+  }
+]

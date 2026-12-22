@@ -65,7 +65,7 @@
       "growing": 0
     }
   ],
-  "cpuUpdateMs": 0.32213733333333344,
+  "cpuUpdateMs": 0.26485866666666663,
   "checks": [
     "404 original component IDs",
     "all stages reversible",

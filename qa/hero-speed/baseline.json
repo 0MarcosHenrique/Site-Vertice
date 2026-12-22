@@ -1,0 +1,56 @@
+{
+  "browser": "159.0.8154.113",
+  "expectedMs": 13000,
+  "cases": [
+    {
+      "name": "desktop",
+      "action": "play",
+      "activeMs": 13003.900000000373,
+      "events": [
+        {
+          "state": "loading",
+          "at": 567.5999999996275
+        },
+        {
+          "state": "ready",
+          "at": 4229.299999999814
+        },
+        {
+          "state": "playing",
+          "at": 4231.5999999996275
+        },
+        {
+          "state": "complete",
+          "at": 17235.5
+        }
+      ],
+      "errors": [],
+      "image": "qa/hero-speed/before-desktop.png"
+    },
+    {
+      "name": "mobile",
+      "action": "play",
+      "activeMs": 12999.299999999814,
+      "events": [
+        {
+          "state": "loading",
+          "at": 87.09999999962747
+        },
+        {
+          "state": "ready",
+          "at": 861.8999999994412
+        },
+        {
+          "state": "playing",
+          "at": 864
+        },
+        {
+          "state": "complete",
+          "at": 13863.299999999814
+        }
+      ],
+      "errors": [],
+      "image": "qa/hero-speed/before-mobile.png"
+    }
+  ]
+}

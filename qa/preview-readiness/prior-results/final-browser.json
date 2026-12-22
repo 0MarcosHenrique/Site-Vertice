@@ -1,0 +1,88 @@
+{
+  "layouts": [
+    {
+      "width": 360,
+      "height": 800,
+      "returnHome": true,
+      "overflow": false,
+      "navigation": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "returnHome": true,
+      "overflow": false,
+      "navigation": true
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "returnHome": true,
+      "overflow": false,
+      "navigation": true
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "returnHome": true,
+      "overflow": false,
+      "navigation": true
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "returnHome": true,
+      "overflow": false,
+      "navigation": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "returnHome": true,
+      "overflow": false,
+      "navigation": true
+    }
+  ],
+  "motion": [
+    {
+      "id": "estudio",
+      "reverse": true,
+      "stop": true,
+      "exit": true,
+      "reload": true
+    },
+    {
+      "id": "projetos",
+      "reverse": true,
+      "stop": true,
+      "exit": true,
+      "reload": true
+    },
+    {
+      "id": "specialties-sequence",
+      "reverse": true,
+      "stop": true,
+      "exit": true,
+      "reload": true
+    },
+    {
+      "id": "process-sequence",
+      "reverse": true,
+      "stop": true,
+      "exit": true,
+      "reload": true
+    },
+    {
+      "id": "contact-portal",
+      "reverse": true,
+      "stop": true,
+      "exit": true,
+      "reload": true
+    }
+  ],
+  "errors": [],
+  "failedRequests": [],
+  "smoothReturn": true,
+  "mobileMotion": true,
+  "noScript": true
+}

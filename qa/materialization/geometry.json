@@ -47,7 +47,7 @@
       "partial": 0
     }
   ],
-  "cpuMs": 0.2730646666666667,
+  "cpuMs": 0.23482133333333327,
   "checks": [
     "metadata derived from existing components",
     "initial/final endpoints",

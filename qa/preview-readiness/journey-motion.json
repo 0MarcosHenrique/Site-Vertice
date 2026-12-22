@@ -1,0 +1,17 @@
+{
+  "browser": "159.0.8154.113",
+  "motion": "no-preference",
+  "cases": [],
+  "errors": [],
+  "httpErrors": [],
+  "abortedRequests": [],
+  "failure": {
+    "message": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded.",
+    "url": "http://127.0.0.1:4322/#inicio",
+    "state": {
+      "scrollY": 9750,
+      "hero": "complete",
+      "bodyHeight": 10754
+    }
+  }
+}
