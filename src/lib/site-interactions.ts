@@ -3,6 +3,7 @@ import { initializeStudio } from '@/lib/motion/studio';
 import { initializeProjects } from '@/lib/motion/projects';
 import { initializeSpecialties } from '@/lib/motion/specialties';
 import { initializeProcess } from '@/lib/motion/process';
+import { initializeContact } from '@/lib/motion/contact';
 
 function initialize() {
 const listeners = new AbortController();
@@ -13,9 +14,10 @@ const disposeStudio = initializeStudio(signal);
 const disposeProjects = initializeProjects(signal);
 const disposeSpecialties = initializeSpecialties(signal);
 const disposeProcess = initializeProcess(signal);
+const disposeContact = initializeContact(signal);
 
 return () => {
-  disposeProcess(); disposeSpecialties(); disposeStudio(); disposeHeader(); disposeProjects(); listeners.abort(); document.body.style.overflow = '';
+  disposeContact(); disposeProcess(); disposeSpecialties(); disposeStudio(); disposeHeader(); disposeProjects(); listeners.abort(); document.body.style.overflow = '';
 };
 }
 let cleanup = initialize();
