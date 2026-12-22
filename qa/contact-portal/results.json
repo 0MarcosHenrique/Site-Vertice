@@ -1,0 +1,28 @@
+{
+  "results": [
+    {
+      "width": 1440,
+      "reverse": true,
+      "reload": true,
+      "pending": true,
+      "reduced": true
+    },
+    {
+      "width": 768,
+      "reverse": true,
+      "reload": true,
+      "pending": true,
+      "reduced": true
+    },
+    {
+      "width": 390,
+      "reverse": true,
+      "reload": true,
+      "pending": true,
+      "reduced": true
+    }
+  ],
+  "fixture": "reserved .test address only",
+  "footerPreserved": true,
+  "errors": []
+}
