@@ -132,7 +132,10 @@ try {
   assert.equal(await noScript.locator('.specialty-scene').count(), 3);
   await noScript.locator('#contato .contact-cta').click();
   await noScript.waitForURL('**/#inicio');
-  await noScript.waitForFunction(() => scrollY < 2);
+  // Native smooth scrolling still works without page JavaScript. Avoid
+  // an injected requestAnimationFrame poll in this disabled-script context.
+  await noScript.waitForTimeout(3000);
+  assert.ok(await noScript.evaluate(() => scrollY < 2));
   await noScript.close();
   report.noScript = true;
 
