@@ -1,4 +1,7 @@
 {
   "files": 139,
-  "changed": []
+  "changed": [
+    "src/lib/motion/specialties.ts",
+    "src/lib/motion/contact.ts"
+  ]
 }

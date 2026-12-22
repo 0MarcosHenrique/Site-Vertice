@@ -1,17 +1,42 @@
 {
   "browser": "159.0.8154.113",
   "motion": "no-preference",
-  "cases": [],
+  "cases": [
+    {
+      "width": 1440,
+      "height": 900,
+      "deviceScaleFactor": 1,
+      "specialtiesRevealed": true,
+      "restorePixelDifference": 0,
+      "passed": [
+        "menu and anchors",
+        "gallery and specialty images",
+        "conceptual labels",
+        "site → viewer → site",
+        "keyboard and zoom",
+        "restored scene",
+        "final return",
+        "public query isolation"
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "deviceScaleFactor": 2,
+      "restorePixelDifference": 0,
+      "passed": [
+        "menu and anchors",
+        "gallery and specialty images",
+        "conceptual labels",
+        "site → viewer → site",
+        "keyboard and zoom",
+        "restored scene",
+        "final return",
+        "public query isolation"
+      ]
+    }
+  ],
   "errors": [],
   "httpErrors": [],
-  "abortedRequests": [],
-  "failure": {
-    "message": "TimeoutError: page.waitForFunction: Timeout 20000ms exceeded.",
-    "url": "http://127.0.0.1:4322/#inicio",
-    "state": {
-      "scrollY": 9750,
-      "hero": "complete",
-      "bodyHeight": 10754
-    }
-  }
+  "abortedRequests": []
 }

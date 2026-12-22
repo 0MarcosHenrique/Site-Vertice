@@ -1,0 +1,16 @@
+{
+  "npm": {
+    "check": 0,
+    "build": 0
+  },
+  "checksPassed": 15,
+  "heroDesktopMs": 8667.300000000745,
+  "heroMobileMs": 8668,
+  "heroCases": 8,
+  "normalJourneys": 2,
+  "reducedJourneys": 2,
+  "normalConsoleErrors": [],
+  "normalHttpErrors": [],
+  "delayedImageReturnY": 0,
+  "deployed": false
+}
