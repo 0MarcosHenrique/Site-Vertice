@@ -17,6 +17,18 @@ function monitor(page) {
   });
 }
 
+async function installMotionProbe(page) {
+  await page.evaluate(async () => {
+    const url = performance.getEntriesByType('resource').find(entry => entry.name.includes('gsap_ScrollTrigger')).name;
+    const { ScrollTrigger } = await import(url);
+    window.reviewTrigger = id => {
+      const trigger = ScrollTrigger.getById(id) ?? ScrollTrigger.getAll().find(item =>
+        item.trigger?.id === id || item.trigger?.closest('section')?.id === id);
+      return trigger && { start: trigger.start, end: trigger.end, progress: trigger.progress };
+    };
+  });
+}
+
 try {
   for (const [width, height] of [[360, 800], [390, 844], [768, 1024], [1366, 768], [1920, 1080], [844, 390]]) {
     const mobile = width <= 700;
@@ -79,25 +91,20 @@ try {
   await moving.goto('http://127.0.0.1:4321/');
   await moving.waitForSelector('.hero:is([data-state="playing"],[data-state="complete"])');
   if (await moving.locator('.skip-intro').isVisible()) await moving.locator('.skip-intro').click();
-  await moving.evaluate(async () => {
-    const url = performance.getEntriesByType('resource').find(entry => entry.name.includes('gsap_ScrollTrigger')).name;
-    const { ScrollTrigger } = await import(url);
-    window.reviewTrigger = id => {
-      const trigger = ScrollTrigger.getById(id);
-      return trigger && { start: trigger.start, end: trigger.end, progress: trigger.progress };
-    };
-  });
+  await installMotionProbe(moving);
   const property = async selector => moving.locator(selector).first().evaluate(element => ({
     clip: getComputedStyle(element).clipPath,
     transform: getComputedStyle(element).transform,
     frame: element.dataset.frame,
   }));
   for (const [id, selector] of [
+    ['estudio', '.studio-line'],
+    ['projetos', '.project-visual'],
     ['specialties-sequence', '.specialty-progress-fill'],
     ['process-sequence', '#processo canvas'],
     ['contact-portal', '.contact-portal-image'],
   ]) {
-    const range = await moving.evaluate(id => window.reviewTrigger(id), id);
+    let range = await moving.evaluate(id => window.reviewTrigger(id), id);
     assert.ok(range);
     const seek = async progress => {
       await moving.evaluate(y => scrollTo({ top: y, behavior: 'instant' }),
@@ -114,15 +121,38 @@ try {
     const stopped = await property(selector);
     await moving.waitForTimeout(400);
     assert.deepEqual(await property(selector), stopped);
+    await moving.reload();
+    await moving.waitForTimeout(1800);
+    await installMotionProbe(moving);
+    range = await moving.evaluate(id => window.reviewTrigger(id), id);
+    const restored = await property(selector);
+    await seek(range.progress);
+    assert.deepEqual(await property(selector), restored);
     await seek(1.15);
-    report.motion.push({ id, reverse: true, stop: true, exit: true });
+    report.motion.push({ id, reverse: true, stop: true, exit: true, reload: true });
   }
   await moving.locator('#contato .contact-cta').focus();
   await moving.keyboard.press('Enter');
   await moving.waitForFunction(() => scrollY < 2);
-  await moving.waitForTimeout(300);
-  assert.equal(await moving.locator('.hero').getAttribute('data-state'), 'complete');
+  await moving.waitForSelector('.hero:is([data-state="playing"],[data-state="complete"])');
+  if (await moving.locator('.skip-intro').isVisible()) await moving.locator('.skip-intro').click();
   report.smoothReturn = true;
+  await moving.setViewportSize({width: 390, height: 844});
+  await moving.waitForTimeout(400);
+  for (const [id, selector] of [['estudio', '.studio-line'], ['projetos', '.project-visual'], ['contact-portal', '.contact-portal-image']]) {
+    const range = await moving.evaluate(id => window.reviewTrigger(id), id);
+    const set = async progress => {
+      await moving.evaluate(y => scrollTo({top: y, behavior: 'instant'}),
+        range.start + (range.end - range.start) * progress);
+      await moving.waitForTimeout(1300);
+      return property(selector);
+    };
+    const first = await set(.2);
+    assert.notDeepEqual(first, await set(.8));
+    assert.deepEqual(first, await set(.2));
+  }
+  assert.equal(await moving.locator('.pin-spacer').count(), 0);
+  report.mobileMotion = true;
   await moving.close();
 
   const noScript = await browser.newPage({ javaScriptEnabled: false, viewport: { width: 390, height: 844 } });

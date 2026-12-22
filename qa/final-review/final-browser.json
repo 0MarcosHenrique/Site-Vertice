@@ -45,25 +45,41 @@
   ],
   "motion": [
     {
+      "id": "estudio",
+      "reverse": true,
+      "stop": true,
+      "exit": true,
+      "reload": true
+    },
+    {
+      "id": "projetos",
+      "reverse": true,
+      "stop": true,
+      "exit": true,
+      "reload": true
+    },
+    {
       "id": "specialties-sequence",
       "reverse": true,
       "stop": true,
-      "exit": true
+      "exit": true,
+      "reload": true
     },
     {
       "id": "process-sequence",
       "reverse": true,
       "stop": true,
-      "exit": true
+      "exit": true,
+      "reload": true
     },
     {
       "id": "contact-portal",
       "reverse": true,
       "stop": true,
-      "exit": true
+      "exit": true,
+      "reload": true
     }
   ],
   "errors": [],
-  "failedRequests": [],
-  "smoothReturn": true
+  "failedRequests": []
 }
