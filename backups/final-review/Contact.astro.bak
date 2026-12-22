@@ -1,0 +1,36 @@
+---
+import { site, media } from '@/data/site';
+interface Props { contact?: typeof site.contact; }
+const { contact = site.contact } = Astro.props;
+const whatsapp = contact.whatsapp?.replace(/\D/g, '');
+const email = contact.email?.trim();
+const href = whatsapp ? `https://wa.me/${whatsapp}` : email ? `mailto:${email}` : null;
+---
+<section id="contato" class="contact section-pad">
+  <div class="section-label"><span>05 / Vamos conversar</span><span class="rule"></span><span>Novas possibilidades</span></div>
+  <div class="contact-composition" data-contact-state={href ? 'configured' : 'pending'}>
+    <figure class="contact-portal">
+      <div class="contact-portal-image"><img src={media.studio.path} width={media.studio.width} height={media.studio.height}
+        loading="lazy" decoding="async" alt="Imagem conceitual de passagem arquitetônica entre concreto aparente e madeira ripada, iluminada por luz natural." /></div>
+      <span class="portal-edge portal-edge-top" aria-hidden="true"></span>
+      <span class="portal-edge portal-edge-right" aria-hidden="true"></span>
+      <span class="portal-edge portal-edge-bottom" aria-hidden="true"></span>
+      <span class="portal-edge portal-edge-left" aria-hidden="true"></span>
+      <figcaption>Imagem conceitual · Matéria e luz natural</figcaption>
+    </figure>
+    <div class="contact-copy">
+      <h2>O próximo espaço<br />começa com <em>você.</em></h2>
+      <p>Vamos transformar ideias em espaços<br />que expressam quem você é.</p>
+      {href ? <a class="contact-cta" href={href}>Vamos criar juntos <span aria-hidden="true">→</span></a> :
+        <><button class="contact-cta" disabled aria-describedby="contact-pending">Vamos criar juntos <span aria-hidden="true">→</span></button>
+        <p id="contact-pending" class="contact-pending">Canais oficiais de contato em definição.</p></>}
+    </div>
+  </div>
+  {(whatsapp || email || contact.instagram || contact.location) && <div class="contact-channels">
+    {whatsapp && <a href={`https://wa.me/${whatsapp}`}>WhatsApp ↗</a>}
+    {email && <a href={`mailto:${email}`}>E-mail ↗</a>}
+    {contact.instagram && <a href={contact.instagram}>Instagram ↗</a>}
+    {contact.location && <p>{contact.location}</p>}
+  </div>}
+</section>
+<footer class="site-footer"><a href="#inicio" class="wordmark">VÉRTICE.</a><span>Arquitetura · Construção · Interiores</span><a href="#inicio">Voltar ao topo ↑</a><small>Prévia de desenvolvimento · identidade provisória</small></footer>

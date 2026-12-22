@@ -232,7 +232,7 @@ body:has(.hero[data-top]) .site-header::before { opacity: 1; }
 .contact-cta { display: inline-flex; align-items: center; justify-content: space-between; gap: 2rem; margin-top: 2rem; min-height: 52px; padding: .8rem 1.1rem; border: 1px solid #c6b69f; border-radius: 0; color: var(--ivory); background: #141414; font: inherit; font-size: .95rem; font-weight: 500; transition: color 400ms ease, background-color 400ms ease; }
 .contact-cta span { display: block; font-size: 1.3rem; transition: transform 400ms cubic-bezier(.2, 0, .2, 1); }
 .contact-cta:not(:disabled):is(:hover, :focus-visible) { background: var(--ivory); color: #141414; }
-.contact-cta:not(:disabled):is(:hover, :focus-visible) span { transform: translateX(4px); }
+.contact-cta:not(:disabled):is(:hover, :focus-visible) span { transform: translateY(-3px); }
 .contact-cta:focus-visible { outline: 2px solid #e9dfca; outline-offset: 5px; }
 .contact-cta:disabled { color: #c8c5be; border-color: #77736a; cursor: not-allowed; }
 .contact-composition:has(.contact-cta:not(:disabled):is(:hover, :focus-visible)) .contact-portal-image::after { opacity: .16; }
