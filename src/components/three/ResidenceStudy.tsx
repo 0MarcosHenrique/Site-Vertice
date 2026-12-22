@@ -39,7 +39,9 @@ function PublicStudy() {
   }
   const active = state === 'ready' || state === 'loading';
   return <section className={styles.experience} aria-label="Estudo interativo da residência">
+    <p id="study-description" className={styles.description}>Estudo conceitual de uma residência de dois pavimentos, com lajes em balanço, ripados verticais e fachada envidraçada.</p>
     <div className={styles.stage} ref={stage} tabIndex={state === 'ready' ? 0 : -1}
+      role="group" aria-describedby="study-description"
       aria-label="Cena 3D. Arraste para girar. Use mais e menos para zoom ou Home para restaurar."
       onKeyDown={event => {
         if (event.target !== event.currentTarget || state !== 'ready') return;

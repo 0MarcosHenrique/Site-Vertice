@@ -1,0 +1,18 @@
+﻿[
+    {
+        "test":  "hero",
+        "exit":  1
+    },
+    {
+        "test":  "viewer",
+        "exit":  0
+    },
+    {
+        "test":  "recovery",
+        "exit":  0
+    },
+    {
+        "test":  "technical",
+        "exit":  0
+    }
+]

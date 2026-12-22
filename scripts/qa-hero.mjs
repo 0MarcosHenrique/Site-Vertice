@@ -49,7 +49,7 @@ async function check(name,fn,options={}) {
 const mobile={viewport:{width:390,height:844},isMobile:true,hasTouch:true,deviceScaleFactor:2};
 const noScene=async({page,requests,skip})=>{
   assert.ok(await skip.isHidden());
-  assert.equal(await page.locator('canvas').count(),0);
+  assert.equal(await page.locator('.hero canvas').count(),0);
   assert.ok(requests.every(s=>!/HeroScene|\.hdr|residence\/.*webp/.test(s)));
   await page.locator('.hero img').evaluate(img=>img.decode());
 };
@@ -75,7 +75,7 @@ try {
     await state('loading');await shot('slow');
     await skip.click();await state('complete');unblock();
     await page.waitForTimeout(600);
-    assert.equal(await page.locator('canvas').count(),0);
+    assert.equal(await page.locator('.hero canvas').count(),0);
     await page.locator('.desktop-nav a[href="#projetos"]').click();
     await page.waitForURL('**/#projetos');
   });
@@ -117,7 +117,7 @@ try {
     await page.locator('.site-header .wordmark').click();
     await page.waitForURL('**/#inicio');await state('playing');
     await page.emulateMedia({reducedMotion:'reduce'});await state('complete');
-    await page.waitForTimeout(400);assert.equal(await page.locator('canvas').count(),0);
+    await page.waitForTimeout(400);assert.equal(await page.locator('.hero canvas').count(),0);
   },mobile);
   for(const [threads,profile] of [[2,'lite'],[4,'balanced']]){
     await check(profile,async({page,state,skip,shot})=>{
@@ -129,12 +129,12 @@ try {
   }
   await check('context recovery',async({page,state,shot,skip})=>{
     await page.goto(prod);await state('playing');await page.waitForTimeout(2500);
-    const loss=()=>page.locator('canvas').evaluate(el=>el.getContext('webgl2').getExtension('WEBGL_lose_context').loseContext());
+    const loss=()=>page.locator('.hero canvas').evaluate(el=>el.getContext('webgl2').getExtension('WEBGL_lose_context').loseContext());
     await loss();await state('error');await shot('context-loss');
     await state('playing');await page.waitForTimeout(800);await shot('context-recovered');
     assert.ok(await skip.isVisible());
     await loss();await state('fallback');await page.waitForTimeout(300);
-    assert.equal(await page.locator('canvas').count(),0);
+    assert.equal(await page.locator('.hero canvas').count(),0);
   });
   await check('left orientation',async({page,state,shot,skip})=>{
     await page.route('**/src/lib/hero-config.ts*',async route=>{

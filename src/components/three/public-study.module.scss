@@ -1,4 +1,5 @@
 .experience { position: relative; min-height: calc(100svh - 6rem); color: #ede9df; font-family: var(--font-body, sans-serif); }
+.description { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .stage { height: calc(100svh - 16rem); min-height: 20rem; position: relative; overflow: hidden; }
 .stage > div { position: absolute !important; inset: 0; }
 .stage:focus-visible { outline: 1px solid #d4b477; outline-offset: -4px; }
