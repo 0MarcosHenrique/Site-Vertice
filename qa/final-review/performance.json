@@ -1,0 +1,30 @@
+{
+  "browser": "159.0.8154.112",
+  "production": {
+    "gpu": "ANGLE (AMD, AMD Radeon RX 7600 (0x00007480) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "errors": [],
+    "ready": 4442.299999999814,
+    "wait": 3897.9000000003725,
+    "start": 4444.5999999996275,
+    "end": 17446.599999999627,
+    "frames": 1289,
+    "p50": 10,
+    "p95": 10.100000000000364,
+    "meanCalls": 234.5709852598914,
+    "maxCalls": 433,
+    "lastCalls": 293,
+    "peakHeap": 39202267,
+    "idleFrames": 0,
+    "programs": [
+      56,
+      56
+    ],
+    "transfer": 3156487,
+    "encoded": 3148387,
+    "decoded": 4349317,
+    "lcp": 548,
+    "cls": 0,
+    "gzip": 3368980,
+    "br": 3307025
+  }
+}
