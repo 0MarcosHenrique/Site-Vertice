@@ -1,0 +1,13 @@
+---
+import { processSteps } from '@/data/site';
+import MediaPlaceholder from '@/components/ui/MediaPlaceholder.astro';
+---
+<section id="processo" class="process section-light section-pad">
+  <div class="section-label"><span>04 / Processo</span><span class="rule"></span><span>Ideia → espaço</span></div>
+  <div class="section-heading"><h2>Da primeira linha<br />à <em>matéria.</em></h2><p>Uma sequência de decisões<br />que dá forma ao essencial.</p></div>
+  <ol class="process-steps">{processSteps.map((step, i) => <li>
+    <div class="step-line"><span>0{i + 1}</span><span class="rule"></span><span aria-hidden="true">+</span></div>
+    <h3>{step.title}</h3><p>{step.text}</p><MediaPlaceholder asset={step.media} />
+  </li>)}</ol>
+  <div class="process-foot"><p>Etapas ilustrativas. Não representam a evolução documentada de uma obra.</p><a class="text-link" href="/estudo-residencia/">Explorar estudo 3D <span aria-hidden="true">↗</span></a></div>
+</section>
