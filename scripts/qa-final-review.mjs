@@ -56,6 +56,9 @@ try {
     assert.match(await returnLink.textContent(), /Voltar ao início/);
     assert.equal(await returnLink.getAttribute('aria-disabled'), null);
     await returnLink.focus();
+    await page.keyboard.press('Tab');
+    await page.keyboard.press('Shift+Tab');
+    assert.ok(await returnLink.evaluate(element => element === document.activeElement));
     assert.notEqual(await returnLink.evaluate(element => getComputedStyle(element).outlineStyle), 'none');
     if (mobile) await returnLink.tap();
     else await page.keyboard.press('Enter');
