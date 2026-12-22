@@ -7,10 +7,27 @@
     "pause, resume, skip and single play",
     "mobile menu and navigation",
     "lite",
-    "balanced"
+    "balanced",
+    "context recovery",
+    "left orientation",
+    "lab modes"
   ],
   "errors": [],
   "warnings": [
-    "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+    "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.",
+    "THREE.WebGLRenderer: WEBGL_lose_context extension not supported."
+  ],
+  "labModes": [
+    "Sólido",
+    "Wireframe",
+    "Combinado",
+    "Architectural Genesis — Linhas",
+    "Architectural Genesis — Construção",
+    "Architectural Genesis — Materialização",
+    "Architectural Genesis — Cinematic Rendering",
+    "Architectural Genesis — Environment",
+    "Architectural Genesis — Camera Choreography",
+    "Architectural Genesis — Final Art Direction",
+    "Architectural Genesis — Performance Engineering"
   ]
 }
