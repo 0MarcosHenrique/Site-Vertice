@@ -20,6 +20,8 @@ O estado configurado foi verificado em uma página temporária local com `studio
 
 ## Entrega e limites
 
+Check Astro/TypeScript e build passaram. Foram verificadas larguras de 1440, 768 e 390 px, reversão de scroll, reload intermediário, movimento reduzido, ausência de JavaScript e estado configurado em fixture local. O footer foi comparado ao arquivo anterior. O build final contém apenas as duas rotas existentes e não inclui a fixture nem seu endereço de teste.
+
 - Alterados `Contact.astro`, `site.scss` e `site-interactions.ts`.
 - Criado `src/lib/motion/contact.ts`.
 - Estado anterior em `backups/contact-portal/`.
