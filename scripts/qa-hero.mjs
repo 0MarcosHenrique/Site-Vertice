@@ -99,8 +99,10 @@ try {
     await page.keyboard.press('Enter');await page.waitForURL('**/#estudio');
     await page.waitForTimeout(1150);
     assert.ok(await page.locator('#estudio').evaluate(el=>Math.abs(el.getBoundingClientRect().top-112)<3));
-    await page.locator('.project-filters button').last().click();
-    assert.equal(await page.locator('.project-filters button').last().getAttribute('aria-pressed'),'true');
+    await page.locator('.desktop-nav a[href="#projetos"]').click();
+    await page.waitForURL('**/#projetos');
+    assert.equal(await page.locator('.project-panel').count(),3);
+    assert.equal(await page.locator('.hero').getAttribute('data-state'),'complete');
   });
   await check('mobile menu and navigation',async({page,state,shot,idle})=>{
     await page.goto(prod);await state('playing');

@@ -3,7 +3,11 @@
     "reduced",
     "no WebGL",
     "no JavaScript",
-    "delayed HDR and early skip"
+    "delayed HDR and early skip",
+    "pause, resume, skip and single play",
+    "mobile menu and navigation",
+    "lite",
+    "balanced"
   ],
   "errors": [],
   "warnings": [
