@@ -1,0 +1,19 @@
+﻿{
+    "noScript":  true,
+    "failedRequests":  [
+
+                       ],
+    "mobileMotion":  true,
+    "errors":  [
+
+               ],
+    "layouts":  6,
+    "heroPassed":  11,
+    "nodePassed":  11,
+    "motion":  5,
+    "nodeFailed":  [
+                       "check-construction",
+                       "check-hero",
+                       "check-residence"
+                   ]
+}
