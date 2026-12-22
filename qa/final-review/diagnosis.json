@@ -1,0 +1,104 @@
+[
+  {
+    "width": 1440,
+    "height": 900,
+    "rows": [
+      {
+        "id": "inicio",
+        "overflow": 0,
+        "active": "BODY",
+        "broken": [],
+        "disabled": []
+      },
+      {
+        "id": "estudio",
+        "overflow": 0,
+        "active": "BODY",
+        "broken": [],
+        "disabled": []
+      },
+      {
+        "id": "projetos",
+        "overflow": 0,
+        "active": "BODY",
+        "broken": [],
+        "disabled": []
+      },
+      {
+        "id": "especialidades",
+        "overflow": 0,
+        "active": "BODY",
+        "broken": [],
+        "disabled": []
+      },
+      {
+        "id": "processo",
+        "overflow": 0,
+        "active": "BODY",
+        "broken": [],
+        "disabled": []
+      },
+      {
+        "id": "contato",
+        "overflow": 0,
+        "active": "BODY",
+        "broken": [],
+        "disabled": [
+          "Vamos criar juntos →"
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "rows": [
+      {
+        "id": "inicio",
+        "overflow": 0,
+        "active": "BODY",
+        "broken": [],
+        "disabled": []
+      },
+      {
+        "id": "estudio",
+        "overflow": 0,
+        "active": "BODY",
+        "broken": [],
+        "disabled": []
+      },
+      {
+        "id": "projetos",
+        "overflow": 0,
+        "active": "BODY",
+        "broken": [],
+        "disabled": []
+      },
+      {
+        "id": "especialidades",
+        "overflow": 0,
+        "active": "BODY",
+        "broken": [],
+        "disabled": []
+      },
+      {
+        "id": "processo",
+        "overflow": 0,
+        "active": "BODY",
+        "broken": [],
+        "disabled": []
+      },
+      {
+        "id": "contato",
+        "overflow": 0,
+        "active": "BODY",
+        "broken": [],
+        "disabled": [
+          "Vamos criar juntos →"
+        ]
+      }
+    ],
+    "errors": []
+  }
+]

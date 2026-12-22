@@ -1,0 +1,198 @@
+﻿[
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\three\\.gitkeep",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\three\\HeroScene.tsx",
+        "Hash":  "7A11695647FCA4EACAD2056416262C22C338A0A8FDCFB9308BED9DC9346D0363"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\three\\performance.module.scss",
+        "Hash":  "74E868A213BB8B1ED968E30C1A774ACD59AC4D6D2C3CFFA4A5A616F4E03B0A58"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\three\\public-study.module.scss",
+        "Hash":  "C0E68D42AB40A321DDAEEECDFB367136F889BED0B9FBC700F2D6656E450B95DC"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\three\\PublicResidenceCanvas.tsx",
+        "Hash":  "2FBD57E5A7FF9E92EC9CF1424FE827F209A44BD743F62338B7F0A1E4CFA57A9E"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\three\\residence.module.scss",
+        "Hash":  "06D2C7AB5648159F0D8F949AFB18E82D4075016FA2FE32A05517E86C44348895"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\three\\ResidenceArchitecturalEnvironment.tsx",
+        "Hash":  "E7ADE53F20E6BC70937391161DF4CC1633DF0481B40C9FA728378051CCB29F8C"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\three\\ResidenceArtDirection.tsx",
+        "Hash":  "6C04C70A6FCE42E47E451F3CAA33DD1B71727A4F201444A3183127A888E1C765"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\three\\ResidenceCameraChoreography.tsx",
+        "Hash":  "EB039EB4A454794CC9B1D45B9DDE94493FE60145949CFDAA22501A9F1DD95C65"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\three\\ResidenceCanvas.tsx",
+        "Hash":  "65DD21D607B35119031E0326B61F371D7A03265758FB25A7CF9C830E68AF98C2"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\three\\ResidenceCinematic.tsx",
+        "Hash":  "0AD3F886EDC205A261569827734E84D616A72EF859C3212458D9FB60B9DA204D"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\three\\ResidenceContext.tsx",
+        "Hash":  "CD31B11EC528BB09B3B623D68F716603E4D8D5D6D5D4160F9FC5E28A041B314A"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\three\\ResidenceDiagnostics.tsx",
+        "Hash":  "DED25675B4F3CEA6BCDB449808C9FA10725F90DDD9AF63BE25615B1B299F4D5B"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\three\\ResidenceEnvironment.tsx",
+        "Hash":  "AC7D484692B578B87BDBB46C7BA45E3B2E5A84EADF9A289BC6F5E2F3E29C633E"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\three\\ResidenceGenesis.tsx",
+        "Hash":  "3BEDB3474E8954AF979FD2E6F9D6D33A6164FBBC68FE96CE29244006238AF020"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\three\\ResidenceModel.tsx",
+        "Hash":  "AFA5E52EA0B13F880A2EA1F317522457B2560F318AFECC16CD2F84409C5E4A71"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\three\\ResidencePerformance.tsx",
+        "Hash":  "EEFA10ED65341777CACD4965F149C129658A57464D18C8C822335F17DDCED779"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\three\\ResidenceRenderBudget.tsx",
+        "Hash":  "10D9228F96C7DCFED902C017AB4CFC6685E546B377E3723DBFC32F0C3A87DFFC"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\three\\ResidenceSetting.tsx",
+        "Hash":  "89F04C91F27949380E10544C13B5A69C723D33B276BFB139B01B2F63C3BE9C4F"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\three\\ResidenceStudy.tsx",
+        "Hash":  "D367528F6D54532098C143C06458DA75EFE5D01E231148BB846D49444AFC5C48"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\three\\ResidenceViewer.tsx",
+        "Hash":  "099C282FD3B30ED9CA1BD9117579C9D1A65CCE9FF81AE3468C26419B7BDE3276"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\three\\useResidenceVisibility.ts",
+        "Hash":  "3FFA9E4E58304FF722243036F1A525197C336AB347F68EBDDA973DE67309D4C9"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\lib\\three\\.gitkeep",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\lib\\three\\landscape-refinement.ts",
+        "Hash":  "8DB5171B37EAC4FAB746972A9AAEA439D5251178D81F6DEC75574E25B75BED07"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\lib\\three\\residence-architecture.ts",
+        "Hash":  "20BC7E2D86535491EB34C8D3D9C125EE5AE8DB0F7FCCF7235305C79AC0E3D243"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\lib\\three\\residence-art-presets.ts",
+        "Hash":  "179E981F6B27F0B12ACF7BD69CFDBEBD621715E5AAEA5DAC8330AC3ACEA8F42A"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\lib\\three\\residence-art-shaders.ts",
+        "Hash":  "3A6BFACCE391D0D1E6E0D0F61D0B6D3E615F20A75CF556DBC8E98542C61952F2"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\lib\\three\\residence-art.ts",
+        "Hash":  "2B51037E6B5A1BABB480B28E7894288D40C39F3550D8A083A7A0E3FA4F45944A"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\lib\\three\\residence-camera.ts",
+        "Hash":  "57A72156EF6BA036EAE7BFA06790578FB321224E3AD69BD39CEA630298C59E78"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\lib\\three\\residence-choreography.ts",
+        "Hash":  "60E50FB08F88B04140D6909DCE3B66390C227C94E58EE4053145E2605D37008D"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\lib\\three\\residence-cinematic.ts",
+        "Hash":  "83534AE6BD238D8ABD2DC873405A362B0E5EC8AA0E9F455C35E56909A4258BA4"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\lib\\three\\residence-environment.ts",
+        "Hash":  "2DDA070335858391837A6639EA38EA1A67C960EA71936AB1779E0DD6FCF5E6C2"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\lib\\three\\residence-formation.ts",
+        "Hash":  "8EF204FEF4B3D371F73A7125214D95F51939CDBF676A25C1FACA1C62C3ADB74E"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\lib\\three\\residence-genesis.ts",
+        "Hash":  "0D96B8E68D899C3809A9BFBB8FDE1358A697B5832498DE67A985C8F710E7AA88"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\lib\\three\\residence-geometry.ts",
+        "Hash":  "974A8BCCBD3F888899BD1C257BB4E86F15A3F51436B4B59F4632FE6CDA89D9BC"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\lib\\three\\residence-landscape.ts",
+        "Hash":  "7C3E385BBC8EB64E2F86D3B4195C9F719B68CAC40862AD4708E72AE703DDA13E"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\lib\\three\\residence-lines.ts",
+        "Hash":  "CFF933225CCEC4AFB6AD1140622591CBF116E916B57ABEB14144CB6B62ECED2D"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\lib\\three\\residence-materialization.ts",
+        "Hash":  "3879DDAB8A0C6D7407B32A0B4C3FC94D2061E90A9B8908B1B8CDAA6DEE96C424"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\lib\\three\\residence-materials.ts",
+        "Hash":  "0F335708A81685B5923BFFF17119879BC14F859A8B4E1056BD080BB8765631E5"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\lib\\three\\residence-presentation.ts",
+        "Hash":  "7F87BA9C4BB26BC6621DF422443383B9F023C506C41379055430ED3CF28ECA6A"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\lib\\three\\residence-primitives.ts",
+        "Hash":  "73716E0B05AF70D495C1EB3FC3E092E8A4F7406963CF9D90EA66888D6408B8B6"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\lib\\three\\residence-quality.ts",
+        "Hash":  "E49F66B5769222E8FA61814317D7CE4AC9DBBCAF8E57E931116E61A536D80499"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\lib\\three\\residence-selective-lines.ts",
+        "Hash":  "FE5D0764AB05B394818A1D571EE96E42FEA8270D56110CBED02B0D13E47DB20A"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\lib\\three\\residence-stages.ts",
+        "Hash":  "8B379FBA4E3D1B76EA6FD5CF6D830187907C9D3798ADA7620EFEA4568C85B937"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\lib\\three\\residence-views.ts",
+        "Hash":  "D9537AC60D21565D31A1323F459A9122FA13AEFB7AD89E747AA1072F96E2DBA5"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\lib\\three\\residence.ts",
+        "Hash":  "093ACE85818A79FD60A93FFCCA319A9505673817F999C0E6B75D81BC75CFE51B"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\components\\sections\\Hero.astro",
+        "Hash":  "59D887E46F721D196252ADED8F9C79FDE24C3FB561CC2EC1EDAF18372CC0B616"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\lib\\hero-config.ts",
+        "Hash":  "E63395C5FCC05D43AC87B9AD50D10FC1B1D54EE8A00A29B50AFAEF74B701BBBE"
+    },
+    {
+        "Path":  "C:\\Users\\Marcos Henrique\\OneDrive\\Documentos\\PROJETOS-GITHUB\\vertice-arquitetura\\Site-Vertice\\src\\lib\\hero.ts",
+        "Hash":  "158DD0E4337ED2A231BD39860A60F6A61A2CE6E1C1DD66E96DF551D0079A4C9E"
+    }
+]

@@ -56,7 +56,7 @@
     "absent": 0,
     "maxError": 4.196167004977269e-7
   },
-  "averageCpuUpdateMs": 0.3803813333333333,
+  "averageCpuUpdateMs": 0.20340033333333338,
   "positionBufferBytes": 119280,
   "colorBufferBytes": 119280,
   "checks": [
