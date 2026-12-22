@@ -1,14 +1,27 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
-import ResidenceViewer from '@/components/three/ResidenceViewer';
+import ResidenceStudy from '@/components/three/ResidenceStudy';
 ---
-<BaseLayout title="VÉRTICE — Estudo volumétrico">
+<BaseLayout title="VÉRTICE — Estudo 3D" description="Explore um estudo conceitual de residência contemporânea da VÉRTICE.">
   <main>
-    <a href="/">Voltar ao início</a>
-    <h1>Residência — estudo volumétrico</h1>
-    <p>Reconstrução procedural aproximada a partir das referências. Não representa um projeto executivo.</p>
-    <ResidenceViewer client:load />
-    <noscript>Ative JavaScript para visualizar o modelo 3D. A cena representa uma residência de dois pavimentos, cobertura em balanço, ripados verticais e acesso frontal.</noscript>
+    <header>
+      <a class="brand" href="/" aria-label="VÉRTICE — início"><img src="/images/brand/vertice-emblema.png" width="1254" height="1254" alt="" /></a>
+      <h1>Estudo 3D</h1>
+      <a href="/">Voltar ao site ↗</a>
+    </header>
+    <ResidenceStudy client:load />
+    {import.meta.env.DEV && <a class="dev-link" href="/estudo-residencia/?tecnico=1">Ferramentas de desenvolvimento</a>}
+    <noscript><p>Ative JavaScript para explorar a residência. A prévia mostra um estudo conceitual com dois pavimentos, lajes em balanço, ripados e fachada envidraçada.</p></noscript>
   </main>
 </BaseLayout>
-<style>main { max-width: 100rem; margin-inline: auto; padding: clamp(1rem, 3vw, 2.5rem); }</style>
+<style>
+  main { background: #111310; color: #ede9df; min-height: 100svh; font-family: var(--font-body, sans-serif); }
+  header { height: 6rem; display: flex; align-items: center; gap: 1.5rem; padding-inline: clamp(1.25rem, 4vw, 4rem); border-bottom: 1px solid #b9975b30; }
+  header h1 { font-size: .85rem; font-weight: 400; margin: 0 auto 0 0; }
+  a { color: #e4ca99; text-decoration: none; }
+  a:focus-visible { outline: 2px solid #e4ca99; outline-offset: 5px; }
+  header > a:last-child { font-size: .8rem; min-height: 44px; display: flex; align-items: center; }
+  .brand { display: block; width: 3rem; height: 3rem; flex-shrink: 0; }
+  .brand img { width: 100%; height: 100%; object-fit: contain; }
+  .dev-link, noscript p { display: block; padding: 1rem; font-size: .75rem; }
+</style>

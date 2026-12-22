@@ -1,0 +1,33 @@
+{
+  "results": [
+    {
+      "before": {
+        "heap": 60231879,
+        "webgl": 1
+      },
+      "during": {
+        "heap": 28312826,
+        "webgl": 0,
+        "frames": 0
+      },
+      "pinPixels": 1980,
+      "desktop": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "static": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "static": true
+    },
+    {
+      "width": 1440,
+      "js": false,
+      "static": true
+    }
+  ],
+  "errors": []
+}
