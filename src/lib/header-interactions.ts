@@ -1,4 +1,5 @@
 export function initializeHeader(signal: AbortSignal) {
+  const header = document.querySelector<HTMLElement>('.site-header');
   const nav = document.querySelector<HTMLElement>('.desktop-nav');
   const indicator = nav?.querySelector<HTMLElement>('.nav-indicator');
   const links = Array.from(document.querySelectorAll<HTMLAnchorElement>('.desktop-nav a'));
@@ -14,7 +15,7 @@ export function initializeHeader(signal: AbortSignal) {
 
   function updateNavigation() {
     frame = 0;
-    const line = window.innerHeight * .3;
+    const line = Math.max(window.innerHeight * .3, (header?.offsetHeight ?? 0) + 32);
     const tops = sections.map(section => section?.getBoundingClientRect().top ?? Infinity);
     let next = tops.findLastIndex(top => top <= line);
     // A small dead band prevents a boundary from switching back and forth.

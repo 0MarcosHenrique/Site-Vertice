@@ -34,9 +34,36 @@
       "returnHome": true,
       "overflow": false,
       "navigation": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "returnHome": true,
+      "overflow": false,
+      "navigation": true
     }
   ],
-  "motion": [],
+  "motion": [
+    {
+      "id": "specialties-sequence",
+      "reverse": true,
+      "stop": true,
+      "exit": true
+    },
+    {
+      "id": "process-sequence",
+      "reverse": true,
+      "stop": true,
+      "exit": true
+    },
+    {
+      "id": "contact-portal",
+      "reverse": true,
+      "stop": true,
+      "exit": true
+    }
+  ],
   "errors": [],
-  "failedRequests": []
+  "failedRequests": [],
+  "smoothReturn": true
 }
